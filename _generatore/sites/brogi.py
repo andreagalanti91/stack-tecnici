@@ -2,7 +2,7 @@ V='../shared/video/'; S='../shared/stock/'; I='img/'
 SITE=dict(
  slug='brogi-italo', name='Brogi Italo', legal_name='Brogi Italo', title='Brogi Italo · Riscaldamento, impianti e manutenzione a Siena',
  description='Brogi Italo, a Siena da oltre 50 anni: impianti di riscaldamento, impianti idraulici e manutenzione. Via Biagio di Montluc 23.',
- phone='0577 47586', email=None, street='Via Biagio di Montluc 23', city='Siena', cap='53100', address='Via Biagio di Montluc 23, 53100 Siena',
+ phone='0577 47586', email='brogiitalo@libero.it', street='Via Biagio di Montluc 23', city='Siena', cap='53100', address='Via Biagio di Montluc 23, 53100 Siena',
  wordmark=('BROGI',' ITALO'), tagline='Riscaldamento · Impianti · Manutenzione',
  nav=[('storia','La nostra storia'),('servizi','Cosa facciamo'),('manutenzione','Manutenzione'),('domande','Domande')], nav_cta='Chiamaci',
  theme=dict(display='Bricolage Grotesque', fonts=[('Bricolage Grotesque','600;800'),('Inter','400;500;600')],
@@ -11,7 +11,7 @@ SITE=dict(
  sections=[
   dict(type='hero', eyebrow='Siena · da oltre 50 anni', h1='Il calore di casa, <em>da mezzo secolo</em>.',
        sub="Riscaldamento, impianti e manutenzione a Siena, con l'esperienza di chi lavora nelle case della città da oltre cinquant'anni.",
-       ctas=[('Chiama lo 0577 47586','#contatti'),('Cosa facciamo','#servizi')], video=V+'fireplace-wood-burning.mp4', poster=S+'siena-rooftops.jpg',
+       ctas=[('Chiama lo 0577 47586','tel:+39057747586'),('Cosa facciamo','#servizi')], video=V+'fireplace-wood-burning.mp4', poster=S+'siena-rooftops.jpg',
        facts=[('50+ anni','di lavoro a Siena'),('3 servizi','riscaldamento, impianti, manutenzione'),('In città','Via Biagio di Montluc 23')]),
   dict(type='statement', id='storia', eyebrow='La nostra storia', h2='Cinquant’anni di caldaie, tubi e case senesi. <span>E la stessa voglia di fare le cose per bene.</span>',
        img=S+'siena-piazza-tower.jpg', alt='Piazza del Campo e la Torre del Mangia a Siena', caption='Siena, dove lavoriamo da oltre cinquant’anni.',
@@ -27,9 +27,9 @@ SITE=dict(
   dict(type='band', eyebrow='Al lavoro', h2='Mani esperte, ogni giorno.', video=V+'plumber-checking-installations.mp4', poster=S+'tool-bag.jpg',
        p='Dal sopralluogo alla prova finale, seguiamo ogni lavoro di persona, con materiali scelti per durare.'),
   dict(type='faq', id='domande', eyebrow='Domande frequenti', h2='Prima di chiamarci.',
-       items=[('Fate anche solo la manutenzione della caldaia?','Sì. Possiamo seguire impianti già esistenti con controlli periodici e interventi quando serve.'),('Lavorate fuori Siena?','Lavoriamo a Siena e nei dintorni. Chiamaci e ti diciamo subito se possiamo venire.'),('Come chiedo un preventivo?','Telefona allo 0577 47586 o compila il modulo qui sotto: ti richiamiamo noi.')]),
+       items=[('Fate anche solo la manutenzione della caldaia?','Sì. Possiamo seguire impianti già esistenti con controlli periodici e interventi quando serve.'),('Lavorate fuori Siena?','Lavoriamo a Siena e nei dintorni. Chiamaci e ti diciamo subito se possiamo venire.'),('Come chiedo un preventivo?','Telefona allo 0577 47586 o scrivici dal modulo qui sotto: fissiamo un sopralluogo e ti prepariamo il preventivo.')]),
   dict(type='contact', h2='Parliamo del tuo impianto.', p='Telefonaci o lasciaci il tuo numero: ti richiamiamo per fissare un sopralluogo.',
        video=V+'sun-over-tuscan-vineyards.mp4', poster=S+'tuscan-farmhouse.jpg',
-       info=[('Indirizzo','Via Biagio di Montluc 23, 53100 Siena'),('Telefono','<a href="tel:+39057747586">0577 47586</a>'),('Fax','0577 284155')],
+       info=[('Indirizzo','Via Biagio di Montluc 23, 53100 Siena'),('Telefono','<a href="tel:+39057747586">0577 47586</a>'),('Email','<a href="mailto:brogiitalo@libero.it">brogiitalo@libero.it</a>'),('Fax','0577 284155')],
        options=['Riscaldamento','Impianto idraulico','Manutenzione caldaia','Altro'], placeholder='Appartamento in centro, caldaia da sostituire…', submit='Richiamatemi'),
  ])
