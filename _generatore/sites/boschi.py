@@ -2,7 +2,7 @@ V='../shared/video/'; S='../shared/stock/'; I='img/'
 SITE=dict(
  slug='idraulica-boschi', name='Idraulica Boschi', legal_name='Idraulica Boschi di Boschi Paolo', title='Idraulica Boschi · Idraulico a Poggibonsi dal 1992',
  description='Idraulica Boschi a Poggibonsi dal 1992: impianti idraulici e termoidraulici, depurazione acqua, caldaie, climatizzazione e pronto intervento. Conformità impianti gas.',
- phone='0577 981699', email='info@idraulicaboschi.it', street='Via Pisana 88/a', city='Poggibonsi', cap='53036', address='Via Pisana 88/a, 53036 Poggibonsi (SI)',
+ phone='0577 981699', email='info@idraulicaboschi.it', whatsapp='393487002640', street='Via Pisana 88/a', city='Poggibonsi', cap='53036', address='Via Pisana 88/a, 53036 Poggibonsi (SI)',
  wordmark=('BOSCHI',' idraulica'), tagline='Poggibonsi · dal 1992',
  nav=[('acqua','Acqua pura'),('servizi','Impianti'),('pronto','Pronto intervento'),('prodotti','Prodotti')], nav_cta='Chiama',
  theme=dict(display='Outfit', fonts=[('Outfit','500;700;800'),('Inter','400;500;600')], radius='28px',
@@ -12,7 +12,7 @@ SITE=dict(
  sections=[
   dict(type='hero', eyebrow='Poggibonsi · dal 1992', h1='Acqua buona, <em>impianti sicuri</em>.',
        sub="Impianti idraulici e termoidraulici, caldaie, climatizzazione e depurazione dell'acqua. Dal 1992 rilasciamo la conformità sugli impianti gas.",
-       ctas=[('Chiama 348 7002640','#contatti'),("Scopri l'acqua pura",'#acqua')], video=V+'tap-water-sink.mp4', poster=S+'glass-of-water.jpg',
+       ctas=[('Chiama 348 7002640','tel:+393487002640'),("Scopri l'acqua pura",'#acqua')], video=V+'tap-water-sink.mp4', poster=S+'glass-of-water.jpg',
        facts=[('Dal 1992','a Poggibonsi'),('4,5 ★','su Google'),('Pronto intervento','per le urgenze')]),
   dict(type='split', id='acqua', eyebrow='Impianti di depurazione acqua', h2="L'acqua di sorgente, dal tuo rubinetto.", img=I+'04.jpg', alt="Schema di un depuratore domestico a osmosi inversa",
        lead="Un impianto di depurazione trasforma l'acqua del rubinetto in acqua dal gusto buono, batteriologicamente pura come quella in bottiglia. Puoi berla naturale o frizzante, e l'impianto si ripaga da solo nel tempo.",

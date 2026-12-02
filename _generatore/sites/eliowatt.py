@@ -1,6 +1,6 @@
 V='../shared/video/'; S='../shared/stock/'; I='img/'
 SITE=dict(
- slug='eliowatt', name='ElioWatt', legal_name='ElioWatt Srl', title='ElioWatt · Energia solare, pompe di calore e impianti a Colle di Val d\'Elsa',
+ slug='eliowatt', motion=True, name='ElioWatt', legal_name='ElioWatt Srl', title='ElioWatt · Energia solare, pompe di calore e impianti a Colle di Val d\'Elsa',
  description='ElioWatt Srl progetta e installa fotovoltaico, solare termico, pompe di calore, impianti termoidraulici e VMC a Colle di Val d\'Elsa e in provincia di Siena. Sopralluogo gratuito.',
  phone='0577 958995', email='info@eliowatt.com', street='Via L. Lippi 31', city="Colle di Val d'Elsa", cap='53034',
  address="Via L. Lippi 31, 53034 Colle di Val d'Elsa (SI)", piva=None,
@@ -9,11 +9,11 @@ SITE=dict(
  theme=dict(display='Manrope', fonts=[('Manrope','500;700;800'),('Inter','400;500;600')], brand_style='italic',
    light=dict(c1='#23427a',c2='#d92b1f',c3='#f3b21b',deep='#23427a'), dark=dict(c1='#7fa3e6',c2='#ff5a4c',c3='#f6c04a',deep='#16284a')),
  sections=[
-  dict(type='hero', eyebrow="Colle di Val d'Elsa · Siena", h1="Energia dal sole. <em>Comfort</em> tutto l'anno.",
+  dict(type='hero', eyebrow="Colle di Val d'Elsa · Siena", h1="Energia dal sole.<br>Tutto l'anno <em data-words=\"comfort|calore|fresco|risparmio\">comfort</em>",
        sub='Fotovoltaico, solare termico, pompe di calore e impianti idraulici progettati per farti risparmiare in bolletta e consumare meno, dalla prima idea al collaudo.',
        ctas=[('Richiedi un sopralluogo gratuito','#contatti'),('Scopri cosa facciamo','#servizi')], video=V+'solar-installers-23491.mp4', poster=I+'IMG_4168-1-scaled.jpg',
        facts=[('20+ anni','nelle energie rinnovabili'),('0 €','sopralluogo e preventivo, senza impegno'),('FER · F-gas','abilitazioni e certificazioni')]),
-  dict(type='statement', eyebrow='Chi siamo', h2="Soluzioni innovative per impianti a basso impatto ambientale. <span>Progettate, installate e seguite nel tempo da un'unica squadra.</span>",
+  dict(type='statement', eyebrow='Chi siamo', h2="Soluzioni innovative per impianti a <mark class=\"mk\">basso impatto ambientale</mark>. <span>Progettate, installate e seguite nel tempo da un'unica squadra.</span>",
        img=I+'IMG_4168-1-scaled.jpg', alt='Pannelli fotovoltaici su un casale in pietra, con il furgone ElioWatt', caption='Un nostro impianto fotovoltaico su un casale in pietra della Valdelsa.',
        paras=["<strong>ElioWatt Srl lavora con le energie rinnovabili e gli impianti tecnologici da oltre vent'anni.</strong>",
               "Esperienza e attenzione alle novità del settore ci hanno fatto crescere a livello locale e nazionale nella progettazione, realizzazione e ottimizzazione di impianti che riducono i consumi, con costi di investimento e di gestione ridotti al minimo.",

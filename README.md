@@ -27,3 +27,6 @@ Un sito per azienda, ognuno nella sua cartella. Pronto per GitHub Pages: carica 
 
 ## Rigenerare
 I siti sono generati da `_generatore/gen.py` con i file in `_generatore/sites/`. Modifica il file dell'azienda e lancia `python3 _generatore/gen.py .`
+
+## Animazioni (solo ElioWatt per ora)
+ElioWatt usa uno strato di animazioni opzionale: `motion=True` nel file del sito. Attiva `_generatore/motion.css`, `shared/js/motion.min.js` (Motion 14.14, motion.dev, solo `animate`/`scroll`/`inView`, circa 8 KB gzip) e `shared/js/fx.js`, che porta in JavaScript semplice alcuni componenti di KokonutUI (testo che cambia, evidenziatore, pulsanti con testo che scorre e calamita, linee animate, galleria con profondità e lightbox, indice delle sezioni). Con "riduci movimento" attivo restano solo dissolvenze. Per attivarlo su un altro sito aggiungi `motion=True` al suo file.

@@ -10,7 +10,7 @@ SITE=dict(
  sections=[
   dict(type='hero_split', eyebrow='Siena e provincia · dal 1982', h1='Impianti che durano, <em>consumi che scendono</em>.',
        sub='Riscaldamento, condizionamento, acqua e gas per case e aziende. Da oltre quarant’anni progettiamo impianti efficienti che rispettano l’ambiente e il portafoglio.',
-       ctas=[('Chiama 0577 288212','#contatti'),('Scopri gli impianti','#impianti')], poster=I+'04.jpg', alt="L'ingresso della sede ME.NU. Termoidraulica a Siena",
+       ctas=[('Chiama 0577 288212','tel:+390577288212'),('Scopri gli impianti','#impianti')], poster=I+'04.jpg', alt="L'ingresso della sede ME.NU. Termoidraulica a Siena",
        badge=('1982','Nucci e Turillazzi, a Siena da allora'), facts=[('40+ anni','di impiantistica'),('Civile e industriale','nuovi ed esistenti'),('Assistenza','Fujitsu General e Remeha')]),
   dict(type='statement', id='azienda', eyebrow='La nostra mission', h2='Servire il cliente. <span>Con impianti convenienti, recupero e risparmio energetico.</span>',
        img=I+'05.jpg', alt='Ufficio con climatizzatore a cassetta', caption='Il nostro ufficio a Siena.',
