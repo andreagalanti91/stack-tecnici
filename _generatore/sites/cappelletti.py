@@ -2,7 +2,7 @@ V='../shared/video/'; S='../shared/stock/'; I='img/'
 SITE=dict(
  slug='rc-termoidraulica', name='RC Termoidraulica', legal_name='RC Termoidraulica S.n.c. di Cappelletti Riccardo & C.', title="RC Termoidraulica · Impianti termoidraulici a Casole d'Elsa",
  description="RC Termoidraulica, Casole d'Elsa: impianti idro-termo-sanitari, gas, climatizzazione, pompe di calore, trattamento acqua, irrigazione, solare e geotermia. Preventivo gratuito e certificazione di conformità.",
- phone='339 3822998', email='rctermoidraulica@gmail.com', street='Via E. Bastianini 14, Loc. Monteguidi', city="Casole d'Elsa", cap='53031', address="Via E. Bastianini 14, Loc. Monteguidi, 53031 Casole d'Elsa (SI)", piva='01061310528',
+ phone='339 3822998', email='rctermoidraulica@gmail.com', whatsapp='393393822998', street='Via E. Bastianini 14, Loc. Monteguidi', city="Casole d'Elsa", cap='53031', address="Via E. Bastianini 14, Loc. Monteguidi, 53031 Casole d'Elsa (SI)", piva='01061310528',
  wordmark=('RC',' Termoidraulica'), tagline="Casole d'Elsa · Monteguidi",
  nav=[('chi','Chi siamo'),('attivita','Attività'),('acqua','Acqua'),('clima','Clima'),('lavori','Galleria')], nav_cta='Preventivo gratuito',
  theme=dict(display='Plus Jakarta Sans', fonts=[('Plus Jakarta Sans','600;800'),('Inter','400;500;600')],
@@ -10,7 +10,7 @@ SITE=dict(
  sections=[
   dict(type='hero', eyebrow="Casole d'Elsa · Alta Valdelsa", h1='Impianti termoidraulici <em>certificati</em>.',
        sub="Realizzazione, fornitura e manutenzione di impianti per la casa e la campagna. Da oltre vent'anni, con serietà e una squadra organizzata.",
-       ctas=[('Chiama 339 3822998','#contatti'),('Le nostre attività','#attivita')], video=V+'welding-closeup.mp4', poster=I+'01.jpg',
+       ctas=[('Chiama 339 3822998','tel:+393393822998'),('Le nostre attività','#attivita')], video=V+'welding-closeup.mp4', poster=I+'01.jpg',
        facts=[('20+ anni','nel settore'),('0 €','preventivo dopo il sopralluogo'),('Conformità','rilasciata a fine lavori')]),
   dict(type='statement', id='chi', eyebrow='Chi siamo', h2="Un'esperienza ventennale nel termoidraulico. <span>E l'impegno di rispettare tempi e accordi.</span>",
        img=I+'02.jpg', alt='Accumulo e vasi di espansione in un locale tecnico', caption='Un nostro locale tecnico con accumulo e vasi di espansione.',

@@ -2,7 +2,7 @@ V='../shared/video/'; S='../shared/stock/'; I='img/'
 SITE=dict(
  slug='idraulica-pistolesi', name='Idraulica Pistolesi', legal_name='Idraulica Pistolesi di Pistolesi Massimiliano',
  title='Idraulica Pistolesi · Idraulico a Siena e provincia', description='Massimiliano Pistolesi, idraulico a Siena dal 2005: impianti idrotermosanitari, caldaie, bagni, riparazioni e disotturazione scarichi. 4,9 stelle su Google.',
- phone='334 1540440', email='info@idraulicapistolesi.it', street='Via Caduti di Vicobello 13', city='Siena', cap='53100', address='Via Caduti di Vicobello 13, Siena',
+ phone='334 1540440', email='info@idraulicapistolesi.it', whatsapp='393341540440', street='Via Caduti di Vicobello 13', city='Siena', cap='53100', address='Via Caduti di Vicobello 13, Siena',
  wordmark=('PISTOLESI',' idraulica'), tagline='Il tuo idraulico di fiducia a Siena',
  nav=[('servizi','Servizi'),('riparazioni','Riparazioni'),('scarichi','Scarichi'),('lavori','Lavori'),('chi','Chi sono')], nav_cta='Chiama ora',
  theme=dict(display='Archivo', fonts=[('Archivo','600;800'),('Inter','400;500;600')],
@@ -10,7 +10,7 @@ SITE=dict(
  sections=[
   dict(type='hero_split', eyebrow='Idraulico a Siena e provincia', h1='Il tuo idraulico <em>di fiducia</em> a Siena.',
        sub='Impianti, caldaie, bagni e riparazioni. Arrivo con il furgone già attrezzato, così il lavoro si chiude prima e spendi meno.',
-       ctas=[('Chiama 334 1540440','#contatti'),('Guarda i lavori','#lavori')], poster=I+'20.jpg', alt='Massimiliano Pistolesi al lavoro su un impianto a pavimento',
+       ctas=[('Chiama 334 1540440','tel:+393341540440'),('Guarda i lavori','#lavori')], poster=I+'20.jpg', alt='Massimiliano Pistolesi al lavoro su un impianto a pavimento',
        badge=('4,9 ★','110 recensioni su Google'), facts=[('Dal 2005','ditta individuale'),('12 anni','di esperienza prima di mettersi in proprio'),('Conformità','impianti certificati')]),
   dict(type='tiles', id='servizi', h2='Tutto quello che serve a casa tua.', lead="Dall'acqua calda allo scarico che non va giù: un solo numero da chiamare.",
        items=[dict(tag='Impianti',h3='Impianti idrotermosanitari',p="Acqua potabile e calda, riscaldamento, condizionamento, autoclave, addolcitori e tubazioni del gas.",img=I+'05.jpg',href='#servizi'),

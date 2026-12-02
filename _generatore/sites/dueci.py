@@ -2,7 +2,7 @@ V='../shared/video/'; S='../shared/stock/'; I='img/'
 SITE=dict(
  slug='dueci', name='DUECI Termoidraulica', legal_name='DUECI Termoidraulica', title='DUECI Termoidraulica · Impianti idraulici e termoidraulici a Siena',
  description='DUECI Termoidraulica, Sovicille (Siena): impianti idraulici e sanitari, riscaldamento, caldaie e pompe di calore, climatizzazione, gas, irrigazione e ristrutturazioni chiavi in mano.',
- phone='347 8724039', email=None, street='Via dei Ciliegi 62', city='Sovicille', cap=None, address='Via dei Ciliegi 62, Sovicille (SI)',
+ phone='347 8724039', email=None, whatsapp='393478724039', street='Via dei Ciliegi 62', city='Sovicille', cap=None, address='Via dei Ciliegi 62, Sovicille (SI)',
  wordmark=('DUE','CI'), tagline='Acqua e fuoco per il tuo comfort',
  nav=[('chi','Chi siamo'),('installazioni','Installazioni'),('metodo','Come lavoriamo'),('contatti','Dove siamo')], nav_cta='Richiedi intervento',
  theme=dict(display='Urbanist', fonts=[('Urbanist','600;800;900'),('Inter','400;500;600')],

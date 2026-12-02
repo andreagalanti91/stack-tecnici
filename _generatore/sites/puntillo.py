@@ -12,7 +12,7 @@ SITE=dict(
  sections=[
   dict(type='hero', eyebrow="San Marziale · Colle di Val d'Elsa", h1='Impianti idrotermosanitari <em>e manutenzione</em>.',
        sub="Riscaldamento, acqua e gas per case e aziende della Valdelsa, dalla nostra sede nella zona industriale di San Marziale.",
-       ctas=[('Chiama 0577 927246','#contatti'),('I servizi','#servizi')], video=V+'shower-water-jets.mp4', poster=S+'bathroom-shower.jpg',
+       ctas=[('Chiama 0577 927246','tel:+390577927246'),('I servizi','#servizi')], video=V+'shower-water-jets.mp4', poster=S+'bathroom-shower.jpg',
        facts=[('4,4 ★','su Google'),('S.r.l.','a Colle di Val d’Elsa'),('Manutenzione','programmata')]),
   dict(type='tiles', id='servizi', h2='Cosa facciamo.', lead='Impianti nuovi, rifacimenti e assistenza.',
        items=[dict(tag='Idrosanitari',h3='Bagni e reti idriche',p='Adduzione e scarichi per abitazioni e attività.',img=S+'bathroom-shower.jpg'),

@@ -11,7 +11,7 @@ SITE=dict(
  sections=[
   dict(type='hero_split', eyebrow="Colle di Val d'Elsa · Siena", h1='La giusta <em>differenza</em> di temperatura.',
        sub='Impianti termoidraulici per case e aziende della Valdelsa: riscaldamento, raffrescamento, acqua e gas, progettati e installati da una squadra di tecnici.',
-       ctas=[('Chiama 0577 929054','#contatti'),('Gli impianti','#servizi')], video=V+'welding-closeup.mp4', poster=S+'yellow-gas-pipe.jpg',
+       ctas=[('Chiama 0577 929054','tel:+390577929054'),('Gli impianti','#servizi')], video=V+'welding-closeup.mp4', poster=S+'yellow-gas-pipe.jpg',
        badge=('Lun–Ven','8:00–18:00 in sede'), facts=[('Srl','struttura e continuità'),('Valdelsa','e provincia di Siena'),('Su misura','per case e aziende')]),
   dict(type='tiles', id='servizi', h2='Impianti termoidraulici completi.', lead='Dal progetto alla manutenzione, con un unico referente.',
        items=[dict(tag='Riscaldamento',h3='Caldaie e radiatori',p='Generatori ad alta efficienza e distribuzione del calore in ogni stanza.',img=S+'radiator-panel.jpg'),
