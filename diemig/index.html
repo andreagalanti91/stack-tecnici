@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Diemig Tecnomeccanica, componenti meccanici di precisione a Poggibonsi</title>
+<meta name="description" content="Tornitura, fresatura, carpenteria, montaggio e collaudo di componenti in ferro, alluminio e plastica. Dal pezzo unico alla serie, a Poggibonsi.">
+<meta property="og:title" content="Diemig Tecnomeccanica, componenti meccanici di precisione a Poggibonsi">
+<meta property="og:description" content="Tornitura, fresatura, carpenteria, montaggio e collaudo di componenti in ferro, alluminio e plastica. Dal pezzo unico alla serie, a Poggibonsi.">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#052640">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%278%27%20fill%3D%27%23052640%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Arial%2Csans-serif%27%20font-size%3D%2740%27%20font-weight%3D%27700%27%20fill%3D%27%23fff%27%20text-anchor%3D%27middle%27%3ED%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gantari:wght@400..800&display=swap">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Diemig Tecnomeccanica Srl", "telephone": "+39 0577 988129", "email": "info@diemig.it", "address": {"@type": "PostalAddress", "streetAddress": "Via Piemonte 9", "postalCode": "53036", "addressLocality": "Poggibonsi", "addressRegion": "SI", "addressCountry": "IT"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Fate anche un solo pezzo?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Partiamo dal pezzo unico e arriviamo a produzioni in serie."}}, {"@type": "Question", "name": "Che materiali lavorate?", "acceptedAnswer": {"@type": "Answer", "text": "Ferro, alluminio e plastica."}}, {"@type": "Question", "name": "Quanto ci mettete?", "acceptedAnswer": {"@type": "Answer", "text": "Dipende dal pezzo e dalla quantità. Gestiamo gli ordini in fretta e rispettiamo anche consegne brevi: mandateci il disegno e vi diciamo la data."}}, {"@type": "Question", "name": "Consegnate i pezzi già montati?", "acceptedAnswer": {"@type": "Answer", "text": "Sì, abbiamo un reparto di montaggio. Prima di partire i pezzi passano dalla macchina di misura."}}]}</script>
+<script src="../shared/js/gsap.min.js" defer></script>
+<script src="../shared/js/ScrollTrigger.min.js" defer></script>
+<script src="../shared/js/lenis.min.js" defer></script>
+<script src="../shared/js/scena.js" defer></script>
+<script src="../shared/js/tre.js" defer></script>
+<script src="sito.js" defer></script>
+<style>
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:90px}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-stopped{overflow:hidden}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+h1,h2,h3{text-wrap:balance;line-height:1.08}
+p{text-wrap:pretty}
+ul,ol{padding:0;list-style:none}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+[hidden]{display:none!important}
+section,footer{scroll-margin-top:84px}
+[tabindex="-1"]:focus{outline:none}
+.w{display:inline-block;will-change:transform}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.i{width:22px;height:22px;flex:none}
+.skip{position:absolute;left:12px;top:-80px;z-index:100;background:var(--ink);color:var(--bg);padding:12px 18px}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{width:min(100% - 2*var(--gut),var(--max));margin-inline:auto}
+.vid{position:relative;overflow:hidden}
+.vid video{width:100%;height:100%;object-fit:cover}
+.vid>button{position:absolute;right:20px;bottom:20px;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.55);color:#fff;z-index:2}
+.vid>button .play,.vid>button.paused .pause{display:none}.vid>button.paused .play{display:block}
+.field{display:grid;gap:6px}
+.err{color:var(--err);font-size:15px;min-height:1.4em}
+details summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:24px}
+details summary::-webkit-details-marker{display:none}
+details .i{transition:transform .25s cubic-bezier(.2,.8,.2,1)}details[open] .i{transform:rotate(180deg)}
+dialog{border:0;padding:0;margin:auto;color:inherit;max-width:none;max-height:none}
+dialog::backdrop{background:rgba(12,18,22,.6)}
+dialog[open]{animation:dlg .24s cubic-bezier(.2,.8,.2,1)}
+@keyframes dlg{from{opacity:0;transform:translateY(14px)}}
+#menu{position:fixed;inset:0;z-index:40;visibility:hidden;opacity:0;transition:opacity .22s ease-out,visibility 0s .22s;overflow:auto}
+#menu.open{visibility:visible;opacity:1;transition:opacity .22s ease-out}
+.burger{display:none}
+@media (max-width:960px){.burger{display:grid}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+:root{--font:'Gantari',Arial,sans-serif;--na:#052640;--ro:#d02535;--bg:#fff;--ink:#052640;--ch:#edf1f4;--focus:#d02535;--err:#a3122a;--gut:clamp(20px,4vw,64px);--max:1480px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;text-decoration:none;font-weight:600;transition:transform .16s cubic-bezier(.2,.8,.2,1),background-color .16s,color .16s}
+.btn:active{transform:scale(.97)}
+.nav{position:fixed;z-index:50;display:flex;align-items:center;gap:30px}
+.logo{text-decoration:none;margin-right:auto}
+.nav nav{display:flex;gap:28px}.nav nav a{text-decoration:none}
+.nav .btn{min-height:44px;padding:0 20px}
+.burger{width:44px;height:44px;place-items:center}
+@media (hover:hover) and (pointer:fine){.nav nav a:hover,footer a:hover,.logo:hover{text-decoration:underline;text-underline-offset:5px}}
+.nav.aperta{--sulmenu:1;background:none!important;box-shadow:none!important}
+.nav.aperta .logo{color:inherit}
+#menu{padding:110px var(--gut) 40px}
+#menu a{display:block;font-size:36px;text-decoration:none;padding:10px 0}
+#menu .tel{font-size:22px;margin-top:30px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(30px,6vw,110px)}
+.even{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pad{padding-block:clamp(80px,10vw,150px)}
+address{font-style:normal;line-height:1.9}address a{text-underline-offset:4px}
+form{display:grid;gap:12px}
+input:not([type=range]),textarea,select{width:100%;padding:13px 14px;min-height:50px;border-radius:0}
+form .btn{justify-self:start}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between}
+.vid{aspect-ratio:16/9}
+@media (max-width:960px){.nav nav,.nav .btn{display:none}.nav{gap:0}.two,.even{grid-template-columns:minmax(0,1fr)}}
+
+h1,h2,h3{font-weight:700;letter-spacing:-.045em}
+h2{font-size:clamp(42px,6.6vw,112px);line-height:.93}h3{font-size:clamp(23px,2vw,32px);letter-spacing:-.025em;line-height:1.12}
+.btn{background:var(--ro);color:#fff;border-radius:6px}
+.nav{inset:0 0 auto;padding:16px var(--gut);color:#fff;transition:background-color .25s,color .25s}.nav.su{background:rgba(255,255,255,.985);color:var(--ink)}
+.logo{font-weight:800;font-size:29px;letter-spacing:-.05em}.nav nav a{font-weight:500}
+#menu{background:var(--na);color:#fff}#menu a{font-weight:700;letter-spacing:-.04em}
+.hero{position:relative;height:100svh;min-height:690px;background:var(--na);color:#fff;overflow:hidden;--focus:#fff}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero .fermo{position:absolute;right:0;bottom:0;width:46%;height:58%;object-fit:cover;border-radius:10px 0 0 0}.vivo .fermo{display:none}
+.hero h1{position:absolute;left:var(--gut);top:clamp(92px,14vh,150px);font-size:min(9vw,17vh);line-height:.86;letter-spacing:-.06em}
+.hero h1 span{display:block}
+.banco{position:absolute;left:var(--gut);right:var(--gut);bottom:clamp(20px,3.4vw,46px);display:flex;gap:20px clamp(24px,4vw,70px);align-items:flex-end;flex-wrap:wrap}
+.banco .info{max-width:350px;flex:none}.banco .info p{font-size:19px;line-height:1.4;margin-bottom:18px}
+.regola{display:none;flex:1;min-width:300px;gap:18px 30px;align-items:center;background:#fff;color:var(--ink);padding:14px 22px;border-radius:10px;--focus:var(--ro)}.vivo .regola{display:flex}
+.regola label{display:flex;flex-direction:column;flex:1;font-weight:600;font-size:17px}
+.regola output{font-size:clamp(46px,5vw,80px);font-weight:800;letter-spacing:-.06em;line-height:.9;min-width:2.05em;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:38px;accent-color:var(--ro)}
+.mat{display:flex;gap:4px}.mat button{min-height:46px;padding:0 14px;border-radius:6px;font-weight:600;font-size:16px}.mat button[aria-pressed=true]{background:var(--na);color:#fff}
+.serv{padding-bottom:0}
+.serv .riga{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(24px,5vw,90px);align-items:center;margin-top:clamp(50px,7vw,120px)}.serv .riga:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.45fr)}.serv .riga:nth-child(even) .foto{order:2}
+.serv .foto{overflow:hidden}.serv img{width:100%}.serv .riga h3{font-size:clamp(34px,4.4vw,74px);letter-spacing:-.05em;line-height:.95}.serv .riga p{margin-top:16px;font-size:21px;max-width:26em}
+.uff{position:relative;color:#fff;margin-top:clamp(80px,10vw,150px)}.uff>img{width:100%;height:min(100svh,940px);object-fit:cover}.uff::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,38,64,.88),rgba(5,38,64,.05) 75%)}
+.uff .wrap{position:absolute;left:0;right:0;bottom:clamp(34px,6vw,90px);z-index:1}.uff p{font-size:clamp(20px,1.7vw,25px);max-width:36em;margin-top:22px}
+.mac{background:var(--ch)}.mac .due{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(30px,6vw,110px);margin-top:clamp(40px,5vw,80px);align-items:start}.mac .due>div{position:sticky;top:100px}.mac li{padding:18px 0;border-bottom:2px solid var(--ink)}.mac li p{margin-top:4px}
+.tre .two{align-items:center}.tre img{width:100%;border-radius:10px}.tre p{font-size:21px;margin-top:22px;max-width:38ch}
+.faq details{border-top:2px solid var(--ink);padding:20px 0}.faq details p{padding-top:12px;max-width:62ch}
+.cont{background:var(--ro);color:#fff;--focus:#fff}.cont input,.cont textarea{background:#fff;color:var(--ink);border:0;border-radius:6px}.cont .btn{background:var(--na)}.cont .err{color:#fff;font-weight:600}
+.cont .big{display:block;font-size:clamp(38px,5vw,84px);font-weight:800;letter-spacing:-.055em;text-decoration:none;margin:26px 0;line-height:1}
+footer{padding:34px 0;font-size:16px}
+@media (max-width:960px){.hero h1{font-size:min(13.2vw,9vh);top:88px}.banco{gap:14px}.banco .info{max-width:none;width:100%;order:2;display:flex;gap:16px;align-items:center}.banco .info p{margin:0;font-size:16px;line-height:1.35}.banco .info .btn{flex:none;padding:0 18px}.regola{flex-wrap:wrap;gap:6px 16px;padding:12px 16px;min-width:0;width:100%;flex:none}.regola output{font-size:48px}.mat{width:100%}.mat button{flex:1;padding:0 6px}
+.serv .riga,.serv .riga:nth-child(even),.mac .due{grid-template-columns:minmax(0,1fr)}.serv .riga:nth-child(even) .foto{order:0}.mac .due>div{position:static}.hero .fermo{width:100%;height:44%;bottom:26%;border-radius:0}}
+</style>
+</head>
+<body><script>document.documentElement.classList.add('js')</script><a class="skip" href="#main">Vai al contenuto</a>
+<header class="nav"><a class="logo" href="#main">Diemig</a><nav aria-label="Principale"><a href="#lavorazioni">Lavorazioni</a><a href="#macchine">Macchine</a><a href="#chi">Chi siamo</a></nav><a class="btn" href="#contatti">Mandateci il disegno</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#lavorazioni">Lavorazioni</a><a href="#macchine">Macchine</a><a href="#chi">Chi siamo</a><a href="#contatti">Mandateci il disegno</a><a class="tel" href="tel:+390577988129">0577 988129</a></div>
+<main id="main" tabindex="-1">
+<section class="hero" data-serie><img class="fermo" src="img/pezzi.webp" width="1600" height="1068" alt=""><canvas aria-hidden="true"></canvas>
+<h1><span>Ne serve uno?</span><span>O cinquecento?</span></h1>
+<div class="banco"><div class="info"><p>Componenti di precisione in ferro, alluminio e plastica, a Poggibonsi.</p><a class="btn" href="#contatti" data-usa>Mandateci il disegno</a></div>
+<div class="regola"><output for="qta" data-n>1</output><label for="qta">Quanti pezzi<input type="range" id="qta" min="0" max="100" value="0" step="1"></label><div class="mat" role="group" aria-label="Materiale"><button type="button" data-m="0" aria-pressed="false">Ferro</button><button type="button" data-m="1" aria-pressed="true">Alluminio</button><button type="button" data-m="2" aria-pressed="false">Plastica</button></div></div></div>
+</section>
+<section class="serv pad" id="lavorazioni"><div class="wrap"><h2 data-split>Dal disegno al pezzo montato</h2><div class="riga"><div class="foto"><img src="img/tornitura.webp" width="1600" height="1068" alt="Sei pezzi torniti in metallo e plastica su fondo bianco" loading=lazy></div><div><h3>Tornitura</h3><p>Dal perno alla flangia, fino a 670 mm di diametro e due metri di lunghezza.</p></div></div><div class="riga"><div class="foto"><img src="img/fresatura.webp" width="1600" height="1068" alt="Quattro pezzi fresati, tra cui una piastra con due fori alesati" loading=lazy></div><div><h3>Fresatura</h3><p>Centri di lavoro verticali e orizzontali, con corse fino a 3200 mm e quarto asse.</p></div></div><div class="riga"><div class="foto"><img src="img/saldatura.webp" width="1600" height="1068" alt="Scintille durante una lavorazione di carpenteria" loading=lazy></div><div><h3>Carpenteria e saldatura</h3><p>Strutture e particolari saldati, pronti per la lavorazione o già finiti.</p></div></div><div class="riga"><div class="foto"><img src="img/montaggio.webp" width="1600" height="1068" alt="Banco di montaggio con minuteria e un gruppo in lavorazione" loading=lazy></div><div><h3>Montaggio</h3><p>Vi consegniamo il gruppo assemblato, non solo i pezzi.</p></div></div><div class="riga"><div class="foto"><img src="img/collaudo.webp" width="1600" height="1068" alt="Il pezzo misurato con il tastatore della macchina di misura" loading=lazy></div><div><h3>Collaudo</h3><p>Macchina di misura Dea Scirocco con testa motorizzata, corse 1500 x 1000 x 900 mm.</p></div></div></div></section>
+<section class="uff"><img src="img/officina.webp" width="1600" height="1068" alt="L’officina di Diemig a Poggibonsi, con le macchine ai lati della corsia" loading=lazy><div class="wrap"><h2>Tutto nella stessa officina</h2><p>Lavoriamo per conto terzi: ogni progetto è fatto su misura del cliente, dalla prima prova alla serie.</p></div></section>
+<section class="mac pad" id="macchine"><div class="wrap"><h2 data-split>Che cosa ci sta in macchina</h2><div class="due"><div><div class="vid" data-video><video muted loop playsinline preload="none" poster="img/v-2241.jpg" width="1280" height="720"><source src="video/2241.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div><p style="margin-top:16px">Misure in millimetri.</p></div><ul><li><h3>Tornio Doosan Puma 480 LM</h3><p>diametro 670, lunghezza 2000</p></li><li><h3>Tornio Daewoo Puma 20</h3><p>diametro 320, lunghezza 1020</p></li><li><h3>Tornio Daewoo Puma 230ms</h3><p>diametro 250, lunghezza 500, utensili motorizzati e contromandrino</p></li><li><h3>Tornio Romi G20</h3><p>diametro 280, lunghezza 540</p></li><li><h3>Centro orizzontale e verticale FIL</h3><p>corse 2500 x 1000 x 1500, tavola girevole</p></li><li><h3>Centro verticale Fagima Fast</h3><p>corse 3200 x 700 x 500</p></li><li><h3>Centro verticale Doosan DNM 650 II</h3><p>corse 1200 x 650 x 650, quarto asse</p></li><li><h3>Centro verticale Awea BM850</h3><p>corse 800 x 600 x 600</p></li><li><h3>Centro pallettizzato Daewoo Ace VC400</h3><p>corse 560 x 400 x 570</p></li></ul></div></div></section>
+<section class="tre pad" id="chi"><div class="wrap two even"><div><img src="img/squadra.webp" width="900" height="652" alt="Tre persone di Diemig a braccia conserte in officina" loading=lazy></div><div><h2 data-split>Officina da tre generazioni</h2><p>Diemig è un’azienda giovane con un mestiere imparato in famiglia. Prendiamo in carico tutto: progetto, lavorazione, montaggio e controllo.</p></div></div></section>
+<section class="faq pad" style="padding-top:0"><div class="wrap two"><h2>Prima di ordinare</h2><div><details><summary><h3>Fate anche un solo pezzo?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Sì. Partiamo dal pezzo unico e arriviamo a produzioni in serie.</p></details><details><summary><h3>Che materiali lavorate?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Ferro, alluminio e plastica.</p></details><details><summary><h3>Quanto ci mettete?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Dipende dal pezzo e dalla quantità. Gestiamo gli ordini in fretta e rispettiamo anche consegne brevi: mandateci il disegno e vi diciamo la data.</p></details><details><summary><h3>Consegnate i pezzi già montati?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Sì, abbiamo un reparto di montaggio. Prima di partire i pezzi passano dalla macchina di misura.</p></details></div></div></section>
+<section class="cont pad" id="contatti"><div class="wrap two"><div><h2 data-split>Quanti ve ne servono?</h2><a class="big" href="tel:+390577988129">0577 988129</a><address>Via Piemonte 9<br>53036 Poggibonsi (SI)<br><a href="mailto:info@diemig.it">info@diemig.it</a><br><a href="https://www.google.com/maps/search/?api=1&amp;query=Diemig+Tecnomeccanica+Via+Piemonte+9+Poggibonsi" target="_blank" rel="noopener">Apri in Google Maps</a></address></div>
+<form data-mail="info@diemig.it" data-subject="Richiesta dal sito"><div class="field"><label for="nome">Nome e azienda</label><input id="nome" name="nome" type="text" required aria-describedby="nome-e" autocomplete='name'><span class="err" id="nome-e"></span></div><div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required aria-describedby="email-e" autocomplete='email'><span class="err" id="email-e"></span></div><div class="field"><label for="telefono">Telefono (facoltativo)</label><input id="telefono" name="telefono" type="tel" aria-describedby="telefono-e" autocomplete='tel'><span class="err" id="telefono-e"></span></div><div class="field"><label for="messaggio">Che pezzo vi serve? Materiale, misure, quantità</label><textarea id="messaggio" name="messaggio" rows="5" required aria-describedby="messaggio-e" ></textarea><span class="err" id="messaggio-e"></span></div><button class="btn">Prepara l’email</button><p role="status"></p></form></div></section>
+</main><footer><div class="wrap"><span>Diemig Tecnomeccanica Srl, Poggibonsi</span><span>Il disegno si allega all’email, prima di inviarla.</span></div></footer></body></html>

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Maep, utensili speciali a disegno a Certaldo</title>
+<meta name="description" content="Progettazione e costruzione di utensili speciali in metallo duro e HSS, affilatura CNC, rivestimenti antiusura e marcatura laser. Maep, Certaldo (FI).">
+<meta property="og:title" content="Maep, utensili speciali a disegno a Certaldo">
+<meta property="og:description" content="Progettazione e costruzione di utensili speciali in metallo duro e HSS, affilatura CNC, rivestimenti antiusura e marcatura laser. Maep, Certaldo (FI).">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ff6a1f">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%278%27%20fill%3D%27%23ff6a1f%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Arial%2Csans-serif%27%20font-size%3D%2740%27%20font-weight%3D%27700%27%20fill%3D%27%23fff%27%20text-anchor%3D%27middle%27%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400..800&display=swap">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Maep Srl", "telephone": "+39 0571 651219", "email": "info@maepsrl.it", "foundingDate": "2010", "address": {"@type": "PostalAddress", "streetAddress": "Via Liguria 27", "postalCode": "50052", "addressLocality": "Certaldo", "addressRegion": "FI", "addressCountry": "IT"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Che cosa vi serve per un preventivo?", "acceptedAnswer": {"@type": "Answer", "text": "Il disegno dell’utensile, anche in formato DXF, oppure il disegno del pezzo che dovete lavorare. Potete mandarlo a preventivi@maepsrl.it."}}, {"@type": "Question", "name": "In quali materiali costruite gli utensili?", "acceptedAnswer": {"@type": "Answer", "text": "In metallo duro (HM) e in acciaio rapido (HSS)."}}, {"@type": "Question", "name": "Riaffilate anche utensili comprati altrove?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Ripristiniamo, rigeneriamo e modifichiamo utensili usurati, sia standard sia speciali: frese, punte, maschi e tutto quello che riguarda il settore meccanico."}}, {"@type": "Question", "name": "Posso vedere l’utensile prima che venga costruito?", "acceptedAnswer": {"@type": "Answer", "text": "Prima di costruirlo lo generiamo e lo proviamo in una simulazione 3D della macchina, partendo dal disegno."}}]}</script>
+<script src="../shared/js/gsap.min.js" defer></script>
+<script src="../shared/js/ScrollTrigger.min.js" defer></script>
+<script src="../shared/js/lenis.min.js" defer></script>
+<script src="../shared/js/scena.js" defer></script>
+<script src="../shared/js/tre.js" defer></script>
+<script src="sito.js" defer></script>
+<style>
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:90px}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-stopped{overflow:hidden}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+h1,h2,h3{text-wrap:balance;line-height:1.08}
+p{text-wrap:pretty}
+ul,ol{padding:0;list-style:none}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+[hidden]{display:none!important}
+section,footer{scroll-margin-top:84px}
+[tabindex="-1"]:focus{outline:none}
+.w{display:inline-block;will-change:transform}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.i{width:22px;height:22px;flex:none}
+.skip{position:absolute;left:12px;top:-80px;z-index:100;background:var(--ink);color:var(--bg);padding:12px 18px}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{width:min(100% - 2*var(--gut),var(--max));margin-inline:auto}
+.vid{position:relative;overflow:hidden}
+.vid video{width:100%;height:100%;object-fit:cover}
+.vid>button{position:absolute;right:20px;bottom:20px;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.55);color:#fff;z-index:2}
+.vid>button .play,.vid>button.paused .pause{display:none}.vid>button.paused .play{display:block}
+.field{display:grid;gap:6px}
+.err{color:var(--err);font-size:15px;min-height:1.4em}
+details summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:24px}
+details summary::-webkit-details-marker{display:none}
+details .i{transition:transform .25s cubic-bezier(.2,.8,.2,1)}details[open] .i{transform:rotate(180deg)}
+dialog{border:0;padding:0;margin:auto;color:inherit;max-width:none;max-height:none}
+dialog::backdrop{background:rgba(12,18,22,.6)}
+dialog[open]{animation:dlg .24s cubic-bezier(.2,.8,.2,1)}
+@keyframes dlg{from{opacity:0;transform:translateY(14px)}}
+#menu{position:fixed;inset:0;z-index:40;visibility:hidden;opacity:0;transition:opacity .22s ease-out,visibility 0s .22s;overflow:auto}
+#menu.open{visibility:visible;opacity:1;transition:opacity .22s ease-out}
+.burger{display:none}
+@media (max-width:960px){.burger{display:grid}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+:root{--font:'Host Grotesk',Arial,sans-serif;--bg:#fff;--ink:#1c0d05;--ar:#ff6a1f;--sc:#e8edf0;--focus:#1c0d05;--err:#a30d0d;--gut:clamp(20px,4vw,64px);--max:1500px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;text-decoration:none;font-weight:600;transition:transform .16s cubic-bezier(.2,.8,.2,1),background-color .16s,color .16s}
+.btn:active{transform:scale(.97)}
+.nav{position:fixed;z-index:50;display:flex;align-items:center;gap:30px}
+.logo{text-decoration:none;margin-right:auto}
+.nav nav{display:flex;gap:28px}.nav nav a{text-decoration:none}
+.nav .btn{min-height:44px;padding:0 20px}
+.burger{width:44px;height:44px;place-items:center}
+@media (hover:hover) and (pointer:fine){.nav nav a:hover,footer a:hover,.logo:hover{text-decoration:underline;text-underline-offset:5px}}
+.nav.aperta{--sulmenu:1;background:none!important;box-shadow:none!important}
+.nav.aperta .logo{color:inherit}
+#menu{padding:110px var(--gut) 40px}
+#menu a{display:block;font-size:36px;text-decoration:none;padding:10px 0}
+#menu .tel{font-size:22px;margin-top:30px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(30px,6vw,110px)}
+.even{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pad{padding-block:clamp(80px,10vw,150px)}
+address{font-style:normal;line-height:1.9}address a{text-underline-offset:4px}
+form{display:grid;gap:12px}
+input:not([type=range]),textarea,select{width:100%;padding:13px 14px;min-height:50px;border-radius:0}
+form .btn{justify-self:start}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between}
+.vid{aspect-ratio:16/9}
+@media (max-width:960px){.nav nav,.nav .btn{display:none}.nav{gap:0}.two,.even{grid-template-columns:minmax(0,1fr)}}
+
+h1,h2,h3{font-weight:600;letter-spacing:-.045em}
+h2{font-size:clamp(40px,6.4vw,108px);line-height:.95}h3{font-size:clamp(22px,1.8vw,28px);letter-spacing:-.025em;line-height:1.15}
+.btn{background:var(--ink);color:#fff;border-radius:99px}.btn.b{background:#fff;color:var(--ink)}
+.nav{inset:0 0 auto;padding:16px var(--gut);transition:background-color .25s}.nav.su{background:rgba(255,255,255,.985)}
+.logo{font-weight:800;font-size:30px;letter-spacing:-.07em}.nav nav a{font-weight:500}
+#menu{background:var(--ar)}#menu a{font-weight:600;letter-spacing:-.04em}
+.hero{position:relative;height:100svh;min-height:680px;background:var(--ar);overflow:hidden}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero h1{position:absolute;left:var(--gut);top:clamp(92px,13vh,140px);font-size:min(9.6vw,17.5vh);line-height:.86;letter-spacing:-.065em}
+.hero h1 span{display:block}
+.fermo{position:absolute;right:23vw;bottom:calc(46% - 23vw);height:46vw;transform:rotate(-90deg);transform-origin:center;display:none}
+html:not(.js) .fermo,.senza .fermo{display:block}
+.pt{position:absolute;left:0;top:0;width:56px;height:56px;margin:-28px 0 0 -28px;padding:0;touch-action:none;cursor:grab;display:none;place-items:center;border-radius:50%}
+.vivo .pt{display:grid}.pt:active{cursor:grabbing}
+.pt i{width:24px;height:24px;border-radius:50%;background:#fff;border:6px solid var(--ink);transition:transform .16s cubic-bezier(.2,.8,.2,1)}.pt:hover i,.pt:active i{transform:scale(1.25)}
+.pt b{position:absolute;bottom:52px;left:50%;transform:translateX(-50%);font-size:17px;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.banco{position:absolute;left:var(--gut);right:var(--gut);bottom:clamp(20px,3vw,40px);display:flex;gap:16px 34px;align-items:center;flex-wrap:wrap}
+.banco p{max-width:34ch;font-size:19px;line-height:1.35;font-weight:500}.banco .btn{flex:none}
+.colori{display:none;gap:8px;margin-left:auto;align-items:center}.vivo .colori{display:flex}
+.colori button{width:44px;height:44px;border-radius:50%;border:3px solid transparent;padding:4px;display:grid}.colori button i{border-radius:50%;background:var(--c);width:100%;height:100%}.colori button[aria-pressed=true]{border-color:var(--ink)}
+.colori span{font-weight:500;min-width:8.6em;text-align:right;margin-right:8px}
+.rast .testa{display:flex;flex-wrap:wrap;gap:24px 60px;align-items:flex-end;justify-content:space-between}
+.fil{display:flex;gap:8px;flex-wrap:wrap}.fil button{min-height:48px;padding:0 20px;border-radius:99px;background:var(--sc);font-weight:500}.fil button[aria-pressed=true]{background:var(--ink);color:#fff}
+.fila{display:flex;gap:clamp(34px,4.4vw,76px);align-items:flex-end;overflow-x:auto;padding:60px var(--gut) 34px;scrollbar-width:thin;scrollbar-color:var(--ink) transparent;cursor:grab}
+.fila.tira{cursor:grabbing;user-select:none}
+.fila figure{margin:0;flex:none;text-align:center;display:grid;justify-items:center;gap:22px}
+.fila img{height:clamp(340px,58vh,600px);width:auto;pointer-events:none;transition:transform .28s cubic-bezier(.2,.8,.2,1)}
+@media (hover:hover) and (pointer:fine){.fila figure:hover img{transform:translateY(-16px)}}
+.fila figcaption{font-weight:500;font-size:17px;line-height:1.25;max-width:8.5em;min-height:2.6em}
+.affi{background:var(--ink);color:#fff;--focus:#fff}
+.affi .vid{aspect-ratio:21/9;border-radius:0}.affi .two{margin-top:clamp(36px,5vw,80px)}.affi li{font-size:clamp(24px,2.6vw,40px);font-weight:500;letter-spacing:-.03em;padding:12px 0;line-height:1.2}
+.affi .two p{font-size:20px;max-width:42ch}
+.riv .cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(40px,5vw,80px)}
+.riv .cols div{height:clamp(420px,72vh,760px);position:relative;overflow:hidden;background:var(--c)}
+.riv .cols img{position:absolute;top:110px;left:50%;height:150%;width:auto;max-width:none;transform:translateX(-50%)}
+.riv .cols h3{position:absolute;left:24px;top:22px;z-index:1}
+.riv p{max-width:46ch;font-size:20px;margin-top:24px}
+.tec .due{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,3vw,48px);margin-top:clamp(40px,5vw,80px)}.tec .due img{width:100%;aspect-ratio:16/9;object-fit:cover}.tec .due h3{margin:20px 0 8px}.tec .due p{max-width:50ch}
+.striscia{overflow:hidden}.striscia img{width:100%;min-height:240px;object-fit:cover}
+.chi .two{align-items:center}.chi p{font-size:20px;margin-top:22px;max-width:44ch}.chi img{width:100%}
+.faq{background:var(--sc)}.faq details{border-top:2px solid var(--ink);padding:20px 0}.faq details p{padding-top:12px;max-width:62ch}
+.cont{background:var(--ar)}.cont input,.cont textarea{background:#fff;border:0}.cont .btn{border-radius:99px}
+.cont .big{display:block;font-size:clamp(36px,4.6vw,72px);font-weight:600;letter-spacing:-.05em;text-decoration:none;margin:26px 0;line-height:1}
+.cont .err{color:var(--ink);font-weight:600}
+footer{padding:34px 0;font-size:16px}
+@media (max-width:960px){.hero h1{font-size:min(17.5vw,12.4vh);top:96px}.riv .cols{grid-template-columns:repeat(2,minmax(0,1fr))}.riv .cols div{height:62vw;min-height:300px}.riv .cols img{top:80px}.affi .vid{aspect-ratio:4/3}}
+@media (max-width:700px){.tec .due{grid-template-columns:minmax(0,1fr)}.banco p{font-size:17px}.colori{margin-left:0;width:100%}.colori span{order:2;text-align:left;margin-left:6px}.fila img{height:380px}.pt b{font-size:15px}}
+</style>
+</head>
+<body><script>document.documentElement.classList.add('js')</script><a class="skip" href="#main">Vai al contenuto</a>
+<header class="nav"><a class="logo" href="#main">Maep</a><nav aria-label="Principale"><a href="#utensili">Utensili</a><a href="#affilatura">Affilatura</a><a href="#rivestimenti">Rivestimenti</a><a href="#tecnologia">Tecnologia</a><a href="#azienda">Azienda</a></nav><a class="btn" href="#contatti">Mandateci il disegno</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#utensili">Utensili</a><a href="#affilatura">Affilatura</a><a href="#rivestimenti">Rivestimenti</a><a href="#tecnologia">Tecnologia</a><a href="#azienda">Azienda</a><a href="#contatti">Mandateci il disegno</a><a class="tel" href="tel:+390571651219">0571 651219</a></div>
+<main id="main" tabindex="-1">
+<section class="hero" data-utensile>
+<canvas aria-hidden="true"></canvas><img class="fermo" src="img/u6.webp" alt="" width="68" height="466">
+<h1><span>Disegnatelo.</span><span>Lo costruiamo.</span></h1>
+<button type="button" class="pt" role="slider" aria-orientation="vertical" aria-label="Diametro in punta" aria-valuemin="4" aria-valuemax="40"><i></i><b></b></button><button type="button" class="pt" role="slider" aria-orientation="vertical" aria-label="Diametro del primo gradino" aria-valuemin="4" aria-valuemax="40"><i></i><b></b></button><button type="button" class="pt" role="slider" aria-orientation="vertical" aria-label="Diametro del secondo gradino" aria-valuemin="4" aria-valuemax="40"><i></i><b></b></button><button type="button" class="pt" role="slider" aria-orientation="vertical" aria-label="Diametro del tagliente" aria-valuemin="4" aria-valuemax="40"><i></i><b></b></button>
+<div class="banco"><a class="btn" href="#contatti" data-usa>Mandateci il disegno</a><p>Utensili speciali su misura, a Certaldo. Tirate i punti e date forma al vostro.</p>
+<div class="colori" role="group" aria-label="Rivestimento"><span data-nome aria-live="polite"></span><button type="button" style="--c:#b9bfc5" data-c="0" aria-label="Senza rivestimento"><i></i></button><button type="button" style="--c:#e3b21c" data-c="1" aria-label="Rivestimento oro"><i></i></button><button type="button" style="--c:#7a3f38" data-c="2" aria-label="Rivestimento bruno"><i></i></button><button type="button" style="--c:#20242c" data-c="3" aria-label="Rivestimento nero"><i></i></button></div></div>
+</section>
+<section class="rast pad" id="utensili" data-filter-group style="padding-bottom:40px"><div class="wrap testa"><h2 data-split>Usciti dalla nostra officina</h2><div class="fil" role="group" aria-label="Tipo di utensile"><button type="button" data-filter="*" aria-pressed="true">Tutti</button><button type="button" data-filter="f">Frese</button><button type="button" data-filter="p">Punte</button><button type="button" data-filter="v">Utensili vari</button></div></div>
+<div class="fila" data-fila tabindex="0" role="region" aria-label="Utensili costruiti da Maep"><figure data-cat="p"><img src="img/u1.webp" width="87" height="745" alt="Punta testa piatta" loading=lazy><figcaption>Punta testa piatta</figcaption></figure><figure data-cat="p"><img src="img/u6.webp" width="107" height="743" alt="Punta a gradino" loading=lazy><figcaption>Punta a gradino</figcaption></figure><figure data-cat="f"><img src="img/u9.webp" width="131" height="749" alt="Fresa sferica" loading=lazy><figcaption>Fresa sferica</figcaption></figure><figure data-cat="f"><img src="img/u7.webp" width="93" height="737" alt="Fresa a sgrossare" loading=lazy><figcaption>Fresa a sgrossare</figcaption></figure><figure data-cat="v"><img src="img/u20.webp" width="268" height="768" alt="Utensile per boccole" loading=lazy><figcaption>Utensile per boccole</figcaption></figure><figure data-cat="f"><img src="img/u5.webp" width="109" height="740" alt="Fresa a T" loading=lazy><figcaption>Fresa a T</figcaption></figure><figure data-cat="f"><img src="img/u15.webp" width="100" height="738" alt="Fresa raggiata" loading=lazy><figcaption>Fresa raggiata</figcaption></figure><figure data-cat="f"><img src="img/u47.webp" width="179" height="758" alt="Fresa a coda di rondine" loading=lazy><figcaption>Fresa a coda di rondine</figcaption></figure><figure data-cat="p"><img src="img/u2.webp" width="134" height="727" alt="Punta sede valvola" loading=lazy><figcaption>Punta sede valvola</figcaption></figure><figure data-cat="f"><img src="img/u11.webp" width="100" height="752" alt="Fresa per finitura" loading=lazy><figcaption>Fresa per finitura</figcaption></figure><figure data-cat="v"><img src="img/u18.webp" width="97" height="743" alt="Utensile sagomato" loading=lazy><figcaption>Utensile sagomato</figcaption></figure><figure data-cat="f"><img src="img/u43.webp" width="82" height="763" alt="Fresa per smussi tiro/spinta" loading=lazy><figcaption>Fresa per smussi tiro/spinta</figcaption></figure><figure data-cat="p"><img src="img/u49.webp" width="190" height="756" alt="Punta per lamature" loading=lazy><figcaption>Punta per lamature</figcaption></figure><figure data-cat="f"><img src="img/u3.webp" width="100" height="744" alt="Fresa per contornatura" loading=lazy><figcaption>Fresa per contornatura</figcaption></figure><figure data-cat="f"><img src="img/u13.webp" width="107" height="712" alt="Fresa a T per ottone" loading=lazy><figcaption>Fresa a T per ottone</figcaption></figure><figure data-cat="v"><img src="img/u8.webp" width="190" height="742" alt="Utensile per boccole" loading=lazy><figcaption>Utensile per boccole</figcaption></figure><figure data-cat="f"><img src="img/u30.webp" width="63" height="769" alt="Fresa da stampi" loading=lazy><figcaption>Fresa da stampi</figcaption></figure><figure data-cat="p"><img src="img/u48.webp" width="148" height="755" alt="Punta sede valvola" loading=lazy><figcaption>Punta sede valvola</figcaption></figure><figure data-cat="v"><img src="img/u14.webp" width="100" height="745" alt="Utensile per gole trafile" loading=lazy><figcaption>Utensile per gole trafile</figcaption></figure><figure data-cat="f"><img src="img/u22.webp" width="150" height="754" alt="Fresa doppio smusso" loading=lazy><figcaption>Fresa doppio smusso</figcaption></figure><figure data-cat="v"><img src="img/u12.webp" width="79" height="748" alt="Alesatore lappatore" loading=lazy><figcaption>Alesatore lappatore</figcaption></figure><figure data-cat="f"><img src="img/u26.webp" width="110" height="769" alt="Fresa 3T lappata" loading=lazy><figcaption>Fresa 3T lappata</figcaption></figure><figure data-cat="v"><img src="img/u17.webp" width="98" height="749" alt="Bulino per incisioni" loading=lazy><figcaption>Bulino per incisioni</figcaption></figure><figure data-cat="f"><img src="img/u28.webp" width="71" height="760" alt="Fresa monotagliente" loading=lazy><figcaption>Fresa monotagliente</figcaption></figure><figure data-cat="f"><img src="img/u4.webp" width="109" height="732" alt="Fresa per contornatura" loading=lazy><figcaption>Fresa per contornatura</figcaption></figure><figure data-cat="f"><img src="img/u16.webp" width="84" height="731" alt="Fresa sede o-ring" loading=lazy><figcaption>Fresa sede o-ring</figcaption></figure><figure data-cat="f"><img src="img/u31.webp" width="97" height="749" alt="Fresa per ottone lappata" loading=lazy><figcaption>Fresa per ottone lappata</figcaption></figure><figure data-cat="v"><img src="img/u45.webp" width="111" height="757" alt="Utensile per calzature" loading=lazy><figcaption>Utensile per calzature</figcaption></figure><figure data-cat="v"><img src="img/u40.webp" width="102" height="773" alt="Distruggi maschi" loading=lazy><figcaption>Distruggi maschi</figcaption></figure><figure data-cat="v"><img src="img/u50.webp" width="207" height="744" alt="Utensile per boccole" loading=lazy><figcaption>Utensile per boccole</figcaption></figure><figure data-cat="f"><img src="img/u34.webp" width="97" height="766" alt="Fresa per ottone lappata" loading=lazy><figcaption>Fresa per ottone lappata</figcaption></figure><figure data-cat="f"><img src="img/u38.webp" width="96" height="764" alt="Fresa per ottone lappata" loading=lazy><figcaption>Fresa per ottone lappata</figcaption></figure><figure data-cat="v"><img src="img/u19.webp" width="70" height="757" alt="Bulino per incisioni" loading=lazy><figcaption>Bulino per incisioni</figcaption></figure></div></section>
+<section class="affi pad" id="affilatura" style="padding-top:0"><div class="vid" data-video><video muted loop playsinline preload="none" poster="img/v-2248.jpg" width="1280" height="720"><source src="video/2248.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div><div class="wrap"><div class="two even"><h2 data-split>Consumato non vuol dire finito</h2><div><p>Riportiamo l’utensile usurato alle sue caratteristiche originali, su macchine CNC. Lo rigeneriamo o lo modifichiamo, che sia standard o speciale.</p><ul style="margin-top:26px"><li>Frese</li><li>Punte</li><li>Maschi</li><li>Utensili speciali</li></ul></div></div></div></section>
+<section class="riv pad" id="rivestimenti" style="padding-bottom:0"><div class="wrap"><h2 data-split>Il rivestimento giusto lo fa durare di più</h2><p>Con aziende specializzate nei trattamenti superficiali applichiamo rivestimenti PVD antiusura, su utensili nuovi e rigenerati. Il tipo si sceglie in base alla lavorazione.</p></div><div class="cols"><div style="--c:#e8edf0"><h3>Senza rivestimento</h3><img src="img/u48.webp" width="148" height="755" alt="Utensile Maep, finitura senza rivestimento" loading=lazy></div><div style="--c:#fbe9ae"><h3>Oro</h3><img src="img/u1.webp" width="87" height="745" alt="Utensile Maep, finitura oro" loading=lazy></div><div style="--c:#f0d5cc"><h3>Bruno</h3><img src="img/u6.webp" width="107" height="743" alt="Utensile Maep, finitura bruno" loading=lazy></div><div style="--c:#ccd2da"><h3>Nero</h3><img src="img/u7.webp" width="93" height="737" alt="Utensile Maep, finitura nero" loading=lazy></div></div></section>
+<section class="tec pad" id="tecnologia"><div class="wrap"><h2 data-split>Prima lo proviamo in 3D, poi tagliamo il metallo</h2><div class="due"><div><img src="img/cnc.webp" width="1200" height="667" alt="Affilatrice CNC al lavoro, con la simulazione 3D dell’utensile sullo schermo" loading=lazy><h3>Dal DXF alla simulazione</h3><p>La forma, anche complessa, parte dal vostro disegno in DXF. Prima di costruire l’utensile lo generiamo e lo proviamo sulla macchina virtuale.</p></div><div><img src="img/misura.webp" width="1200" height="667" alt="Banco di misura con il profilo dell’utensile ingrandito a schermo" loading=lazy><h3>Misurato, non a occhio</h3><p>Controlliamo ogni utensile con strumenti di misura di ultima generazione, fino al collaudo.</p></div></div></div></section>
+<div class="striscia"><img src="img/officina.webp" width="2000" height="468" alt="Le macchine di misura e affilatura nell’officina Maep" loading=lazy></div>
+<section class="chi pad" id="azienda"><div class="wrap two even"><div><h2 data-split>A Certaldo dal 2010</h2><p>Maep nasce nel 2010 da soci che costruivano e affilavano utensili già da vent’anni. Oggi fornisce aziende importanti della meccanica di precisione.</p><p>Facciamo anche marcature laser per piccoli particolari.</p></div><div><img src="img/sede.webp" width="1274" height="689" alt="La sede di Maep a Certaldo" loading=lazy></div></div></section>
+<section class="faq pad"><div class="wrap two"><h2>Prima di scriverci</h2><div><details><summary><h3>Che cosa vi serve per un preventivo?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Il disegno dell’utensile, anche in formato DXF, oppure il disegno del pezzo che dovete lavorare. Potete mandarlo a preventivi@maepsrl.it.</p></details><details><summary><h3>In quali materiali costruite gli utensili?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>In metallo duro (HM) e in acciaio rapido (HSS).</p></details><details><summary><h3>Riaffilate anche utensili comprati altrove?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Sì. Ripristiniamo, rigeneriamo e modifichiamo utensili usurati, sia standard sia speciali: frese, punte, maschi e tutto quello che riguarda il settore meccanico.</p></details><details><summary><h3>Posso vedere l’utensile prima che venga costruito?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Prima di costruirlo lo generiamo e lo proviamo in una simulazione 3D della macchina, partendo dal disegno.</p></details></div></div></section>
+<section class="cont pad" id="contatti"><div class="wrap two"><div><h2 data-split>Mandateci il disegno</h2><a class="big" href="tel:+390571651219">0571 651219</a><address>Preventivi: <a href="mailto:preventivi@maepsrl.it">preventivi@maepsrl.it</a><br>Ufficio tecnico: <a href="mailto:ufficiotecnico@maepsrl.it">ufficiotecnico@maepsrl.it</a><br>Informazioni: <a href="mailto:info@maepsrl.it">info@maepsrl.it</a><br>Via Liguria 27, 50052 Certaldo (FI)<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Maep+Srl+Via+Liguria+27+Certaldo" target="_blank" rel="noopener">Apri in Google Maps</a></address></div>
+<form data-mail="preventivi@maepsrl.it" data-subject="Richiesta utensile speciale"><div class="field"><label for="nome">Nome e azienda</label><input id="nome" name="nome" type="text" required aria-describedby="nome-e" autocomplete='name'><span class="err" id="nome-e"></span></div><div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required aria-describedby="email-e" autocomplete='email'><span class="err" id="email-e"></span></div><div class="field"><label for="telefono">Telefono (facoltativo)</label><input id="telefono" name="telefono" type="tel" aria-describedby="telefono-e" autocomplete='tel'><span class="err" id="telefono-e"></span></div><div class="field"><label for="messaggio">Che lavorazione dovete fare? Materiale, misure, quantità</label><textarea id="messaggio" name="messaggio" rows="5" required aria-describedby="messaggio-e" ></textarea><span class="err" id="messaggio-e"></span></div><button class="btn">Prepara l’email</button><p role="status"></p></form></div></section>
+</main><footer><div class="wrap"><span>Maep Srl, Certaldo</span><span>Il disegno si allega all’email, prima di inviarla.</span></div></footer></body></html>

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Arredomec, scale e balaustre in acciaio a Monteriggioni</title>
+<meta name="description" content="Scale elicoidali, lineari e a sbalzo, balaustre, infissi e pezzi speciali in acciaio inox, ferro e ottone. Costruiti su misura a Monteriggioni, vicino Siena.">
+<meta property="og:title" content="Arredomec, scale e balaustre in acciaio a Monteriggioni">
+<meta property="og:description" content="Scale elicoidali, lineari e a sbalzo, balaustre, infissi e pezzi speciali in acciaio inox, ferro e ottone. Costruiti su misura a Monteriggioni, vicino Siena.">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ad1f2d">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%278%27%20fill%3D%27%23ad1f2d%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Arial%2Csans-serif%27%20font-size%3D%2740%27%20font-weight%3D%27700%27%20fill%3D%27%23fff%27%20text-anchor%3D%27middle%27%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:wght@500;600&display=swap">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "name": "Arredomec Srl", "telephone": "+39 0577 304771", "email": "info@arredomec.it", "vatID": "00858570526", "address": {"@type": "PostalAddress", "streetAddress": "Strada di Rigoni 1", "postalCode": "53035", "addressLocality": "Monteriggioni", "addressRegion": "SI", "addressCountry": "IT"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Fate solo scale a chiocciola?", "acceptedAnswer": {"@type": "Answer", "text": "No. Costruiamo scale elicoidali, lineari e a sbalzo, balaustre, corrimano, infissi e pezzi speciali."}}, {"@type": "Question", "name": "Quali materiali si possono usare?", "acceptedAnswer": {"@type": "Answer", "text": "Per la struttura acciaio inox lucido o satinato, ferro verniciato o trattato a cera, ottone. Per i gradini cristallo, rovere, teak o ferro."}}, {"@type": "Question", "name": "Vanno bene anche all’esterno?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Una delle scale che trovate qui sopra è in giardino, in ferro verniciato con gradini in teak e una finitura ecologica per esterni."}}, {"@type": "Question", "name": "Ci serve già un disegno?", "acceptedAnswer": {"@type": "Answer", "text": "Aiuta, ma non è obbligatorio. Bastano due foto dello spazio, l’altezza da pavimento a pavimento e un’idea di cosa vi piace."}}, {"@type": "Question", "name": "Lavorate con architetti e imprese?", "acceptedAnswer": {"@type": "Answer", "text": "Sì, e con privati. Seguiamo il vostro progetto oppure vi proponiamo noi una soluzione."}}]}</script>
+<script src="../shared/js/gsap.min.js" defer></script>
+<script src="../shared/js/ScrollTrigger.min.js" defer></script>
+<script src="../shared/js/lenis.min.js" defer></script>
+<script src="../shared/js/scena.js" defer></script>
+<script src="../shared/js/tre.js" defer></script>
+<script src="sito.js" defer></script>
+<style>
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:90px}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-stopped{overflow:hidden}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+h1,h2,h3{text-wrap:balance;line-height:1.08}
+p{text-wrap:pretty}
+ul,ol{padding:0;list-style:none}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+[hidden]{display:none!important}
+section,footer{scroll-margin-top:84px}
+[tabindex="-1"]:focus{outline:none}
+.w{display:inline-block;will-change:transform}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.i{width:22px;height:22px;flex:none}
+.skip{position:absolute;left:12px;top:-80px;z-index:100;background:var(--ink);color:var(--bg);padding:12px 18px}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{width:min(100% - 2*var(--gut),var(--max));margin-inline:auto}
+.vid{position:relative;overflow:hidden}
+.vid video{width:100%;height:100%;object-fit:cover}
+.vid>button{position:absolute;right:20px;bottom:20px;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.55);color:#fff;z-index:2}
+.vid>button .play,.vid>button.paused .pause{display:none}.vid>button.paused .play{display:block}
+.field{display:grid;gap:6px}
+.err{color:var(--err);font-size:15px;min-height:1.4em}
+details summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:24px}
+details summary::-webkit-details-marker{display:none}
+details .i{transition:transform .25s cubic-bezier(.2,.8,.2,1)}details[open] .i{transform:rotate(180deg)}
+dialog{border:0;padding:0;margin:auto;color:inherit;max-width:none;max-height:none}
+dialog::backdrop{background:rgba(12,18,22,.6)}
+dialog[open]{animation:dlg .24s cubic-bezier(.2,.8,.2,1)}
+@keyframes dlg{from{opacity:0;transform:translateY(14px)}}
+#menu{position:fixed;inset:0;z-index:40;visibility:hidden;opacity:0;transition:opacity .22s ease-out,visibility 0s .22s;overflow:auto}
+#menu.open{visibility:visible;opacity:1;transition:opacity .22s ease-out}
+.burger{display:none}
+@media (max-width:960px){.burger{display:grid}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;text-decoration:none;font-weight:600;transition:transform .16s cubic-bezier(.2,.8,.2,1),background-color .16s,color .16s}
+.btn:active{transform:scale(.97)}
+.nav{position:fixed;z-index:50;display:flex;align-items:center;gap:30px}
+.logo{text-decoration:none;margin-right:auto}
+.nav nav{display:flex;gap:28px}.nav nav a{text-decoration:none}
+.nav .btn{min-height:44px;padding:0 20px}
+.burger{width:44px;height:44px;place-items:center}
+@media (hover:hover) and (pointer:fine){.nav nav a:hover,footer a:hover,.logo:hover{text-decoration:underline;text-underline-offset:5px}}
+.nav.aperta{--sulmenu:1;background:none!important;box-shadow:none!important}
+.nav.aperta .logo{color:inherit}
+#menu{padding:110px var(--gut) 40px}
+#menu a{display:block;font-size:36px;text-decoration:none;padding:10px 0}
+#menu .tel{font-size:22px;margin-top:30px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(30px,6vw,110px)}
+.even{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pad{padding-block:clamp(80px,10vw,150px)}
+address{font-style:normal;line-height:1.9}address a{text-underline-offset:4px}
+form{display:grid;gap:12px}
+input:not([type=range]),textarea,select{width:100%;padding:13px 14px;min-height:50px;border-radius:0}
+form .btn{justify-self:start}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between}
+.vid{aspect-ratio:16/9}
+@media (max-width:960px){.nav nav,.nav .btn{display:none}.nav{gap:0}.two,.even{grid-template-columns:minmax(0,1fr)}}
+
+:root{--bg:#f1eff3;--ink:#1d1820;--soft:#5b5360;--malva:#c9c2cf;--rosso:#ad1f2d;--focus:#2a4fd0;--err:#a3132a;--gut:clamp(20px,4.6vw,78px);--max:1420px;--font:"Urbanist",system-ui,sans-serif}
+body{font-size:18px;font-weight:500}
+h1,h2,h3,.logo{font-weight:500;letter-spacing:-.04em}
+h2{font-size:clamp(40px,5.6vw,92px);line-height:.96}
+.btn{background:var(--rosso);color:#fff;border-radius:999px;padding:0 28px}
+@media (hover:hover) and (pointer:fine){.btn:hover{background:#861420}}
+.nav{top:0;left:0;right:0;padding:16px var(--gut)}
+.logo{font-size:27px;font-weight:600}
+.nav{transition:color .3s}.nav.chiara{color:#fff}.nav.su{background:var(--bg);color:var(--ink)}
+.vera::before{content:'';position:absolute;inset:0 0 auto;height:180px;background:linear-gradient(rgba(20,8,10,.75),transparent);z-index:1}
+#menu{background:var(--ink);color:#fff}
+.hero{position:relative;background:var(--malva)}
+.scena{position:relative;overflow:hidden}
+.scena canvas{display:none;position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}.scena canvas:active{cursor:grabbing}
+.testo{position:relative;z-index:2;pointer-events:none;padding:clamp(110px,18vh,190px) var(--gut) 40px}.testo a{pointer-events:auto}
+h1{font-size:clamp(52px,min(9.4vw,17vh),172px);line-height:.86;letter-spacing:-.06em;max-width:4.6em}
+.testo p{font-size:clamp(19px,1.5vw,23px);line-height:1.4;max-width:29ch;margin:clamp(22px,3.4vh,38px) 0 28px}
+.comandi{display:none}
+.vera{position:relative}.vera img{width:100%;height:min(90vh,67vw);object-fit:cover}
+.vera p{position:absolute;left:var(--gut);bottom:clamp(24px,6vh,60px);color:#fff;font-size:clamp(28px,3.4vw,54px);line-height:1.02;letter-spacing:-.035em;max-width:13em}
+.vivo{height:400vh}.vivo .scena{position:sticky;top:0;height:100svh;transition:background-color .8s ease-out,color .8s ease-out}.vivo canvas{display:block}.vivo .vera{position:absolute;inset:0;z-index:4;clip-path:circle(0%);overflow:hidden}.vivo .vera img{height:100%}
+.sera .scena{background:#170d12;color:#fff}
+.vivo .comandi{display:block;position:absolute;z-index:3;left:var(--gut);bottom:clamp(20px,4.4vh,44px)}
+.comandi p{font-size:16px;margin-bottom:10px}
+.comandi div{display:flex;gap:6px;background:rgba(255,255,255,.55);padding:6px;border-radius:999px;width:max-content;max-width:100%}
+.comandi button{min-height:46px;padding:0 20px;border-radius:999px;color:var(--ink);transition:background-color .18s}
+.comandi button[aria-pressed=true]{background:var(--ink);color:#fff}.sera .comandi div{background:rgba(255,255,255,.88)}
+@media (hover:hover) and (pointer:fine){.comandi button[aria-pressed=false]:hover{background:#fff}}
+.apre .lead{font-size:clamp(28px,3.5vw,58px);line-height:1.08;letter-spacing:-.035em;max-width:21em}
+.lavori .g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(40px,6vw,100px) clamp(14px,2vw,32px)}
+.lavori img{width:100%;border-radius:10px}.lavori h3{color:var(--ink);font-size:clamp(26px,2.4vw,38px);margin:20px 0 8px}.lavori figcaption p{color:var(--soft);max-width:40ch}
+.lavori figure:nth-child(1){grid-column:1/6}.lavori figure:nth-child(2){grid-column:6/13;align-self:end}.lavori figure:nth-child(3){grid-column:1/8}.lavori figure:nth-child(4){grid-column:8/13;align-self:end}.lavori figure:nth-child(5){grid-column:3/13}
+.lavori h2{margin-bottom:clamp(34px,5vw,80px)}
+.luce{position:relative;background:#120a0d;color:#fff;overflow:hidden}
+.luce>img{width:100%;height:min(110vh,81vw);object-fit:cover}
+.luce>div{position:absolute;left:var(--gut);top:clamp(100px,16vh,170px);max-width:min(38vw,560px)}.luce p{margin-top:22px;font-size:20px;color:#e9d9d7;max-width:32ch}
+.bala .two{align-items:end}.bala .two p{font-size:21px;color:var(--soft);max-width:38ch}
+.bala .g{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(14px,2vw,32px);margin-top:clamp(30px,4vw,64px)}.bala .g img{width:100%;height:clamp(300px,46vw,720px);object-fit:cover;border-radius:10px}
+.facc{background:var(--rosso);color:#fff}
+.facc>img{width:100%;height:min(92vh,64vw);object-fit:cover;object-position:50% 45%}
+.facc .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,32px);margin-top:clamp(36px,5vw,80px)}.facc .g img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px}.facc .g p{padding-top:14px;max-width:32ch}
+.facc .lead{font-size:clamp(20px,1.7vw,25px);line-height:1.4;max-width:30em}
+.off .g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(14px,2vw,32px);margin-top:clamp(34px,5vw,80px);align-items:start}
+.off img{width:100%;border-radius:10px}.off figure:nth-child(1){grid-column:1/8}.off figure:nth-child(2){grid-column:8/13}.off figure:nth-child(3){grid-column:1/6}.off figure:nth-child(4){grid-column:6/13}
+.off .g img{height:100%;object-fit:cover}.off figure:nth-child(1) img,.off figure:nth-child(2) img{aspect-ratio:auto;height:clamp(260px,38vw,600px)}.off figure:nth-child(3) img,.off figure:nth-child(4) img{height:clamp(300px,48vw,760px)}
+figcaption{padding-top:12px;color:var(--soft)}
+.film .vid{height:min(86vh,56.25vw);aspect-ratio:auto}
+.faq{background:var(--malva)}.faq details{border-bottom:1px solid #8f8597}.faq summary{padding:22px 0}.faq h3{font-size:23px;line-height:1.25;letter-spacing:-.02em}.faq details p{padding:0 40px 24px 0;max-width:58ch}
+.end .lead{margin:22px 0 34px;font-size:21px;color:var(--soft);max-width:36ch}
+.end input,.end textarea{background:#fff;border:1px solid #a59cac;border-radius:10px}
+footer{background:var(--ink);color:#c2b9c8;padding:34px 0;font-size:16px}
+@media (max-width:960px){h1{font-size:clamp(54px,16.5vw,110px)}.testo{padding-top:88px}.testo p{font-size:18px;margin:14px 0 18px}.vivo{height:340vh}
+.vivo .comandi{left:16px;right:16px;bottom:18px}.comandi p{display:none}.comandi div{width:100%;justify-content:space-between;gap:2px}.comandi button{padding:0 9px;font-size:15px;flex:1}
+.lavori figure:nth-child(n),.off figure:nth-child(n){grid-column:1/-1}.luce>img{height:auto;margin-top:0}.luce>div{position:static;max-width:none;padding:80px var(--gut) 30px}
+.bala .g,.facc .g{grid-template-columns:minmax(0,1fr)}.film .vid{height:auto;aspect-ratio:16/10}.off figure:nth-child(n) img{height:auto;max-height:420px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="nav"><a class="logo" href="#main">Arredomec</a><nav aria-label="Principale"><a href="#scale">Scale</a><a href="#balaustre">Balaustre</a><a href="#infissi">Infissi</a><a href="#officina">Officina</a></nav><a class="btn" href="#contatti">Raccontateci lo spazio</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#scale">Scale</a><a href="#balaustre">Balaustre</a><a href="#infissi">Infissi</a><a href="#officina">Officina</a><a href="#contatti">Raccontateci lo spazio</a><a class="tel" href="tel:+390577304771">0577 304771</a></div>
+<main id="main">
+<section class="hero" data-scala><div class="scena"><canvas aria-hidden="true"></canvas>
+<div class="testo" data-testo><h1 data-intro>Una scala alla volta</h1><p>Scale in acciaio, vetro e legno, disegnate e costruite a Monteriggioni per una casa sola: la vostra.</p><a class="btn" href="#contatti">Raccontateci lo spazio</a></div>
+<div class="comandi" data-comandi><p>Provate i gradini</p><div role="group" aria-label="Materiale dei gradini"><button type="button" data-gradino aria-pressed="true">Cristallo</button><button type="button" data-gradino aria-pressed="false">Rovere</button><button type="button" data-gradino aria-pressed="false">Ferro</button><button type="button" data-gradino aria-pressed="false">Luce</button></div></div>
+<div class="vera" data-vera><img src="img/dallalto.jpg" width="1800" height="1209" alt="Una scala elicoidale in acciaio inox e cristallo vista dall’alto" fetchpriority=high><p>Questa è vera. Acciaio inox satinato e gradini in cristallo.</p></div></div></section>
+<section class="apre pad"><div class="wrap"><p class="lead" data-bright>Dagli anni Novanta lavoriamo acciaio inox, ottone e ferro con un’idea fissa: una scala deve reggere come una macchina e stare in casa come un mobile.</p></div></section>
+<section class="lavori" id="scale"><div class="wrap"><h2 data-split>Scale che abbiamo fatto</h2><div class="g">
+<figure><img src="img/tessuto.jpg" width="1033" height="1200" alt="Scala elicoidale in ferro nero con balaustra in tessuto d’acciaio" loading=lazy><figcaption><h3>Ferro nero e tessuto d’acciaio</h3><p>Fasce e scalini in ferro trattato a cera. La balaustra è un tessuto di acciaio inox, fermato con piccole clip.</p></figcaption></figure>
+<figure><img src="img/elicoidale.jpg" width="1033" height="775" alt="Scala elicoidale autoportante in acciaio inox satinato" loading=lazy><figcaption><h3>Senza montante centrale</h3><p>Due fasce continue di acciaio satinato tengono tutto. I gradini sono in cristallo extra chiaro.</p></figcaption></figure>
+<figure><img src="img/sbalzo.jpg" width="1033" height="775" alt="Gradini a sbalzo in rovere wengè lungo una parete in pietra" loading=lazy><figcaption><h3>Gradini che escono dal muro</h3><p>Rovere con finitura wengè, bordato in inox satinato. Il fissaggio non si vede.</p></figcaption></figure>
+<figure><img src="img/teak.jpg" width="1033" height="689" alt="Scala esterna in ferro verniciato con gradini in teak" loading=lazy><figcaption><h3>Anche in giardino</h3><p>Struttura in ferro sagomato, scalini in teak con finitura ecologica per esterni.</p></figcaption></figure>
+<figure><img src="img/rovere.jpg" width="1033" height="689" alt="Scala lineare bianca con gradini in rovere vista dall’alto" loading=lazy><figcaption><h3>Bianca, con rovere sbiancato</h3><p>Una sola trave centrale verniciata. Corrimano in ferro bianco con inserti in inox.</p></figcaption></figure></div></div></section>
+<section class="luce" style="margin-top:clamp(80px,10vw,150px)"><img src="img/luce.jpg" width="1800" height="1471" alt="Gradini a sbalzo in cristallo rosso illuminati dall’interno" class="" data-drift="" loading=lazy><div><h2 data-split>Gradini che si accendono</h2><p>Cristallo serigrafato rosso, dentro vassoi di acciaio inox con la luce nascosta. Di sera la scala illumina la stanza.</p></div></section>
+<section class="bala pad" id="balaustre"><div class="wrap"><div class="two"><h2 data-split>Balaustre e corrimano</h2><p>Tubolare inox lucido o satinato, pannelli in cristallo extra chiaro, rete d’acciaio. Dritti, curvi, attorno a un vano o lungo una passerella.</p></div><div class="g"><img src="img/balaustra.jpg" width="1500" height="1000" alt="Balaustra curva in acciaio inox e cristallo attorno a un vano scala" loading=lazy><img src="img/passerella.jpg" width="1033" height="689" alt="Passerella con parapetti in acciaio inox" loading=lazy></div></div></section>
+<section class="facc" id="infissi"><img src="img/facciata.jpg" width="1800" height="1239" alt="Facciata rossa con una grande finestra sagomata in acciaio inox" loading=lazy><div class="wrap pad"><div class="two"><h2 data-split>Finestre fuori squadra</h2><p class="lead">Quando la finestra non è un rettangolo servono infissi sagomati. Questi sono in acciaio inox con aperture a bilico e cristalli extra chiari.</p></div><div class="g"><div><img src="img/finestra.jpg" width="1033" height="1550" alt="La stessa finestra sagomata vista dall’interno" loading=lazy><p>La finestra della facciata, da dentro.</p></div><div><img src="img/anta.jpg" width="1033" height="775" alt="Particolare di un’anta scorrevole in acciaio inox satinato" loading=lazy><p>Anta scorrevole scatolata in inox satinato.</p></div><div><img src="img/tetto.jpg" width="1033" height="689" alt="Copertura vetrata con struttura in acciaio" loading=lazy><p>Copertura vetrata con struttura in acciaio.</p></div></div></div></section>
+<section class="off pad" id="officina"><div class="wrap"><div class="two"><h2 data-split>Tutto nasce in officina</h2><p style="font-size:21px;max-width:36em">Taglio laser, piega, saldatura, satinatura. Siamo nati per costruire attrezzature speciali e dal 1997 ci dedichiamo agli elementi per l’architettura. La precisione è rimasta quella.</p></div><div class="g"><figure><img src="img/laser.jpg" width="1033" height="687" alt="Il taglio laser in officina" loading=lazy><figcaption>Il laser taglia la lamiera</figcaption></figure><figure><img src="img/saldatura.jpg" width="1033" height="687" alt="Un artigiano salda un pezzo in acciaio inox" loading=lazy><figcaption>La saldatura si fa a mano</figcaption></figure><figure><img src="img/finitura.jpg" width="1033" height="1553" alt="Un artigiano rifinisce un telaio in acciaio" loading=lazy><figcaption>Ogni giunto si leviga finché sparisce</figcaption></figure><figure><img src="img/officina.jpg" width="1033" height="1553" alt="L’officina di Arredomec" loading=lazy><figcaption>L’officina di Strada di Rigoni</figcaption></figure></div></div></section>
+<section class="film"><div class="vid" data-video><video muted loop playsinline preload="none" poster="img/v-2251.jpg" width="1280" height="720"><source src="video/2251.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div></section>
+<section class="faq pad"><div class="wrap two"><h2>Domande frequenti</h2><div><details><summary><h3>Fate solo scale a chiocciola?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>No. Costruiamo scale elicoidali, lineari e a sbalzo, balaustre, corrimano, infissi e pezzi speciali.</p></details><details><summary><h3>Quali materiali si possono usare?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Per la struttura acciaio inox lucido o satinato, ferro verniciato o trattato a cera, ottone. Per i gradini cristallo, rovere, teak o ferro.</p></details><details><summary><h3>Vanno bene anche all’esterno?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Sì. Una delle scale che trovate qui sopra è in giardino, in ferro verniciato con gradini in teak e una finitura ecologica per esterni.</p></details><details><summary><h3>Ci serve già un disegno?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Aiuta, ma non è obbligatorio. Bastano due foto dello spazio, l’altezza da pavimento a pavimento e un’idea di cosa vi piace.</p></details><details><summary><h3>Lavorate con architetti e imprese?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Sì, e con privati. Seguiamo il vostro progetto oppure vi proponiamo noi una soluzione.</p></details></div></div></section>
+<section class="end pad" id="contatti"><div class="wrap two even"><div><h2>Raccontateci lo spazio</h2><p class="lead">Quanto è alto, dove arriva la scala, che cosa vi piace. Le foto si allegano all’email che si apre alla fine.</p><address>Arredomec Srl<br>Strada di Rigoni 1<br>53035 Monteriggioni (Siena)<br><a href="tel:+390577304771">0577 304771</a><br><a href="mailto:info@arredomec.it">info@arredomec.it</a><br><a href="https://www.google.com/maps/search/?api=1&amp;query=Arredomec+Strada+di+Rigoni+1+Monteriggioni" target="_blank" rel="noopener">Apri la mappa</a></address></div><form data-mail="info@arredomec.it" data-subject="Richiesta dal sito"><div class="field"><label for="nome">Nome e azienda</label><input id="nome" name="nome" type="text" required aria-describedby="nome-e" autocomplete='name'><span class="err" id="nome-e"></span></div><div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required aria-describedby="email-e" autocomplete='email'><span class="err" id="email-e"></span></div><div class="field"><label for="telefono">Telefono (facoltativo)</label><input id="telefono" name="telefono" type="tel" aria-describedby="telefono-e" autocomplete='tel'><span class="err" id="telefono-e"></span></div><div class="field"><label for="messaggio">Che cosa vorreste costruire?</label><textarea id="messaggio" name="messaggio" rows="5" required aria-describedby="messaggio-e" ></textarea><span class="err" id="messaggio-e"></span></div><button class="btn">Raccontateci lo spazio</button><p role="status"></p></form></div></section>
+</main>
+<footer><div class="wrap"><span>Arredomec Srl, P.IVA 00858570526</span><span>Foto di lavori e officina: archivio Arredomec. Il video è illustrativo.</span></div></footer>
+</body></html>
