@@ -51,6 +51,7 @@ h3{font-size:clamp(20px,1.6vw,25px);letter-spacing:-.01em;line-height:1.2}
 .viaggio{position:relative}.viaggio::before{content:"";position:absolute;left:0;right:0;top:21px;border-top:4px dashed currentColor;opacity:.4}
 .viaggio p{color:var(--tenue)}.telo .viaggio p{color:#d8def5}
 .conf{overflow-x:auto}.conf table{border-collapse:collapse;width:100%;min-width:640px;text-align:left}.conf th,.conf td{padding:20px 24px 20px 0;border-bottom:1px solid var(--bordo);vertical-align:top}.conf thead th{font-size:24px;border-bottom:3px solid var(--blu)}.conf tbody th{width:20%}
+@media (max-width:700px){.conf table{min-width:0}.conf table,.conf tbody,.conf tr,.conf tbody th,.conf td{display:block;width:auto}.conf thead{display:none}.conf tr{padding-block:20px;border-bottom:1px solid var(--bordo)}.conf tbody th{border:0;padding:0 0 12px;font-size:20px}.conf td{border:0;padding:0 0 10px}.conf tbody td::before{display:block;color:var(--blu);font-weight:700;content:'Groupage'}.conf tbody td:last-child::before{content:'Carico completo'}}
 .mezzo{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,72px);align-items:center;padding-block:clamp(28px,4vw,60px);border-top:1px solid var(--bordo)}
 .mezzo img{width:100%;aspect-ratio:16/9;object-fit:cover}.mezzo div{display:grid;gap:14px;justify-items:start}
 .zone{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,90px);align-items:start}
@@ -71,6 +72,7 @@ summary::after{content:"";position:absolute;right:8px;top:30px;width:11px;height
 .totale{font-size:clamp(24px,2.2vw,32px);font-weight:750}.agg{justify-self:start;min-height:46px;padding:8px 18px;font-weight:700;box-shadow:inset 0 0 0 2px var(--blu);color:var(--blu)}.agg:hover{background:#fff}
 .spunta{display:flex;gap:12px;align-items:center;min-height:44px;cursor:pointer}.spunta input{width:22px;height:22px;accent-color:var(--blu);flex:none}
 footer{background:var(--scuro);color:#fff;padding-block:clamp(48px,6vw,84px) 32px}footer .w{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.3fr;gap:40px}footer a{text-decoration:none}footer a:hover{text-decoration:underline}footer nav a{display:block;padding:7px 0}
+footer .colonna{align-content:start}.testa .vid video[poster$='c-autostrada.jpg']{object-position:22% 50%}.mezzo img[src$='tre-assi.jpg']{object-position:left}
 footer .scritta{font:italic 750 clamp(22px,2vw,30px)/1.12 var(--titoli);font-variation-settings:'wdth' 118}
 footer .fine{grid-column:1/-1;border-top:1px solid #4c5ab0;padding-top:22px;font-size:16px;color:#ccd3f2;display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
 @media (max-width:1000px){body{font-size:17px}.testa,.due,.zone,.mezzo{grid-template-columns:minmax(0,1fr)}.testa .telo,.testa.bassa .telo{min-height:0;padding-right:var(--lato);padding-top:52px}.testa>div:last-child{height:58vw;min-height:260px}.due.gira>:first-child{order:0}
@@ -88,7 +90,7 @@ PIEDE = f"""<footer><div class="w"><div class="colonna"><p class="scritta">CAV<b
 <div class="fine"><span>C.A.V. Società Cooperativa, P. IVA 00118230523, REA SI-62304</span><a href="@/privacy/">Privacy</a></div></div></footer>"""
 
 S = Sito('cav-autotrasporti', 'C.A.V. Autotrasporti Logistica', VOCI[1:], CSS, 'family=Archivo:ital,wdth,wght@0,62..125,400..800;1,62..125,400..800', '#22318f', 'CAV',
-         '<img src="@/img/logo.png" width="380" height="372" alt=""><b>Autotrasporti<br>Logistica</b>', PIEDE, ('preventivo/', 'Preventivo'), '0577 937407',
+         '<img src="@/img/logo.png" width="252" height="251" alt=""><b>Autotrasporti<br>Logistica</b>', PIEDE, ('preventivo/', 'Preventivo'), '0577 937407',
          {'@type': 'MovingCompany', 'name': 'C.A.V. Cooperativa Autotrasportatori Valdelsa', 'description': 'Ritiro e distribuzione di mobili e complementi d’arredo in tutta Italia', 'foundingDate': '1967', 'vatID': 'IT00118230523',
           'telephone': '+39 0577 937407', 'email': 'info@cavtrasporti.it', 'areaServed': 'IT', 'address': {'@type': 'PostalAddress', 'streetAddress': 'Via G. Leopardi 26', 'postalCode': '53036', 'addressLocality': 'Poggibonsi', 'addressRegion': 'SI', 'addressCountry': 'IT'},
           'sameAs': ['https://it-it.facebook.com/CavAutotrasporti', 'https://www.linkedin.com/company/cav-trasporti']})
@@ -122,7 +124,7 @@ testa('Portiamo i mobili in tutta Italia, dal 1967', 'Siamo la cooperativa degli
 S.pagina('cooperativa', 'La cooperativa, C.A.V. dal 1967', 'Dal 1967 gli autotrasportatori della Valdelsa lavorano insieme. La storia di C.A.V. e come funziona la cooperativa.',
 testa('Autotrasportatori, soci, vicini di casa', 'Nel 1967 un gruppo di autotrasportatori della Valdelsa decide di lavorare insieme. Lo facciamo ancora.', S.foto('cabina.jpg', 'Cabina e telone di un camion C.A.V. nel piazzale di Poggibonsi', subito=True, sizes='(max-width:1000px) 100vw, 55vw')) + f"""
 <section class="sez"><div class="w"><ol class="anni"><li><h3>1967</h3><p>Ad agosto nasce il primo gruppo di trasportatori associati, per servire le più importanti aziende della Valdelsa.</p></li><li><h3>1970</h3><p>Il gruppo prende il nome che porta oggi: Cooperativa Autotrasportatori Valdelsa, C.A.V.</p></li><li><h3>Anni ’90</h3><p>Dal mobile locale al mercato nazionale. Nuove collaborazioni commerciali e un servizio completo: ritiro, gestione logistica, distribuzione.</p></li></ol></div></section>
-{S.foto('mezzi.jpg', 'I camion della cooperativa nel piazzale', 'pieno')}
+{S.foto('mezzi.jpg', 'I camion della cooperativa nel piazzale')}
 <section class="sez grigio"><div class="w due"><h2>Che cosa cambia per chi spedisce</h2><ul class="elenco" style="grid-template-columns:minmax(0,1fr)"><li><h3>Un solo interlocutore</h3><p>Chiamate la sede di Poggibonsi, che organizza ritiro, viaggio e consegna.</p></li><li><h3>Persone che restano</h3><p>Cinquanta autotrasportatori associati, specializzati nel mobile e nel complemento d’arredo.</p></li><li><h3>Una zona, una persona</h3><p>Chi consegna in una zona la conosce, perché ci torna.</p></li></ul></div></section>
 <section class="sez"><div class="w due gira">{S.video('c-autista', 'quadro')}<div class="chiaro"><h2>Guidate un camion e cercate una squadra?</h2><p class="grande">Una cooperativa vive di chi ci entra.</p><p>Raccontateci chi siete, che mezzo avete e in quale zona lavorate.</p><a class="btn blu" href="mailto:info@cavtrasporti.it?subject=Vorrei%20lavorare%20con%20C.A.V.">Scrivete alla cooperativa</a></div></div></section>
 {chiusura('Mettiamoci in viaggio', 'Parlateci di che cosa producete e di dove deve arrivare.')}
@@ -154,7 +156,7 @@ testa('Servizi di trasporto e logistica', 'Dal singolo collo al bilico pieno, in
 MEZZI = [('Bilico', 'bilico.jpg', 'Bilico C.A.V. con telone blu', 'Per i carichi completi e le lunghe distanze, in Italia e in Europa.'), ('Motrice a tre assi', 'tre-assi.jpg', 'Motrice a tre assi con cabina gialla e cassone C.A.V.', 'Per i volumi importanti, quando il bilico non passa.'),
          ('Motrice a due assi', 'due-assi.jpg', 'Motrice a due assi C.A.V.', 'Per la distribuzione nelle zone, con più consegne nello stesso giro.'), ('Furgone', 'furgone.jpg', 'Furgone C.A.V.', 'Per le consegne giornaliere e le strade strette.')]
 S.pagina('mezzi', 'I mezzi, C.A.V. Autotrasporti', 'Sessanta mezzi tra bilici, motrici a due e tre assi e furgoni per ogni esigenza di carico.',
-testa('Sessanta mezzi, per ogni carico', 'Autotreni, motrici di varie dimensioni e furgoni. Li riconoscete dal telone.', S.foto('mezzi.jpg', 'Camion C.A.V. in sosta nel piazzale', subito=True, sizes='(max-width:1000px) 100vw, 55vw')) + f"""
+testa('Sessanta mezzi, per ogni carico', 'Autotreni, motrici di varie dimensioni e furgoni. Li riconoscete dal telone.', S.foto('autostrada.jpg', 'Camion C.A.V. in autostrada', subito=True, sizes='(max-width:1000px) 100vw, 55vw')) + f"""
 <section class="sez"><div class="w">{''.join(f'<article class="mezzo">{S.foto(f, alt, "", sizes="(max-width:1000px) 100vw, 58vw")}<div><h2>{n}</h2><p class="grande">{t}</p></div></article>' for n, f, alt, t in MEZZI)}</div></section>
 {chiusura('Non sapete quale mezzo serve?', 'Mandateci le misure dei colli: lo scegliamo noi.')}
 """)
@@ -164,7 +166,7 @@ S.pagina('zone', 'Zone di consegna in Italia, C.A.V.', f'C.A.V. consegna in tutt
 <div class="campo"><label for="regione">Regione</label><select id="regione">{''.join(f'<option value="{k}"{" selected" if k == "tuscany" else ""}>{n}</option>' for k, (n, _) in REGIONI.items())}</select></div>
 <div role="status"><p class="nome">Toscana</p><p class="conta" style="margin-top:8px">6 zone</p></div><ul class="lista">{''.join(f'<li>{z}</li>' for z in REGIONI['tuscany'][1])}</ul><a class="btn" data-prev href="@/preventivo/">Preventivo per questa regione</a></div>{italia()}</div></section>
 <section class="sez"><div class="w"><div class="capo"><h2>Tutte le regioni</h2><p>Per sapere chi consegna nella vostra zona chiamate la sede: <a href="tel:+390577937407">0577 937407</a>.</p></div><ul class="regioni">{''.join(f'<li><b>{n}</b><span>{", ".join(z) if len(z) > 1 else "Una zona"}</span></li>' for n, z in REGIONI.values())}</ul></div></section>
-{S.foto('autostrada.jpg', 'Camion C.A.V. in autostrada', 'pieno')}
+{S.video('c-strada', 'pieno')}
 <section class="sez grigio"><div class="w due"><h2>E fuori dall’Italia?</h2><div><p class="grande">Con i carichi completi raggiungiamo tutti i Paesi europei.</p><a class="btn blu" href="@/preventivo/">Preventivo</a></div></div></section>
 <script type="application/json" id="zone">{json.dumps({k: [n, z] for k, (n, z) in REGIONI.items()}, ensure_ascii=False)}</script>
 """)
@@ -197,7 +199,7 @@ S.pagina('preventivo', 'Preventivo per il trasporto, C.A.V.', 'Chiedete un preve
 
 UFFICI = [('Spedizioni', '', 'spedizioni'), ('Commerciale', 'Dario Pratesi', 'dario'), ('Amministrazione', 'Laura Ricci', 'laura'), ('Fatturazione', 'Nadia Fioravanti', 'nadia'), ('Fatturazione', 'Gianluca Cappelletti', 'gianluca'), ('Informazioni', '', 'info')]
 S.pagina('contatti', 'Contatti, C.A.V. Poggibonsi', f'C.A.V. Autotrasporti Logistica, {IND}. Telefono 0577 937407, email info@cavtrasporti.it.',
-testa('Contatti', f'{IND}<br>Telefono <a href="tel:+390577937407">0577 937407</a><br>Fax 0577 935832', S.foto('cabina.jpg', 'Camion C.A.V. davanti alla sede', subito=True, sizes='(max-width:1000px) 100vw, 55vw'), sotto='<div class="tasti"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Via+Leopardi+26+53036+Poggibonsi" target="_blank" rel="noopener">Apri in Google Maps</a></div>') + f"""
+testa('Contatti', f'{IND}<br>Telefono <a href="tel:+390577937407">0577 937407</a><br>Fax 0577 935832', S.foto('due-assi.jpg', 'Motrice C.A.V. con telone blu', subito=True, sizes='(max-width:1000px) 100vw, 55vw'), sotto='<div class="tasti"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Via+Leopardi+26+53036+Poggibonsi" target="_blank" rel="noopener">Apri in Google Maps</a></div>') + f"""
 <section class="sez"><div class="w"><div class="capo"><h2>L’ufficio giusto, subito</h2></div><ul class="uffici" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">{''.join(f'<li><h3>{u}</h3>{f"<p>{n}</p>" if n else ""}<a href="mailto:{m}@cavtrasporti.it">{m}@cavtrasporti.it</a></li>' for u, n, m in UFFICI)}</ul></div></section>
 <section class="sez grigio"><div class="w due" style="align-items:start"><h2>Scrivete un messaggio</h2><form data-mail="info@cavtrasporti.it" data-oggetto="Messaggio dal sito"><div class="campi">{campo('nome', 'Nome e cognome', serve=True, extra='autocomplete="name"')}{campo('email', 'Email', 'email', True, extra='autocomplete="email"')}</div>{campo('messaggio', 'Messaggio', 'area', True)}<button class="btn">Prepara l’email</button><p class="esito" role="status"></p><p class="bric">Questo modulo non salva i dati nel sito. <a href="@/privacy/">Privacy</a></p></form></div></section>
 """)

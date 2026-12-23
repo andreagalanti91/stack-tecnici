@@ -29,7 +29,9 @@ button{cursor:pointer;background:none;border:0}
 #menu{position:fixed;inset:0;z-index:40;background:#fff;overflow:auto;padding:104px var(--lato) 40px}
 #menu a{display:block;font-family:var(--titoli);font-size:28px;line-height:1.2;text-decoration:none;padding:12px 0}
 #menu .tel{margin-top:24px;font-size:22px}
-@media (max-width:1180px){.nav nav,.nav .btn{display:none}.apri{display:grid}}
+@media (min-width:1221px){.nav nav a[href='./']:first-child,.nav nav a[href='../']:first-child{display:none}.logo{white-space:nowrap;flex:none}}
+@media (max-width:1340px){.nav{gap:22px}.nav nav{gap:18px}}
+@media (max-width:1220px){.nav nav,.nav .btn{display:none}.apri{display:grid}}
 form{display:grid;gap:18px}
 .campi{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .campo{display:grid;gap:6px;align-content:start}
@@ -81,6 +83,7 @@ h3{font-size:clamp(20px,1.6vw,25px);letter-spacing:-.01em;line-height:1.2}
 .viaggio{position:relative}.viaggio::before{content:"";position:absolute;left:0;right:0;top:21px;border-top:4px dashed currentColor;opacity:.4}
 .viaggio p{color:var(--tenue)}.telo .viaggio p{color:#d8def5}
 .conf{overflow-x:auto}.conf table{border-collapse:collapse;width:100%;min-width:640px;text-align:left}.conf th,.conf td{padding:20px 24px 20px 0;border-bottom:1px solid var(--bordo);vertical-align:top}.conf thead th{font-size:24px;border-bottom:3px solid var(--blu)}.conf tbody th{width:20%}
+@media (max-width:700px){.conf table{min-width:0}.conf table,.conf tbody,.conf tr,.conf tbody th,.conf td{display:block;width:auto}.conf thead{display:none}.conf tr{padding-block:20px;border-bottom:1px solid var(--bordo)}.conf tbody th{border:0;padding:0 0 12px;font-size:20px}.conf td{border:0;padding:0 0 10px}.conf tbody td::before{display:block;color:var(--blu);font-weight:700;content:'Groupage'}.conf tbody td:last-child::before{content:'Carico completo'}}
 .mezzo{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,72px);align-items:center;padding-block:clamp(28px,4vw,60px);border-top:1px solid var(--bordo)}
 .mezzo img{width:100%;aspect-ratio:16/9;object-fit:cover}.mezzo div{display:grid;gap:14px;justify-items:start}
 .zone{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,90px);align-items:start}
@@ -101,6 +104,7 @@ summary::after{content:"";position:absolute;right:8px;top:30px;width:11px;height
 .totale{font-size:clamp(24px,2.2vw,32px);font-weight:750}.agg{justify-self:start;min-height:46px;padding:8px 18px;font-weight:700;box-shadow:inset 0 0 0 2px var(--blu);color:var(--blu)}.agg:hover{background:#fff}
 .spunta{display:flex;gap:12px;align-items:center;min-height:44px;cursor:pointer}.spunta input{width:22px;height:22px;accent-color:var(--blu);flex:none}
 footer{background:var(--scuro);color:#fff;padding-block:clamp(48px,6vw,84px) 32px}footer .w{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.3fr;gap:40px}footer a{text-decoration:none}footer a:hover{text-decoration:underline}footer nav a{display:block;padding:7px 0}
+footer .colonna{align-content:start}.testa .vid video[poster$='c-autostrada.jpg']{object-position:22% 50%}.mezzo img[src$='tre-assi.jpg']{object-position:left}
 footer .scritta{font:italic 750 clamp(22px,2vw,30px)/1.12 var(--titoli);font-variation-settings:'wdth' 118}
 footer .fine{grid-column:1/-1;border-top:1px solid #4c5ab0;padding-top:22px;font-size:16px;color:#ccd3f2;display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
 @media (max-width:1000px){body{font-size:17px}.testa,.due,.zone,.mezzo{grid-template-columns:minmax(0,1fr)}.testa .telo,.testa.bassa .telo{min-height:0;padding-right:var(--lato);padding-top:52px}.testa>div:last-child{height:58vw;min-height:260px}.due.gira>:first-child{order:0}

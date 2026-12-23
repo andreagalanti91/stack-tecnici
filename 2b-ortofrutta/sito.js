@@ -12,7 +12,7 @@
   }
   apri.addEventListener('click', function () { mostra(menu.hidden); });
   d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) { mostra(false); apri.focus(); } });
-  matchMedia('(min-width:1181px)').addEventListener('change', function (e) { if (e.matches) mostra(false); });
+  matchMedia('(min-width:1221px)').addEventListener('change', function (e) { if (e.matches) mostra(false); });
 
   /* Video: partono quando si vedono e si fermano quando escono, così non pesano */
   [].forEach.call(d.querySelectorAll('.vid'), function (box) {

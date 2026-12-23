@@ -97,15 +97,15 @@ fieldset{border:0;padding:0}legend{font-weight:600;margin-bottom:8px}.spunte{dis
 .dati{display:grid;gap:22px}.dati dt{color:var(--tenue)}.dati dd{font:600 clamp(21px,1.8vw,27px)/1.35 var(--titoli)}
 footer{background:var(--ink);color:#fff;padding-block:clamp(48px,6vw,88px) 32px}
 footer .w{display:grid;grid-template-columns:2fr 1fr 1.3fr;gap:40px}footer img{width:84px;height:84px}footer a{text-decoration:none}footer a:hover{text-decoration:underline}
-footer nav a{display:block;padding:7px 0}footer .fine{grid-column:1/-1;border-top:1px solid #3c5742;padding-top:22px;font-size:16px;color:#c6d5c4;display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
-@media (max-width:900px){body{font-size:17px}.due,.tre,footer .w{grid-template-columns:minmax(0,1fr)}.due.gira>:first-child{order:0}.banco{grid-template-columns:repeat(2,minmax(0,1fr))}
+footer .colonna{align-content:start}footer nav a{display:block;padding:7px 0}footer .fine{grid-column:1/-1;border-top:1px solid #3c5742;padding-top:22px;font-size:16px;color:#c6d5c4;display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+@media (max-width:900px){.apre .w{padding-bottom:84px}body{font-size:17px}.due,.tre,footer .w{grid-template-columns:minmax(0,1fr)}.due.gira>:first-child{order:0}.banco{grid-template-columns:repeat(2,minmax(0,1fr))}
 .quote{flex-direction:column}.quote li{min-height:0;gap:8px;border-radius:0!important}.quote li:nth-child(1){padding-block:46px}.quote li:nth-child(2){padding-block:30px}.quote li:nth-child(3){padding-block:18px}
 .date li{grid-template-columns:minmax(0,1fr)}.fasi li{grid-template-columns:44px minmax(0,1fr)}.fasi p{grid-column:2}.conf{grid-template-columns:minmax(0,1fr)}.conf li{border-radius:0!important;grid-template-columns:76px 1fr;gap:4px 18px}.conf svg{grid-row:1/3;align-self:center}.conf h3{align-self:end}.conf p{grid-column:2}
 .largo{height:62vh}.filtri{top:79px}.apre{min-height:82svh}.prod h3{font-size:18px}.barra{flex-wrap:wrap}}
 @media print{.filtri,.banco,.testa,.barra{display:none!important}.tab table{min-width:0;font-size:11px}.tab th,.tab td{padding:3px;height:auto}.tab .si::before{height:8px;print-color-adjust:exact;-webkit-print-color-adjust:exact}.stampa{padding:0}}
 """
 
-VOCI = [('', 'Home'), ('azienda', 'Azienda'), ('prodotti', 'Prodotti'), ('filiera', 'Filiera e controlli'), ('confezionamento', 'Confezionamento'), ('clienti', 'Per chi lavoriamo'), ('impegno', 'Impegno sociale'), ('contatti', 'Contatti')]
+VOCI = [('', 'Home'), ('azienda', 'Azienda'), ('prodotti', 'Prodotti'), ('filiera', 'Filiera'), ('confezionamento', 'Confezionamento'), ('clienti', 'Clienti'), ('impegno', 'Impegno'), ('contatti', 'Contatti')]
 PIEDE = f"""<footer><div class="w"><div class="colonna"><img src="@/img/logo.png" width="300" height="300" alt="" loading="lazy"><p>Ingrosso di frutta e verdura per grande distribuzione, catering e operatori professionali.</p></div>
 <nav aria-label="Pagine">{''.join(f'<a href="@/{c + "/" if c else ""}">{n}</a>' for c, n in VOCI if c)}</nav>
 <address><p>2B Srl<br>Via Sangallo 140<br>53036 Poggibonsi (SI)</p><p style="margin-top:14px"><a href="tel:+390577936214">0577 936214</a><br><a href="mailto:info@2bsrl.com">info@2bsrl.com</a></p></address>
@@ -165,7 +165,7 @@ S.pagina('azienda', 'Azienda e storia, 2B Srl Poggibonsi', 'Dalla F.lli Bandini 
 
 righe = ''.join(f'<tr><th scope="row">{n}</th>' + ''.join(f'<td{" class=si" if m in ms else ""}><span class="sr">{"sì" if m in ms else "no"}</span></td>' for m in range(1, 13)) + '</tr>' for n, _, _, ms in PRODOTTI)
 S.pagina('prodotti', 'Prodotti e calendario di stagione, 2B Srl', f'{len(PRODOTTI)} prodotti ortofrutticoli con i mesi di disponibilità. Scegliete quelli che vi servono e preparate la richiesta di fornitura.', f"""
-<div class="w testa"><h1>Frutta e verdura, mese per mese</h1><p class="grande">Seguiamo la stagione, così la frutta matura sulla pianta. Scegliete un mese per vedere che cosa c’è, poi aggiungete i prodotti alla richiesta.</p></div>
+<div class="w testa"><h1>Frutta e verdura, mese per mese</h1><p class="grande">Scegliete un mese per vedere che cosa c’è, poi aggiungete i prodotti alla richiesta.</p></div>
 <div data-catalogo><div class="filtri nostampa"><div class="w">{mesi(0, True)}<div class="riga"><div class="tipi" role="group" aria-label="Tipo"><button type="button" data-tipo="" aria-pressed="true">Tutto</button><button type="button" data-tipo="f" aria-pressed="false">Frutta</button><button type="button" data-tipo="v" aria-pressed="false">Verdura</button></div><p role="status"><span data-conta>{len(PRODOTTI)}</span> prodotti</p></div></div></div>
 <div class="w"><ul class="banco">{''.join(scheda(p, True) for p in PRODOTTI)}</ul></div></div>
 <section class="sez verde stampa" id="anno" style="margin-top:clamp(64px,8vw,120px)"><div class="w"><div class="capo"><h2>Il calendario dell’anno</h2><button class="btn bordo nostampa" type="button" data-stampa hidden>Stampa il calendario</button></div>
@@ -211,7 +211,7 @@ S.pagina('clienti', 'Per GDO, catering e operatori professionali, 2B Srl', 'Forn
 
 S.pagina('impegno', 'Impegno sociale, 2B Srl', '2B sostiene associazioni e realtà locali che aiutano persone e famiglie in difficoltà, tra cui la Caritas Diocesana.', f"""
 <div class="w testa"><h1>Una parte di quello che riceviamo torna qui</h1><p class="grande">Sosteniamo iniziative che aiutano persone e famiglie in difficoltà, accanto ad associazioni e realtà locali.</p></div>
-{S.foto('solidarieta.jpg', 'Volontari con cassette di frutta e verdura', 'foto alta', subito=True)}
+{S.foto('solidarieta.jpg', 'Due mani a forma di cuore attorno a una mela', 'foto alta', subito=True)}
 <section class="sez"><div class="w due"><h2>Gesti piccoli, fatti con continuità</h2><div><p class="grande">Per chi vende cibo, il modo più diretto di dare una mano è semplice.</p><p>Partecipiamo a progetti benefici e raccolte sul territorio. Tra le realtà che sosteniamo c’è la Caritas Diocesana.</p><p>Vogliamo che questo impegno cresca, con nuove iniziative e collaborazioni.</p></div></div></section>
 <section class="sez verde"><div class="w due gira">{S.foto('mani.jpg', 'Mani che si passano frutta e verdura', sizes='(max-width:900px) 100vw, 50vw')}<div><h2>Lavorate in un’associazione?</h2><p class="grande">Raccontateci il progetto e di che cosa avete bisogno.</p><a class="btn" href="mailto:info@2bsrl.com?subject=Progetto%20sociale">Scrivete a info@2bsrl.com</a></div></div></section>
 """)

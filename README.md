@@ -104,3 +104,13 @@ Solo la home, con lo stesso sistema: un generatore per sito in `_generatore/medi
 - Foto e dati di Roofy, Unibloc e L.G.M. vengono dai loro siti attuali, con i testi riscritti. Le foto di Casa della Cornice erano troppo piccole: quelle d'ambiente sono di Pexels (16641359, 11643074, 16746357, 5137775). Il sito di Ecos è "in costruzione": testi da fonti pubbliche, foto di Pexels (3806781, 6546299, 2967770).
 - Video da Mixkit con licenza gratuita a uso commerciale: Roofy 2716, L.G.M. 4149 e 2861, Casa della Cornice 39690, 772, 39689, 39694. Video da Pexels: Roofy 3196563, Unibloc 15920905 e 5526255, Ecos 3192259, 3195440, 5598972.
 - Da confermare con le aziende: la resistenza al vento di Roofy (275 km/h nelle domande frequenti, 280 nella scheda), la superficie coperta di L.G.M. (il loro sito dà due valori, la pagina usa solo i 20.000 m² totali), i dati di Ecos (superficie e capacità dell'impianto, autorizzazioni), presi da documenti pubblici.
+
+## 2B Ortofrutta e C.A.V. Autotrasporti
+Siti istituzionali completi, con una cartella per pagina: `2b-ortofrutta/` (9 pagine) e `cav-autotrasporti/` (10 pagine). I generatori sono `duebi.py` e `cav.py` in `_generatore/istituzionali/`, con la parte comune in `pezzi_2b_cav.py` e le sagome delle regioni in `regioni.json`. Per rigenerare: `python3 _generatore/istituzionali/duebi.py` e `python3 _generatore/istituzionali/cav.py`. Foto e video si mettono a mano in `img/` e `video/`: accanto a ogni file grande la versione `-m` serve ai telefoni.
+
+- Foto e dati vengono dai siti attuali (www.2bsrl.org, 2bsrl.com, www.cavtrasporti.it), con i testi riscritti. Le foto dei prodotti 2B sono immagini d'archivio già presenti sul loro sito: prima della consegna l'azienda deve confermare di averne la licenza.
+- Video da Pexels, licenza gratuita anche a uso commerciale. Non mostrano le due aziende. 2B: 10179855, 8675102, 8633311, 36730014, 28511337, 7655575, 4252301. C.A.V.: 12785235, 6685042, 35881634, 7614403, 7205517, 7183495.
+- Mappa d'Italia: forme delle regioni da @svg-maps/italy, licenza CC BY 4.0, citata nella pagina privacy.
+- I moduli preparano un'email nel programma di posta del visitatore: non inviano e non salvano niente.
+- Da confermare con 2B: alcuni mesi del catalogo (verza a maggio, carducci a giugno e luglio), gli orari, le certificazioni (il sito attuale dice "prodotti certificati" senza indicarne nessuna).
+- Da confermare con C.A.V.: 60 mezzi e 50 associati sono i numeri del loro sito, La Nazione nel 2022 parlava di 40 mezzi pesanti e 55 persone. La foto del bilico è piccola e va rifatta. I nomi e i cellulari degli autotrasportatori di zona, pubblici sul sito attuale, qui non sono riportati.

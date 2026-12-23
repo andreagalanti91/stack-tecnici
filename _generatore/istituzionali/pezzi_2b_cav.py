@@ -37,7 +37,9 @@ button{cursor:pointer;background:none;border:0}
 #menu{position:fixed;inset:0;z-index:40;background:#fff;overflow:auto;padding:104px var(--lato) 40px}
 #menu a{display:block;font-family:var(--titoli);font-size:28px;line-height:1.2;text-decoration:none;padding:12px 0}
 #menu .tel{margin-top:24px;font-size:22px}
-@media (max-width:1180px){.nav nav,.nav .btn{display:none}.apri{display:grid}}
+@media (min-width:1221px){.nav nav a[href='./']:first-child,.nav nav a[href='../']:first-child{display:none}.logo{white-space:nowrap;flex:none}}
+@media (max-width:1340px){.nav{gap:22px}.nav nav{gap:18px}}
+@media (max-width:1220px){.nav nav,.nav .btn{display:none}.apri{display:grid}}
 form{display:grid;gap:18px}
 .campi{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .campo{display:grid;gap:6px;align-content:start}
@@ -166,7 +168,7 @@ JS = r"""/* Comportamento comune delle pagine: menu, video, moduli. */
   }
   apri.addEventListener('click', function () { mostra(menu.hidden); });
   d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) { mostra(false); apri.focus(); } });
-  matchMedia('(min-width:1181px)').addEventListener('change', function (e) { if (e.matches) mostra(false); });
+  matchMedia('(min-width:1221px)').addEventListener('change', function (e) { if (e.matches) mostra(false); });
 
   /* Video: partono quando si vedono e si fermano quando escono, così non pesano */
   [].forEach.call(d.querySelectorAll('.vid'), function (box) {
