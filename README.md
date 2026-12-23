@@ -35,6 +35,8 @@ Un sito per azienda, ognuno nella sua cartella. Pronto per GitHub Pages: carica 
 | medea/ | Medea Srl |
 | vetrotecnica-valpesana/ | Vetrotecnica Valpesana Srl |
 | diemig/ | Diemig Tecnomeccanica Srl |
+| interglass/ | Interglass Srl (61 pagine) |
+| cometa/ | CoMETA S.p.A., gruppo FAAC (92 pagine) |
 
 `shared/` contiene video (Mixkit, solo clip con "Mixkit Stock Video Free License", valida per uso commerciale: la "Restricted License" è solo per uso personale, quindi va controllata la pagina di ogni clip) e foto stock (Unsplash) usati da più siti. Le foto in `<cartella>/img/` vengono dai siti attuali delle aziende.
 
@@ -114,3 +116,13 @@ Siti istituzionali completi, con una cartella per pagina: `2b-ortofrutta/` (9 pa
 - I moduli preparano un'email nel programma di posta del visitatore: non inviano e non salvano niente.
 - Da confermare con 2B: alcuni mesi del catalogo (verza a maggio, carducci a giugno e luglio), gli orari, le certificazioni (il sito attuale dice "prodotti certificati" senza indicarne nessuna).
 - Da confermare con C.A.V.: 60 mezzi e 50 associati sono i numeri del loro sito, La Nazione nel 2022 parlava di 40 mezzi pesanti e 55 persone. La foto del bilico è piccola e va rifatta. I nomi e i cellulari degli autotrasportatori di zona, pubblici sul sito attuale, qui non sono riportati.
+
+## Interglass e CoMETA
+Siti istituzionali completi, con una cartella per pagina: `interglass/` (61 pagine) e `cometa/` (92 pagine). I generatori sono `interglass.py` e `cometa.py` in `_generatore/istituzionali/`, con i dati in `interglass_dati.py` e `cometa_dati.py` e i pezzi comuni in `base.py`. Per rigenerare: `python3 _generatore/istituzionali/interglass.py` e `python3 _generatore/istituzionali/cometa.py`. Menu, video e moduli stanno in `shared/js/istituzionale.js`, le funzioni proprie in `<cartella>/sito.js`.
+
+- Interglass: catalogo con filtri e confronto in scala, 35 schede modello, configuratore del fiasco impagliato, lista campioni, calcolo del peso del vetro. Foto, misure e pesi vengono da itglass.it. Le foto del catalogo sono piccole: servono gli originali.
+- CoMETA: 35 schede prodotto con pianta in scala disegnata sulle misure pubblicate, colori con foto reali, confronto tra modelli, scelta guidata, ricerca interna (`cometa/indice.json`, rigenerato con il sito), guida alle classi di sicurezza, 7 realizzazioni. Foto e dati vengono da cometaspa.com. Le foto di Riad non sono state usate perché mostrano la sede di un ministero.
+- Video, licenza gratuita anche a uso commerciale. Non mostrano le due aziende. Interglass: Pexels 26925477, 27110508, 38806067, 14527415, Mixkit 52407, 51562. CoMETA: Pexels 38779100, 7140928, 40849292, 5354706, 31011799, Mixkit 4642.
+- I moduli preparano un'email nel programma di posta del visitatore: non inviano e non salvano niente.
+- Da confermare con Interglass: il secondo numero 0577 979497 (non usato), l'altezza della Marasca da 75 cl (sul sito attuale c'è "2768mm"), l'altezza della birra Vicky, le altezze dei 50 cl Futura e Iris, colori della paglia e tipi di corda del configuratore.
+- Da confermare con CoMETA: il numero dell'assistenza (il sito attuale riporta sia 055 8070332 sia 895 898 9550, qui c'è il primo), la portata del CoS112 (due valori diversi, non riportata), le posizioni aperte, le informative privacy e 231 ufficiali. La decisione può dipendere dal gruppo FAAC.

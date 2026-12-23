@@ -65,7 +65,7 @@ class Interglass(Sito):
 {col('Prodotti', [('catalogo', 'Catalogo'), ('colori', 'Colori del vetro'), ('guida', 'Guida alla scelta'), ('lista-campioni', 'Lista campioni')])}
 {col('Azienda', [('azienda', 'Chi siamo'), ('sostenibilita', 'Sostenibilità'), ('domande', 'Domande frequenti'), ('contatti', 'Contatti')])}
 </div>
-<div class="piede-f"><p>Partita IVA 01372480523, R.E.A. Siena 142608</p><ul><li><a href="@/privacy/">Privacy</a></li><li><a href="@/cookie/">Cookie</a></li><li><a href="@/trasparenza/">Aiuti di Stato, L. 124/2017</a></li></ul></div>
+<div class="piede-f"><p>Partita IVA 01372480523, R.E.A. Siena 142608</p><ul><li><a href="@/privacy/">Privacy</a></li><li><a href="@/cookie/">Cookie</a></li><li><a href="@/trasparenza/">Aiuti di Stato, L. 124/2017</a></li><li><a href="@/note/">Note sui materiali</a></li></ul></div>
 </div></footer>"""
 
 
@@ -288,7 +288,7 @@ for s, n, d in SETTORI:
 P('settori/', 'Bottiglie in vetro per settore, Interglass', 'Bottiglie in vetro per vino, olio e aceto, spumante, birra, distillati, acqua e alimentare.', f"""
 {briciole(('Interglass', ''), ('Settori', None))}
 {titolo('Settori', 'Ogni prodotto chiede al vetro qualcosa di diverso: protezione dalla luce, resistenza alla pressione, trasparenza. Parti da quello che imbottigli.')}
-<section class="mosaico cont">{''.join(f'<a href="@/settori/{s}/"><div class="mos-m">{MEDIA[s]}</div><h2>{n}</h2><p>{d}</p></a>' for s, n, d in SETTORI)}</section>
+<section class="mosaico cont">{''.join(f'<div class="mos"><div class="mos-m">{MEDIA[s]}</div><h2><a href="@/settori/{s}/">{n}</a></h2><p>{d}</p></div>' for s, n, d in SETTORI)}</section>
 {chiusa('Più prodotti, un solo fornitore', 'Se imbottigli vino e olio, o birra e distillati, possiamo raccogliere tutto in una sola consegna.')}
 """, 'settori')
 
@@ -454,14 +454,19 @@ P('privacy/', 'Informativa privacy, Interglass', 'Come Interglass tratta i dati 
 <h2>Dati sul tuo dispositivo</h2><p>La lista campioni e la scelta sulle animazioni restano nella memoria del browser e non vengono trasmesse. Puoi cancellarle svuotando la lista o i dati del sito.</p>
 <h2>I tuoi diritti</h2><p>Puoi chiedere accesso, rettifica, cancellazione, limitazione, portabilità e opporti al trattamento scrivendo al titolare. Puoi presentare reclamo al Garante per la protezione dei dati personali.</p>
 <p class="nota">Testo da verificare con il consulente privacy dell'azienda prima della pubblicazione definitiva.</p></section>""")
-P('cookie/', 'Cookie, Interglass', 'Quali cookie usa il sito Interglass.', f"""
+P('cookie/', 'Cookie, Interglass', 'Quali cookie usa il sito Interglass e che cosa resta salvato nel browser.', f"""
 {briciole(('Interglass', ''), ('Cookie', None))}{titolo('Cookie')}
 <section class="cont testo"><p>Questo sito non usa cookie di profilazione né strumenti di statistica, quindi non mostra un banner.</p>
 <h2>Memoria del browser</h2><p>Salviamo sul tuo dispositivo soltanto la lista campioni e la preferenza sulle animazioni.</p>
 <h2>Caratteri tipografici</h2><p>I caratteri arrivano dai server di Google Fonts, che ricevono l'indirizzo IP del dispositivo per consegnare i file.</p></section>""")
-P('trasparenza/', 'Informazioni ex L. 124/2017, Interglass', 'Obblighi di trasparenza sugli aiuti di Stato.', f"""
+P('trasparenza/', 'Informazioni ex L. 124/2017, Interglass', 'Obblighi di trasparenza sugli aiuti di Stato ricevuti da Interglass srl.', f"""
 {briciole(('Interglass', ''), ('Aiuti di Stato', None))}{titolo('Aiuti di Stato')}
 <section class="cont testo"><p>Informazioni ai sensi dell'articolo 1, comma 125, della legge 4 agosto 2017, n. 124.</p><p>Gli aiuti di Stato ricevuti dall'impresa sono pubblicati nel Registro nazionale degli aiuti di Stato, nella sezione trasparenza.</p><p><a class="link" href="https://www.rna.gov.it/trasparenza/aiuti" target="_blank" rel="noopener">Apri il Registro nazionale degli aiuti</a></p></section>""")
+P('note/', 'Note sui materiali, Interglass', 'Da dove vengono testi, foto e video di questa proposta di sito.', f"""
+{briciole(('Interglass', ''), ('Note sui materiali', None))}{titolo('Note sui materiali')}
+<section class="cont testo"><p>Questa è una proposta di nuovo sito, non il sito ufficiale di Interglass srl.</p>
+<h2>Foto e dati</h2><p>Foto delle bottiglie, misure e pesi provengono dal sito attuale dell'azienda, con i testi riscritti. Le altezze sono riportate in scala. Le anteprime dei fiaschi sono indicative.</p>
+<h2>Video</h2><p>I video mostrano ambienti e lavorazioni del settore, non i reparti di Interglass. Provengono da Pexels (26925477, 27110508, 38806067, 14527415) e Mixkit (52407, 51562), con licenza che ne permette l'uso.</p></section>""")
 
 S.pulisci()
 print(len(S.pagine), 'pagine in interglass/')

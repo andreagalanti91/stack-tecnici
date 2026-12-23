@@ -193,10 +193,12 @@ p{max-width:62ch;text-wrap:pretty}
 .altri a{display:block;padding:8px 0;font-size:clamp(1.35rem,2.1vw,2rem);font-weight:280;text-decoration:none}
 .altri a:hover{color:var(--prugna)}
 .mosaico{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(40px,5vw,88px) clamp(20px,3vw,48px);padding-bottom:var(--sez)}
+.mos{position:relative}
 .mosaico a{text-decoration:none}
+.mosaico a::after{content:"";position:absolute;inset:0;z-index:2}
 .mosaico h2{font-size:clamp(1.7rem,2.8vw,2.7rem);margin:20px 0 8px}
 .mos-m>*{aspect-ratio:16/10}
-.mosaico a:hover h2{color:var(--prugna)}
+.mosaico a:hover{color:var(--prugna)}
 @media (max-width:700px){.mosaico{grid-template-columns:1fr}}
 
 /* catalogo */

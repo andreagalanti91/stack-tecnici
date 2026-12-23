@@ -68,7 +68,7 @@ class Sito:
 </body>
 </html>
 """
-        t = t.replace('@/', su)
+        t = apostrofi(t.replace('@/', su))
         d = os.path.join(self.out, percorso)
         os.makedirs(d, exist_ok=True)
         with open(os.path.join(d, 'index.html'), 'w', encoding='utf-8') as f:
@@ -83,6 +83,12 @@ class Sito:
                 os.remove(os.path.join(r, 'index.html'))
                 if not os.listdir(r):
                     os.rmdir(r)
+
+
+def apostrofi(t):
+    """Apostrofo tipografico nei testi visibili, senza toccare tag, script e JSON."""
+    pezzi = re.split(r'(<script.*?</script>|<[^>]+>)', t, flags=re.S)
+    return ''.join(p if p.startswith('<') else re.sub(r"(?<=\w)(?:'|&#x27;)(?=\w|«|$)", '’', p) for p in pezzi)
 
 
 def briciole(*voci):
