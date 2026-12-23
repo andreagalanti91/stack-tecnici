@@ -209,7 +209,7 @@ S.pagina('privacy', 'Privacy, C.A.V.', 'Come C.A.V. tratta i dati di chi scrive 
 <h3>I moduli</h3><p>I moduli non inviano e non conservano dati nel sito: preparano un’email nel vostro programma di posta. I dati arrivano a C.A.V. solo quando la inviate.</p>
 <h3>Che cosa resta nel vostro browser</h3><p>Solo la scelta di fermare le animazioni, se la fate. Potete cancellarla dalle impostazioni del browser.</p>
 <h3>Servizi esterni</h3><p>I caratteri delle pagine arrivano da Google Fonts. Il collegamento alla mappa apre Google Maps in una nuova scheda.</p>
-<h3>Informativa completa</h3><p>L’informativa in vigore è pubblicata sul <a href="https://www.cavtrasporti.it/_files/cav_privacy.pdf" target="_blank" rel="noopener">sito attuale della cooperativa (PDF)</a>.</p></div></section>
+<h3>Informativa completa</h3><p>L’informativa in vigore è pubblicata sul <a href="https://www.cavtrasporti.it/_files/cav_privacy.pdf" target="_blank" rel="noopener">sito attuale della cooperativa (PDF)</a>.</p><h2>Crediti</h2><p>Le forme delle regioni nella mappa sono di <a href="https://github.com/VictorCazanave/svg-maps" target="_blank" rel="noopener">svg-maps</a>, con licenza <a href="https://creativecommons.org/licenses/by/4.0/deed.it" target="_blank" rel="noopener">CC BY 4.0</a>, qui ricolorate.</p></div></section>
 """)
 
 S.scrivi('stile.css', CSS + "\n.quadro{aspect-ratio:4/3}.due>.vid{display:block}\n")
