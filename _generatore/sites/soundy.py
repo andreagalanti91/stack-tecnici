@@ -11,7 +11,7 @@ SITE=dict(
  sections=[
   dict(type='hero', eyebrow='Badesse · Monteriggioni · dal 2008', h1='Alza il volume, <em>qui si può</em>.',
        sub='Sale prova insonorizzate, studio di registrazione, scuola di musica e un salone per gli eventi. A un minuto dal raccordo Siena-Firenze.',
-       ctas=[('Prenota una sala','#contatti'),('Guarda le sale','#sale')], poster=I+'batteria.jpg',
+       ctas=[('Prenota una sala','#contatti'),('Guarda le sale','#sale')], video='video/sala-video.mp4', poster=I+'sala-video.jpg',
        facts=[('500 m²','di musica'),('da 10 €','l’ora in sala prova'),('10:00–1:00','orario delle sale')]),
   dict(type='statement', id='centro', eyebrow='Il centro', h2='Tutto quello che serve a chi suona. <span>In un posto solo.</span>',
        img=I+'sala-blu.jpg', alt='La Sala Blu del centro Soundy, con batteria e amplificatori', caption='La Sala Blu.',
@@ -21,7 +21,7 @@ SITE=dict(
   dict(type='split', id='studio', eyebrow='Studio di registrazione', h2='Dalla sala al disco finito.', img=I+'studio.jpg', alt='La regia dello studio di registrazione Soundy',
        lead='Attivo dal 2009, con una sala di ripresa da 30 m² dove registrare dal vivo un’intera band o un coro.',
        checks=['Registrazione multitraccia con Pro Tools','Editing, missaggio e mastering','Produzione, arrangiamento e voiceover','Cabina vocale e cabina re-amp']),
-  dict(type='split', rev=True, id='scuola', eyebrow='Scuola di musica', h2='Si impara suonando.', img=I+'batterista.jpg', alt='Batterista durante una prova',
+  dict(type='split', rev=True, id='scuola', eyebrow='Scuola di musica', h2='Si impara suonando.', img=I+'sala-bimbi.jpg', alt='La Sala Bimbi, con tappeti, cuscini e una tastiera a pavimento',
        lead='Corsi di musica e di tecnologie di studio, per chi comincia e per chi vuole crescere.',
        checks=['Propedeutica per bambini','Campi estivi','Seminari e workshop con professionisti']),
   dict(type='metric', id='eventi', eyebrow='Salone eventi', num='75', unit=' m²', h2='Concerti, feste, riunioni.', p='Sala climatizzata e indipendente per circa 60 persone, da 50 €. Su richiesta palco con strumenti e amplificazione, videoproiettore e luci da concerto.'),

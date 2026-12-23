@@ -10,7 +10,7 @@ SITE=dict(
  sections=[
   dict(type='hero', eyebrow='Colle di Val d’Elsa', h1='L’elettronica che <em>muove le macchine</em>.',
        sub='Progettiamo, costruiamo e installiamo sistemi elettronici di comando per l’automazione industriale.',
-       ctas=[('Chiama 0577 922685','tel:+390577922685'),('I servizi','#servizi')], poster=I+'quadro.jpg',
+       ctas=[('Chiama 0577 922685','tel:+390577922685'),('I servizi','#servizi')], video='video/pannello.mp4', poster=I+'pannello.jpg',
        facts=[('Progetto','su specifica'),('Costruzione','schede e quadri'),('Assistenza','e riparazione')]),
   dict(type='statement', id='azienda', eyebrow='L’azienda', h2='Dal progetto alla macchina in funzione. <span>Con un solo interlocutore.</span>',
        img=I+'microchip.jpg', alt='Montaggio di un componente su una scheda elettronica',

@@ -11,7 +11,7 @@ SITE=dict(
  sections=[
   dict(type='hero', eyebrow='Poggibonsi · dal 1994', h1='Solo il meglio per <em>i tuoi animali</em>.',
        sub='Acquari, cani e gatti, piccoli animali, agraria e caccia: un unico negozio, con chi gli animali li conosce davvero.',
-       ctas=[('Chiedi disponibilità','#contatti'),('Scopri i reparti','#reparti')], poster=I+'pesce-rosso.jpg',
+       ctas=[('Chiedi disponibilità','#contatti'),('Scopri i reparti','#reparti')], video='video/acquario-video.mp4', poster=I+'acquario-video.jpg',
        facts=[('1994','l’anno in cui siamo nati'),('5 reparti','sotto lo stesso tetto'),('Mar–Sab','aperti mattina e pomeriggio')]),
   dict(type='statement', id='negozio', eyebrow='Il negozio', h2='Siamo partiti da un acquario. <span>Oggi c’è spazio per tutti gli animali di casa.</span>',
        img=I+'acquario.jpg', alt='Acquario piantumato con pesci tropicali',

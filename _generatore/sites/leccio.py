@@ -1,4 +1,4 @@
-V='../shared/video/'; I='img/'
+I='img/'
 SITE=dict(
  slug='edizioni-il-leccio', schema='Organization', name='Edizioni Il Leccio', legal_name='Edizioni Il Leccio', title='Edizioni Il Leccio · Libri su Siena, il Palio e il territorio',
  description='Edizioni Il Leccio, dal 1981 libri sul Palio, storia locale, narrativa e poesia. Oltre 250 titoli in catalogo, nati a Monteriggioni, alle porte di Siena.',
@@ -32,7 +32,8 @@ SITE=dict(
   dict(type='split', id='autori', eyebrow='Per chi scrive', h2='Hai una storia di Siena da raccontare?', img=I+'caratteri.jpg', alt='Caratteri mobili in legno',
        lead='Seguiamo il libro in ogni passaggio, dal manoscritto allo scaffale.',
        checks=['Redazione e cura del testo','Impaginazione e stampa','Distribuzione','Gestione abbonamenti per riviste e periodici']),
-  dict(type='contact', h2='Parliamo di libri.', p='Per ordinare un titolo, proporre un testo o avere informazioni sul catalogo.', video=V+'tuscany-vineyards-landscape.mp4', poster=I+'tetti.jpg',
+  dict(type='band', eyebrow='Dal 1981', h2='Un libro si apre, la città parla.', video='video/pagine.mp4', poster=I+'pagine.jpg', p='Oltre 250 titoli, tra saggi, memorie, romanzi e giochi per bambini.'),
+  dict(type='contact', h2='Parliamo di libri.', p='Per ordinare un titolo, proporre un testo o avere informazioni sul catalogo.', poster=I+'tetti.jpg',
        call_note='Chiamaci per ordinare un titolo o per proporci il tuo libro.',
        info=[('Sede','Via della Resistenza 117, Badesse, Monteriggioni (SI)'),('Telefono','<a href="tel:+390577309357">0577 309357</a>')], options=[], placeholder='', submit=''),
  ])
