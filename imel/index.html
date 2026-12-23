@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>IM.EL., impianti elettrici, idraulici e climatizzazione a Barberino Tavarnelle</title>
+<meta name="description" content="Impianti elettrici, termoidraulici, climatizzazione e impianti speciali per case, aziende ed enti pubblici. Dal 1980 tra Firenze e Siena. Reperibilità 24 ore su 24. SOA, ISO 9001, F-Gas.">
+<meta property="og:title" content="IM.EL., impianti elettrici, idraulici e climatizzazione a Barberino Tavarnelle">
+<meta property="og:description" content="Impianti elettrici, termoidraulici, climatizzazione e impianti speciali per case, aziende ed enti pubblici. Dal 1980 tra Firenze e Siena. Reperibilità 24 ore su 24. SOA, ISO 9001, F-Gas.">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1f56a0">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%278%27%20fill%3D%27%231f56a0%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Arial%2Csans-serif%27%20font-size%3D%2740%27%20font-weight%3D%27700%27%20fill%3D%27%23fff%27%20text-anchor%3D%27middle%27%3EI%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Parkinsans:wght@400..700&display=swap">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Electrician", "name": "IM.EL. Srl", "telephone": "+39 055 8078567", "email": "info@imel-srl.it", "vatID": "00520330523", "foundingDate": "1980", "openingHours": "Mo-Fr 08:00-18:30", "address": {"@type": "PostalAddress", "streetAddress": "Via Pisana 84", "postalCode": "50028", "addressLocality": "Barberino Tavarnelle", "addressRegion": "FI", "addressCountry": "IT"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Lavorate per i privati o per le aziende?", "acceptedAnswer": {"@type": "Answer", "text": "Per entrambi, e anche per gli enti pubblici. Facciamo impianti in case, scuole, capannoni, uffici e strutture ricettive."}}, {"@type": "Question", "name": "Fate anche manutenzione?", "acceptedAnswer": {"@type": "Answer", "text": "Sì, con reperibilità 24 ore su 24."}}, {"@type": "Question", "name": "Potete seguire un appalto pubblico?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Abbiamo l’attestazione SOA per le categorie OS28, classifica I, e OS30, classifica II."}}, {"@type": "Question", "name": "Potete fare insieme elettrico e idraulico?", "acceptedAnswer": {"@type": "Answer", "text": "Sì, ed è il modo in cui lavoriamo meglio: le squadre sono della stessa azienda e si coordinano in cantiere."}}]}</script>
+<script src="../shared/js/gsap.min.js" defer></script>
+<script src="../shared/js/ScrollTrigger.min.js" defer></script>
+<script src="../shared/js/lenis.min.js" defer></script>
+<script src="../shared/js/scena.js" defer></script>
+<script src="../shared/js/three-scelto.min.js" defer></script>
+<script src="../shared/js/palco.js" defer></script>
+<script src="sito.js" defer></script>
+<style>
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:90px}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-stopped{overflow:hidden}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+h1,h2,h3{text-wrap:balance;line-height:1.08}
+p{text-wrap:pretty}
+ul,ol{padding:0;list-style:none}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+[hidden]{display:none!important}
+section,footer{scroll-margin-top:84px}
+[tabindex="-1"]:focus{outline:none}
+.w{display:inline-block;will-change:transform}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.i{width:22px;height:22px;flex:none}
+.skip{position:absolute;left:12px;top:-80px;z-index:100;background:var(--ink);color:var(--bg);padding:12px 18px}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{width:min(100% - 2*var(--gut),var(--max));margin-inline:auto}
+.vid{position:relative;overflow:hidden}
+.vid video{width:100%;height:100%;object-fit:cover}
+.vid>button{position:absolute;right:20px;bottom:20px;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.55);color:#fff;z-index:2}
+.vid>button .play,.vid>button.paused .pause{display:none}.vid>button.paused .play{display:block}
+.field{display:grid;gap:6px}
+.err{color:var(--err);font-size:15px;min-height:1.4em}
+details summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:24px}
+details summary::-webkit-details-marker{display:none}
+details .i{transition:transform .25s cubic-bezier(.2,.8,.2,1)}details[open] .i{transform:rotate(180deg)}
+dialog{border:0;padding:0;margin:auto;color:inherit;max-width:none;max-height:none}
+dialog::backdrop{background:rgba(12,18,22,.6)}
+dialog[open]{animation:dlg .24s cubic-bezier(.2,.8,.2,1)}
+@keyframes dlg{from{opacity:0;transform:translateY(14px)}}
+#menu{position:fixed;inset:0;z-index:40;visibility:hidden;opacity:0;transition:opacity .22s ease-out,visibility 0s .22s;overflow:auto}
+#menu.open{visibility:visible;opacity:1;transition:opacity .22s ease-out}
+.burger{display:none}
+@media (max-width:960px){.burger{display:grid}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;text-decoration:none;font-weight:600;transition:transform .16s cubic-bezier(.2,.8,.2,1),background-color .16s,color .16s}
+.btn:active{transform:scale(.97)}
+.nav{position:fixed;z-index:50;display:flex;align-items:center;gap:30px}
+.logo{text-decoration:none;margin-right:auto}
+.nav nav{display:flex;gap:28px}.nav nav a{text-decoration:none}
+.nav .btn{min-height:44px;padding:0 20px}
+.burger{width:44px;height:44px;place-items:center}
+@media (hover:hover) and (pointer:fine){.nav nav a:hover,footer a:hover,.logo:hover{text-decoration:underline;text-underline-offset:5px}}
+#menu{padding:110px var(--gut) 40px}
+#menu a{display:block;font-size:36px;text-decoration:none;padding:10px 0}
+#menu .tel{font-size:22px;margin-top:30px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(30px,6vw,110px)}
+.even{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pad{padding-block:clamp(80px,10vw,150px)}
+address{font-style:normal;line-height:1.9}address a{text-underline-offset:4px}
+form{display:grid;gap:12px}
+input:not([type=range]),textarea,select{width:100%;padding:13px 14px;min-height:50px;border-radius:0}
+form .btn{justify-self:start}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between}
+.vid{aspect-ratio:16/9}
+@media (max-width:960px){.nav nav,.nav .btn{display:none}.nav{gap:0}.two,.even{grid-template-columns:minmax(0,1fr)}}
+
+:root{--bg:#f7f9ef;--ink:#142646;--soft:#4a5975;--lime:#d5e39c;--blu:#1f56a0;--focus:#1f56a0;--err:#b3190c;--gut:clamp(20px,3.4vw,60px);--max:1560px;--font:"Parkinsans",system-ui,sans-serif}
+body{font-size:17.5px}
+h1,h2{font-weight:600;letter-spacing:-.045em}
+h2{font-size:clamp(36px,4.8vw,84px);line-height:1.02}
+h3{font-weight:600;letter-spacing:-.025em}
+.btn{background:var(--blu);color:#fff;border-radius:12px}
+@media (hover:hover) and (pointer:fine){.btn:hover{background:var(--ink)}}
+.nav{top:0;left:0;right:0;padding:16px var(--gut);transition:background-color .2s,color .2s}.nav.notte{color:#fff}.nav.su{background:var(--bg);color:var(--ink)}
+.logo{font-size:27px;font-weight:700;letter-spacing:-.04em;color:var(--blu)}.nav.notte:not(.su) .logo{color:#fff}
+#menu{background:var(--ink);color:#fff}.nav:has([aria-expanded=true]),.nav:has([aria-expanded=true]) .logo{background:none!important;color:#fff!important}
+.hero{position:relative;background:var(--lime)}.palco{position:relative;overflow:hidden}
+.palco canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;visibility:hidden}.hero.viva canvas{opacity:1;visibility:visible}.gira{cursor:grab}.gira:active{cursor:grabbing}
+.passo{padding:30px var(--gut);max-width:820px}.passo:first-of-type{padding-top:120px}
+.passo h1{font-size:clamp(44px,min(5.3vw,10.4svh),98px);line-height:.98}.passo h2{font-size:clamp(40px,min(4.5vw,9svh),84px)}
+.passo p{font-size:clamp(17px,1.25vw,20px);max-width:27em;margin-top:22px;line-height:1.5}.passo .btn{margin-top:26px}
+.passo h2 i{display:block;width:.62em;height:.17em;border-radius:1em;background:var(--c);margin-bottom:.28em}
+.vai{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px}.vai button{display:flex;align-items:center;gap:12px;min-height:48px;padding:0 18px 0 14px;border-radius:12px;background:#fff;font-weight:600;transition:transform .16s,background-color .16s}.vai button:active{transform:scale(.97)}.vai i{width:26px;height:7px;border-radius:9px;background:var(--c)}
+@media (hover:hover) and (pointer:fine){.vai button:hover{background:var(--bg)}}
+.ferma{width:min(100%,1000px);margin:0 auto}
+.hero.viva{height:760svh}.hero.viva .palco{position:sticky;top:0;height:100svh}.hero.viva .ferma{display:none}
+.hero.viva .passo{position:absolute;left:0;top:50%;transform:translateY(-46%);width:min(41%,700px);padding:0 0 0 var(--gut);z-index:2;pointer-events:none}.hero.viva .passo>*{pointer-events:auto}.hero.viva .passo~.passo{visibility:hidden}
+.hero.viva.sera .passo:last-of-type{color:#fff}.sera .passo .btn{background:var(--lime);color:var(--ink)}
+.lav .g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(30px,4vw,64px) clamp(14px,1.8vw,30px);margin-top:clamp(40px,5vw,90px);align-items:end}
+.lav img{width:100%;height:100%;object-fit:cover;border-radius:14px}.lav figure>div{overflow:hidden;border-radius:14px}.lav figcaption{padding-top:14px;display:grid;grid-template-columns:auto 1fr;gap:0 14px;align-items:baseline}.lav figcaption i{width:26px;height:7px;border-radius:9px;background:var(--c);transform:translateY(-3px)}.lav h3{font-size:clamp(19px,1.45vw,25px);line-height:1.25}.lav figcaption p{grid-column:2;color:var(--soft)}
+.lav figure:nth-child(1){grid-column:1/8}.lav figure:nth-child(1)>div{aspect-ratio:16/10}.lav figure:nth-child(2){grid-column:8/13}.lav figure:nth-child(2)>div{aspect-ratio:4/5}.lav figure:nth-child(3){grid-column:1/5}.lav figure:nth-child(4){grid-column:5/9}.lav figure:nth-child(5){grid-column:9/13}.lav figure:nth-child(n+3)>div{aspect-ratio:4/3}.lav figure:nth-child(6){grid-column:1/6}.lav figure:nth-child(7){grid-column:6/13}.lav figure:nth-child(n+6)>div{aspect-ratio:auto;height:clamp(240px,32vw,540px)}
+.film{position:relative;color:#fff;background:var(--ink)}.film .vid{height:min(94svh,56.25vw);aspect-ratio:auto}.film .tx{position:absolute;inset:0;padding:var(--gut);display:flex;flex-direction:column;justify-content:flex-end;pointer-events:none;background:linear-gradient(0deg,rgba(14,28,54,.82),rgba(14,28,54,0) 64%)}.film .tx p{max-width:34em;margin-top:18px;font-size:19px}
+.ser{background:#fff}.ser .r{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:14px clamp(24px,5vw,90px);padding:clamp(28px,3.4vw,54px) 0;border-top:3px solid var(--c)}.ser .r:first-child{margin-top:clamp(36px,5vw,80px)}.ser .r h3{font-size:clamp(28px,3vw,52px);letter-spacing:-.04em;line-height:1.05}.ser .r ul{display:flex;flex-wrap:wrap;gap:4px 26px;font-size:clamp(18px,1.45vw,24px);line-height:1.5;align-content:start}
+.duo{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(12px,1.4vw,24px)}.duo .vid{border-radius:14px;aspect-ratio:auto;height:clamp(260px,40vw,640px)}
+.chi{background:var(--lime)}.chi .g{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(30px,5vw,90px);align-items:center}.chi img{width:100%;border-radius:14px}.chi .lead{font-size:clamp(19px,1.55vw,25px);line-height:1.45;margin-top:24px}
+.cert{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px clamp(20px,3vw,50px);margin-top:clamp(44px,6vw,100px)}.cert strong{display:block;font-size:clamp(28px,2.9vw,50px);font-weight:600;letter-spacing:-.045em;line-height:1.1}
+.faq details{border-bottom:1px solid #ced7bb}.faq summary{padding:24px 0}.faq h3{font-size:clamp(19px,1.45vw,24px);line-height:1.3}.faq details p{padding:0 40px 26px 0;color:var(--soft);max-width:60ch}
+.end{background:var(--ink);color:#fff}.end h2{font-size:clamp(42px,6vw,104px)}.end .lead{font-size:19px;margin:22px 0 30px;max-width:32em}.end .tel{display:inline-block;font-size:clamp(34px,4vw,68px);font-weight:600;letter-spacing:-.045em;color:var(--lime);text-decoration:none;margin-bottom:26px;line-height:1.1}.end address+address{margin-top:18px}.end form{--err:#ffc9b8;--focus:#fff}.end input,.end textarea{background:#fff;color:var(--ink);border:0;border-radius:10px}.end .btn{background:var(--lime);color:var(--ink)}
+@media (hover:hover) and (pointer:fine){.end .btn:hover,.sera .passo .btn:hover{background:#fff}.end .tel:hover{text-decoration:underline;text-underline-offset:8px;text-decoration-thickness:3px}}
+footer{background:#0d1a33;color:#b5c1d8;padding:32px 0;font-size:15px}
+@media (max-width:960px){.hero.viva{height:620svh}.hero.viva .passo{width:100%;padding:0 var(--gut);top:auto;bottom:24px;transform:none}.passo h1{font-size:clamp(38px,11vw,78px)}.passo p{font-size:16.5px;margin-top:12px}.vai{margin-top:18px;gap:6px}.vai button{min-height:44px;font-size:15px;padding:0 12px 0 10px;gap:8px}.passo:first-child .btn,.hero.viva .passo:first-of-type .btn{display:none}
+.lav figure:nth-child(n){grid-column:span 6}.lav figure:nth-child(1),.lav figure:nth-child(7){grid-column:1/-1}.lav figure:nth-child(n)>div{aspect-ratio:4/3;height:auto}.film .vid{height:80svh}.ser .r,.duo,.chi .g{grid-template-columns:minmax(0,1fr)}.duo .vid{height:56vw}.cert{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.lav figure:nth-child(n){grid-column:1/-1}}
+
+.moto{display:none;position:fixed;z-index:45;left:50%;bottom:22px;transform:translateX(-50%);align-items:center;gap:12px;min-height:54px;padding:0 26px;border:0;border-radius:27px;background:#fff;color:#111;box-shadow:0 0 0 2px #111;font-family:inherit;font-weight:600;font-size:17px;line-height:1;white-space:nowrap;cursor:pointer}.calmo .moto{display:inline-flex}
+/* sul telefono il testo sopra i video lascia posto al pulsante pausa */
+@media (max-width:960px){.film .tx p{padding-right:64px}}
+</style>
+</head>
+<body><script>(function(){var h=document.documentElement,q='(prefers-reduced-motion: reduce)',mm=matchMedia.bind(window),si;h.classList.add('js');if(!mm(q).matches)return;try{si=sessionStorage.getItem('moto')}catch(e){}
+if(!si){h.classList.add('calmo');return}document.querySelectorAll('style').forEach(function(s){s.textContent=s.textContent.replace('(prefers-reduced-motion:reduce)','not all')});window.matchMedia=function(s){return s===q?mm('not all'):mm(s)}})()</script><button type="button" class="moto" onclick="try{sessionStorage.setItem('moto',1)}catch(e){}location.reload()"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg>Attiva le animazioni</button>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="nav"><a class="logo" href="#main">IM.EL.</a><nav aria-label="Principale"><a href="#lavori">Lavori</a><a href="#impianti">Impianti</a><a href="#azienda">Azienda</a></nav><a class="btn" href="#contatti">Chiedete un sopralluogo</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#lavori">Lavori</a><a href="#impianti">Impianti</a><a href="#azienda">Azienda</a><a href="#contatti">Chiedete un sopralluogo</a><a class="tel" href="tel:+390558078567">055 8078567</a></div>
+<main id="main">
+<section class="hero" data-casa><div class="palco"><canvas aria-hidden="true"></canvas>
+<div class="passo" data-passo><h1 data-intro>Tutti gli impianti, una squadra sola</h1><p>Elettricità, acqua, aria e sicurezza per case, aziende ed edifici pubblici. Dal 1980, tra Firenze e Siena.</p><a class="btn" href="#contatti">Chiedete un sopralluogo</a><div class="vai" role="group" aria-label="Guardate un impianto"><button type="button" data-vai="0.18" style="--c:#ff9d00"><i aria-hidden="true"></i>Elettrici</button><button type="button" data-vai="0.36" style="--c:#ea4427"><i aria-hidden="true"></i>Termoidraulici</button><button type="button" data-vai="0.53" style="--c:#13a79a"><i aria-hidden="true"></i>Climatizzazione e aria</button><button type="button" data-vai="0.69" style="--c:#a02bd1"><i aria-hidden="true"></i>Speciali</button></div></div>
+<img class="ferma" src="img/ferma-casa.webp" width="1100" height="720" alt="Una casa in sezione con gli impianti colorati dentro i muri">
+<div class="passo" data-passo style="--c:#ff9d00"><h2><i aria-hidden="true"></i>Elettrici</h2><p>Dalla cabina di media tensione alla lampada sul tavolo. Quadri, prese, luci, pannelli sul tetto e la colonnina per l’auto.</p></div><div class="passo" data-passo style="--c:#ea4427"><h2><i aria-hidden="true"></i>Termoidraulici</h2><p>Acqua calda, bagni, scarichi, centrali termiche. E il pavimento che scalda, alimentato dalla pompa di calore.</p></div><div class="passo" data-passo style="--c:#13a79a"><h2><i aria-hidden="true"></i>Climatizzazione e aria</h2><p>Canali, bocchette e ricambio d’aria. Per una casa, un albergo o un capannone.</p></div><div class="passo" data-passo style="--c:#a02bd1"><h2><i aria-hidden="true"></i>Speciali</h2><p>Rilevazione incendi, antifurto, telecamere, controllo degli accessi, rete e Wi-Fi.</p></div>
+<div class="passo" data-passo><h2>Se si ferma di notte, rispondiamo</h2><p>Siamo reperibili 24 ore su 24: per un guasto chiamate, a qualunque ora.</p><a class="btn" href="tel:+390558078567">055 8078567</a></div></div></section>
+<section class="lav pad" id="lavori"><div class="wrap"><div class="two"><h2 data-split>Impianti che potete andare a vedere</h2><p style="align-self:end;font-size:19px;max-width:32em">Sette lavori nostri, fotografati in cantiere o appena finiti.</p></div><div class="g"><figure><div><img src="img/p3.jpg" width="1500" height="1000" alt="Luci e aria per una struttura ricettiva" loading=lazy></div><figcaption style="--c:#ff9d00"><i aria-hidden="true"></i><h3>Luci e aria per una struttura ricettiva</h3><p>Lampade ad anello sotto la volta in mattoni</p></figcaption></figure><figure><div><img src="img/p7.jpg" width="898" height="1600" alt="Colonnina di ricarica" loading=lazy></div><figcaption style="--c:#ff9d00"><i aria-hidden="true"></i><h3>Colonnina di ricarica</h3><p>Struttura ricettiva</p></figcaption></figure><figure><div><img src="img/p1.jpg" width="960" height="720" alt="Fotovoltaico su una scuola" loading=lazy></div><figcaption style="--c:#ff9d00"><i aria-hidden="true"></i><h3>Fotovoltaico su una scuola</h3><p>Edificio pubblico</p></figcaption></figure><figure><div><img src="img/p5.jpg" width="1000" height="750" alt="Pavimento radiante" loading=lazy></div><figcaption style="--c:#ea4427"><i aria-hidden="true"></i><h3>Pavimento radiante</h3><p>Prima del massetto</p></figcaption></figure><figure><div><img src="img/p6.jpg" width="1200" height="900" alt="Impianto idrico-sanitario" loading=lazy></div><figcaption style="--c:#ea4427"><i aria-hidden="true"></i><h3>Impianto idrico-sanitario</h3><p>Tubazioni di un bagno</p></figcaption></figure><figure><div><img src="img/p4.jpg" width="1400" height="1050" alt="Pompa di calore idronica" loading=lazy></div><figcaption style="--c:#ea4427"><i aria-hidden="true"></i><h3>Pompa di calore idronica</h3><p>Struttura ricettiva</p></figcaption></figure><figure><div><img src="img/p2.jpg" width="887" height="563" alt="Fotovoltaico su un capannone" loading=lazy></div><figcaption style="--c:#ff9d00"><i aria-hidden="true"></i><h3>Fotovoltaico su un capannone</h3><p>Edificio industriale</p></figcaption></figure></div></div></section>
+<section class="film"><div class="vid" data-video><video muted loop playsinline preload="none" poster="img/v-4880.jpg" width="1280" height="720"><source src="video/4880.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div><div class="tx"><h2>Il sole paga una parte della bolletta</h2><p>Progettiamo e montiamo il fotovoltaico su case, scuole e capannoni, e lo colleghiamo a pompa di calore e ricarica dell’auto.</p></div></section>
+<section class="ser pad" id="impianti"><div class="wrap"><h2 data-split>Quello che facciamo</h2><div class="r" style="--c:#ff9d00"><h3>Elettrici</h3><ul><li>Cabine MT e BT</li><li>Quadri</li><li>Forza motrice</li><li>Illuminazione</li><li>Fotovoltaico</li><li>Domotica</li><li>Cancelli automatici</li><li>Audio</li></ul></div><div class="r" style="--c:#ea4427"><h3>Termoidraulici</h3><ul><li>Centrali termiche</li><li>Idrico-sanitario</li><li>Scarichi</li><li>Antincendio ad acqua</li><li>Pavimenti radianti</li></ul></div><div class="r" style="--c:#13a79a"><h3>Climatizzazione e aria</h3><ul><li>Pompe di calore</li><li>Climatizzazione</li><li>Ventilazione</li><li>Aria compressa</li></ul></div><div class="r" style="--c:#a02bd1"><h3>Speciali</h3><ul><li>Rilevazione incendi</li><li>Antintrusione</li><li>Videosorveglianza</li><li>Controllo accessi</li><li>Cablaggio strutturato</li><li>Wi-Fi</li><li>Evacuazione vocale EVAC</li></ul></div></div></section>
+<section class="pad" style="padding-top:0;background:#fff"><div class="wrap duo"><div class="vid" data-video><video muted loop playsinline preload="none" poster="img/v-10342.jpg" width="1280" height="720"><source src="video/10342.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div><div class="vid" data-video><video muted loop playsinline preload="none" poster="img/v-1437.jpg" width="1280" height="720"><source src="video/1437.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div></div></section>
+<section class="chi pad" id="azienda"><div class="wrap"><div class="g"><div><img src="img/m1.jpg" width="1600" height="1200" alt="Il magazzino di IM.EL. a Barberino Tavarnelle" loading=lazy></div><div><h2 data-split>Più di venti persone e un magazzino pieno</h2><p class="lead">Teniamo i materiali nel nostro magazzino di Via Pisana, accanto agli uffici.</p><p class="lead">Lavoriamo per privati, enti pubblici, industria, uffici e alberghi.</p></div></div>
+<div class="cert"><p><strong>SOA OS30</strong>classifica II, impianti elettrici e speciali</p><p><strong>SOA OS28</strong>classifica I, impianti termici</p><p><strong>ISO 9001</strong>gestione della qualità, 2015</p><p><strong>F-Gas</strong>per i gas dei climatizzatori</p></div></div></section>
+<section class="film"><div class="vid" data-video><video muted loop playsinline preload="none" poster="img/v-3891.jpg" width="1280" height="720"><source src="video/3891.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div></section>
+<section class="faq pad"><div class="wrap two"><h2>Domande frequenti</h2><div><details><summary><h3>Lavorate per i privati o per le aziende?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Per entrambi, e anche per gli enti pubblici. Facciamo impianti in case, scuole, capannoni, uffici e strutture ricettive.</p></details><details><summary><h3>Fate anche manutenzione?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Sì, con reperibilità 24 ore su 24.</p></details><details><summary><h3>Potete seguire un appalto pubblico?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Sì. Abbiamo l’attestazione SOA per le categorie OS28, classifica I, e OS30, classifica II.</p></details><details><summary><h3>Potete fare insieme elettrico e idraulico?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Sì, ed è il modo in cui lavoriamo meglio: le squadre sono della stessa azienda e si coordinano in cantiere.</p></details></div></div></section>
+<section class="end pad" id="contatti"><div class="wrap two even"><div><h2>Da dove partiamo?</h2><p class="lead">Per un guasto chiamate, a qualunque ora. Per un impianto nuovo scriveteci cosa vi serve: veniamo a vedere.</p><a class="tel" href="tel:+390558078567">055 8078567</a><address>Uffici e magazzino: Via Pisana 84<br>50028 Barberino Tavarnelle (Firenze)<br><a href="mailto:info@imel-srl.it">info@imel-srl.it</a></address><address>Lunedì a venerdì, 8:00-18:30</address></div><form data-mail="info@imel-srl.it" data-subject="Richiesta di sopralluogo dal sito"><div class="field"><label for="nome">Nome e azienda</label><input id="nome" name="nome" type="text" required aria-describedby="nome-e" autocomplete='name'><span class="err" id="nome-e"></span></div><div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required aria-describedby="email-e" autocomplete='email'><span class="err" id="email-e"></span></div><div class="field"><label for="telefono">Telefono (facoltativo)</label><input id="telefono" name="telefono" type="tel" aria-describedby="telefono-e" autocomplete='tel'><span class="err" id="telefono-e"></span></div><div class="field"><label for="messaggio">Che impianto vi serve, e dove?</label><textarea id="messaggio" name="messaggio" rows="5" required aria-describedby="messaggio-e" ></textarea><span class="err" id="messaggio-e"></span></div><button class="btn">Mandate la richiesta</button><p role="status"></p></form></div></section>
+</main>
+<footer><div class="wrap"><span>IM.EL. Srl, P.IVA 00520330523</span><span>Sede legale: Via della Fontana 12, 53037 San Gimignano (Siena)</span><span>Foto dei lavori: archivio IM.EL. La casa 3D e i video sono illustrativi.</span></div></footer>
+</body></html>

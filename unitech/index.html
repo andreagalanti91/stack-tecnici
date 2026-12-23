@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Unitech, impianti farmaceutici e camere bianche chiavi in mano</title>
+<meta name="description" content="Unitech progetta, costruisce e valida impianti farmaceutici: camere bianche ISO 14644-1, HVAC, fluidi puri, BMS e SCADA, biodecontaminazione VPHP. Monteriggioni, Siena, dal 1996.">
+<meta property="og:title" content="Unitech, impianti farmaceutici e camere bianche chiavi in mano">
+<meta property="og:description" content="Unitech progetta, costruisce e valida impianti farmaceutici: camere bianche ISO 14644-1, HVAC, fluidi puri, BMS e SCADA, biodecontaminazione VPHP. Monteriggioni, Siena, dal 1996.">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#12373a">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%278%27%20fill%3D%27%2312373a%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Arial%2Csans-serif%27%20font-size%3D%2740%27%20font-weight%3D%27700%27%20fill%3D%27%23fff%27%20text-anchor%3D%27middle%27%3EU%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@400..700&display=swap">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Unitech Srl", "telephone": "+39 0577 309312", "email": "info@unitech-si.com", "vatID": "00905370524", "foundingDate": "1996", "address": {"@type": "PostalAddress", "streetAddress": "Via della Resistenza 67, Badesse", "postalCode": "53035", "addressLocality": "Monteriggioni", "addressRegion": "SI", "addressCountry": "IT"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Seguite anche solo una parte del lavoro?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Potete affidarci tutto, dallo studio di fattibilità alla validazione, oppure solo il progetto e le verifiche, con l’esecuzione a cura vostra."}}, {"@type": "Question", "name": "A che norma fate riferimento per le camere bianche?", "acceptedAnswer": {"@type": "Answer", "text": "Alla ISO 14644-1, che fissa quante particelle può contenere un metro cubo d’aria per ogni classe. I processi seguono le GMP."}}, {"@type": "Question", "name": "Che cos’è il VPHP?", "acceptedAnswer": {"@type": "Answer", "text": "È perossido di idrogeno vaporizzato. Decontamina stanze, isolatori, pass-box e filtri HEPA. I generatori li costruiamo noi, con il marchio ESTech."}}, {"@type": "Question", "name": "Lavorate anche all’estero?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Abbiamo lavorato in Algeria e in Svizzera, oltre che in Italia."}}]}</script>
+<script src="../shared/js/gsap.min.js" defer></script>
+<script src="../shared/js/ScrollTrigger.min.js" defer></script>
+<script src="../shared/js/lenis.min.js" defer></script>
+<script src="../shared/js/scena.js" defer></script>
+<script src="../shared/js/three-scelto.min.js" defer></script>
+<script src="../shared/js/palco.js" defer></script>
+<script src="sito.js" defer></script>
+<style>
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:90px}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-stopped{overflow:hidden}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+h1,h2,h3{text-wrap:balance;line-height:1.08}
+p{text-wrap:pretty}
+ul,ol{padding:0;list-style:none}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+[hidden]{display:none!important}
+section,footer{scroll-margin-top:84px}
+[tabindex="-1"]:focus{outline:none}
+.w{display:inline-block;will-change:transform}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.i{width:22px;height:22px;flex:none}
+.skip{position:absolute;left:12px;top:-80px;z-index:100;background:var(--ink);color:var(--bg);padding:12px 18px}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{width:min(100% - 2*var(--gut),var(--max));margin-inline:auto}
+.vid{position:relative;overflow:hidden}
+.vid video{width:100%;height:100%;object-fit:cover}
+.vid>button{position:absolute;right:20px;bottom:20px;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.55);color:#fff;z-index:2}
+.vid>button .play,.vid>button.paused .pause{display:none}.vid>button.paused .play{display:block}
+.field{display:grid;gap:6px}
+.err{color:var(--err);font-size:15px;min-height:1.4em}
+details summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:24px}
+details summary::-webkit-details-marker{display:none}
+details .i{transition:transform .25s cubic-bezier(.2,.8,.2,1)}details[open] .i{transform:rotate(180deg)}
+dialog{border:0;padding:0;margin:auto;color:inherit;max-width:none;max-height:none}
+dialog::backdrop{background:rgba(12,18,22,.6)}
+dialog[open]{animation:dlg .24s cubic-bezier(.2,.8,.2,1)}
+@keyframes dlg{from{opacity:0;transform:translateY(14px)}}
+#menu{position:fixed;inset:0;z-index:40;visibility:hidden;opacity:0;transition:opacity .22s ease-out,visibility 0s .22s;overflow:auto}
+#menu.open{visibility:visible;opacity:1;transition:opacity .22s ease-out}
+.burger{display:none}
+@media (max-width:960px){.burger{display:grid}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;text-decoration:none;font-weight:600;transition:transform .16s cubic-bezier(.2,.8,.2,1),background-color .16s,color .16s}
+.btn:active{transform:scale(.97)}
+.nav{position:fixed;z-index:50;display:flex;align-items:center;gap:30px}
+.logo{text-decoration:none;margin-right:auto}
+.nav nav{display:flex;gap:28px}.nav nav a{text-decoration:none}
+.nav .btn{min-height:44px;padding:0 20px}
+.burger{width:44px;height:44px;place-items:center}
+@media (hover:hover) and (pointer:fine){.nav nav a:hover,footer a:hover,.logo:hover{text-decoration:underline;text-underline-offset:5px}}
+#menu{padding:110px var(--gut) 40px}
+#menu a{display:block;font-size:36px;text-decoration:none;padding:10px 0}
+#menu .tel{font-size:22px;margin-top:30px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(30px,6vw,110px)}
+.even{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pad{padding-block:clamp(80px,10vw,150px)}
+address{font-style:normal;line-height:1.9}address a{text-underline-offset:4px}
+form{display:grid;gap:12px}
+input:not([type=range]),textarea,select{width:100%;padding:13px 14px;min-height:50px;border-radius:0}
+form .btn{justify-self:start}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between}
+.vid{aspect-ratio:16/9}
+@media (max-width:960px){.nav nav,.nav .btn{display:none}.nav{gap:0}.two,.even{grid-template-columns:minmax(0,1fr)}}
+
+:root{--bg:#f1f5f4;--ink:#12373a;--soft:#46605f;--acqua:#c4d3cf;--rosso:#e5301f;--focus:#e5301f;--err:#b3190c;--gut:clamp(20px,3.4vw,60px);--max:1560px;--font:"Wix Madefor Display",system-ui,sans-serif}
+body{font-size:18px}
+h1,h2{font-weight:500;letter-spacing:-.045em}
+h2{font-size:clamp(38px,5vw,86px);line-height:1}
+h3{font-weight:600;letter-spacing:-.02em}
+.btn{background:var(--ink);color:#fff;border-radius:99px}
+@media (hover:hover) and (pointer:fine){.btn:hover{background:#1d5256}}
+.nav{top:0;left:0;right:0;padding:16px var(--gut);transition:background-color .2s}.nav.su{background:var(--bg)}
+.logo{font-size:27px;font-weight:700;letter-spacing:-.05em}
+#menu{background:var(--ink);color:#fff}.nav:has([aria-expanded=true]){background:none!important;color:#fff}
+.hero{position:relative;background:#e9efed}.palco{position:relative;overflow:hidden}
+.palco canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;visibility:hidden}.hero.viva canvas{opacity:1;visibility:visible}.gira{cursor:grab}.gira:active{cursor:grabbing}
+.passo{padding:120px var(--gut) 20px;max-width:900px}.passo+.passo,.ferma+.passo{padding-top:30px}
+.passo h1{font-size:clamp(42px,min(5.7vw,10.6svh),104px);line-height:.98}.passo h2{font-size:clamp(38px,min(4.6vw,9svh),84px)}
+.passo p{font-size:clamp(18px,1.3vw,21px);max-width:29em;margin-top:22px;line-height:1.5}.passo .btn{margin-top:26px}
+.ferma{width:min(100%,1100px);margin:0 auto}
+.classe{padding:30px var(--gut) 50px;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:end;justify-content:space-between}
+.classe .n{font-size:clamp(48px,6.6vw,118px);font-weight:500;letter-spacing:-.06em;line-height:.85;font-variant-numeric:tabular-nums}.classe .n small{display:block;font-size:17px;letter-spacing:0;line-height:1.4;margin-top:12px;font-weight:500;max-width:34em}
+.iso{display:flex;gap:4px;padding:5px;border-radius:99px;background:#fff}.iso button{min-height:50px;padding:0 clamp(16px,1.7vw,28px);border-radius:99px;font-weight:600;transition:background-color .18s,color .18s,transform .16s}.iso button:active{transform:scale(.97)}.iso [aria-pressed=true]{background:var(--ink);color:#fff}
+@media (hover:hover) and (pointer:fine){.iso button:not([aria-pressed=true]):hover{background:var(--acqua)}}
+.hero.viva{height:480svh}.hero.viva .palco{position:sticky;top:0;height:100svh}.hero.viva .ferma{display:none}
+.hero.viva .passo{position:absolute;left:0;top:clamp(92px,15svh,150px);width:min(50%,800px);padding:0 0 0 var(--gut);z-index:2;pointer-events:none}.hero.viva .passo>*{pointer-events:auto}.hero.viva .passo~.passo{visibility:hidden}
+.hero.viva .classe{position:absolute;left:0;right:0;bottom:clamp(22px,5svh,50px);padding:0 var(--gut);z-index:2;pointer-events:none}.hero.viva .iso{pointer-events:auto}
+.film{position:relative;color:#fff;background:var(--ink)}.film .vid{height:min(96svh,56.25vw);aspect-ratio:auto}.film .tx{position:absolute;inset:0;padding:var(--gut);display:flex;flex-direction:column;justify-content:flex-end;pointer-events:none;background:linear-gradient(0deg,rgba(10,38,40,.8),rgba(10,38,40,0) 60%)}.film .tx p{max-width:34em;margin-top:18px;font-size:20px}
+.fa .g{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(40px,9vw,170px);margin-top:clamp(40px,5vw,80px)}
+.verbi{display:grid;justify-items:start}.verbi button{font-size:clamp(34px,4.3vw,74px);font-weight:500;letter-spacing:-.045em;line-height:1.16;color:#6a8582;transition:color .16s;text-align:left}.verbi [aria-pressed=true]{color:var(--ink);text-decoration:underline;text-decoration-color:var(--rosso);text-decoration-thickness:.06em;text-underline-offset:.13em}
+.ambiti{display:grid;align-content:start;font-size:clamp(20px,1.75vw,29px);font-weight:500;letter-spacing:-.02em}.ambiti li{padding:12px 0;border-bottom:1px solid var(--acqua);transition:opacity .2s}.ambiti li.no{opacity:.28;text-decoration:line-through;text-decoration-thickness:2px}
+.str{background:var(--ink);color:#fff}.scelta{display:inline-flex;gap:4px;padding:5px;border-radius:99px;background:#1f4c4f;margin-top:36px}.scelta button{min-height:50px;padding:0 24px;border-radius:99px;font-weight:600;transition:background-color .18s,color .18s}.scelta [aria-pressed=true]{background:#fff;color:var(--ink)}
+.vie{display:grid;margin-top:clamp(36px,5vw,70px)}.vie>div{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .25s,visibility 0s .25s}.vie>.on{opacity:1;visibility:visible;transition:opacity .25s}
+.vie .lead{font-size:clamp(20px,1.7vw,27px);max-width:32em;line-height:1.4}.vie ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:40px}.vie li{background:var(--acqua);color:var(--ink);padding:24px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between;gap:30px}.vie li:first-child{border-radius:28px 0 0 28px}.vie li:last-child{border-radius:0 28px 28px 0}.vie li h3{font-size:clamp(23px,2vw,33px);letter-spacing:-.03em}.vie li.voi{background:none;color:#fff;box-shadow:inset 0 0 0 2px var(--acqua)}.vie li b{font-weight:600}
+.luoghi .g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(10px,1.2vw,20px);margin-top:clamp(36px,5vw,80px)}.luoghi figure{overflow:hidden}.luoghi img{width:100%;height:100%;object-fit:cover;border-radius:24px}.luoghi figure:nth-child(1){grid-column:1/9;aspect-ratio:16/9}.luoghi figure:nth-child(2){grid-column:9/13}.luoghi figure:nth-child(3){grid-column:1/5}.luoghi figure:nth-child(4){grid-column:5/9}.luoghi figure:nth-child(5){grid-column:9/13}.luoghi figure:nth-child(n+3){aspect-ratio:4/3}
+.vphp{background:var(--acqua)}.vphp .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,90px);margin-top:clamp(36px,5vw,80px);align-items:center}
+.vphp .el button{display:block;width:100%;text-align:left;padding:22px 0;border-top:1px solid #8fa9a4;transition:opacity .18s;opacity:.74}.vphp .el strong{display:block;font-size:clamp(26px,2.6vw,44px);font-weight:500;letter-spacing:-.04em;line-height:1.1}.vphp .el span{display:block;margin-top:6px;max-width:44ch}.vphp .el [aria-pressed=true]{opacity:1}
+.vphp .fo{display:grid;grid-template-columns:minmax(0,1fr)}.vphp .fo figure{grid-area:1/1;background:#fff;border-radius:28px;padding:26px;opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s;display:flex;flex-direction:column;justify-content:space-between}.vphp .fo .on{opacity:1;visibility:visible;transition:opacity .3s}.vphp .fo img{width:100%;height:clamp(240px,30vw,440px);object-fit:contain}.vphp figcaption{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 20px;margin-top:20px}.vphp figcaption b{font-size:clamp(30px,3vw,52px);font-weight:500;letter-spacing:-.045em}
+.prog ul{margin-top:clamp(36px,5vw,80px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,34px)}.prog img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:24px}.prog h3{font-size:clamp(24px,2.1vw,36px);margin-top:18px}.prog .via{grid-column:1/-1}
+.duo{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(10px,1.2vw,20px)}.duo .vid{border-radius:28px;aspect-ratio:auto;height:clamp(260px,42vw,680px)}
+.faq details{border-bottom:1px solid var(--acqua)}.faq summary{padding:24px 0}.faq h3{font-size:clamp(20px,1.5vw,25px);line-height:1.3}.faq details p{padding:0 40px 26px 0;color:var(--soft);max-width:60ch}
+.end{background:var(--ink);color:#fff}.end h2{font-size:clamp(42px,6.2vw,108px)}.end .lead{font-size:20px;margin:22px 0 34px;max-width:32em}.end address+address{margin-top:18px}.end form{--err:#ffc9c1;--focus:#fff}.end input,.end textarea{background:#fff;color:var(--ink);border:0;border-radius:12px}.end .btn{background:var(--acqua);color:var(--ink)}
+@media (hover:hover) and (pointer:fine){.end .btn:hover{background:#fff}}
+footer{background:#0c2729;color:#b0c6c2;padding:32px 0;font-size:15px}
+@media (max-width:960px){.hero.viva{height:420svh}.hero.viva .passo{width:100%;padding:0 var(--gut);top:84px}.passo h1{font-size:clamp(36px,10.4vw,72px)}.passo p{font-size:17px;margin-top:14px}.passo .btn{margin-top:18px}
+.classe{gap:14px}.hero.viva .classe{flex-direction:column;align-items:flex-start;justify-content:flex-end;bottom:20px}.classe .n small{font-size:15px;margin-top:8px}.iso{width:100%}.iso button{flex:1;padding:0 6px}
+.fa .g{grid-template-columns:minmax(0,1fr)}.vie ol{grid-template-columns:repeat(2,minmax(0,1fr))}.vie li{min-height:190px;padding:18px}.vie li:nth-child(n){border-radius:0}.vie li:nth-child(1){border-radius:24px 0 0 0}.vie li:nth-child(2){border-radius:0 24px 0 0}.vie li:nth-child(3){border-radius:0 0 0 24px}.vie li:nth-child(4){border-radius:0 0 24px 0}
+.luoghi figure:nth-child(n){grid-column:span 6;aspect-ratio:4/3}.luoghi figure:nth-child(1){grid-column:1/-1}.vphp .g{grid-template-columns:minmax(0,1fr)}.prog ul{grid-template-columns:minmax(0,1fr)}.film .vid{height:80svh}.duo{grid-template-columns:minmax(0,1fr)}.duo .vid{height:56vw}.scelta button{padding:0 16px}}
+
+.moto{display:none;position:fixed;z-index:45;left:50%;bottom:22px;transform:translateX(-50%);align-items:center;gap:12px;min-height:54px;padding:0 26px;border:0;border-radius:27px;background:#fff;color:#111;box-shadow:0 0 0 2px #111;font-family:inherit;font-weight:600;font-size:17px;line-height:1;white-space:nowrap;cursor:pointer}.calmo .moto{display:inline-flex}
+/* sul telefono il testo sopra i video lascia posto al pulsante pausa */
+@media (max-width:960px){.film .tx p{padding-right:64px}}
+</style>
+</head>
+<body><script>(function(){var h=document.documentElement,q='(prefers-reduced-motion: reduce)',mm=matchMedia.bind(window),si;h.classList.add('js');if(!mm(q).matches)return;try{si=sessionStorage.getItem('moto')}catch(e){}
+if(!si){h.classList.add('calmo');return}document.querySelectorAll('style').forEach(function(s){s.textContent=s.textContent.replace('(prefers-reduced-motion:reduce)','not all')});window.matchMedia=function(s){return s===q?mm('not all'):mm(s)}})()</script><button type="button" class="moto" onclick="try{sessionStorage.setItem('moto',1)}catch(e){}location.reload()"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg>Attiva le animazioni</button>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="nav"><a class="logo" href="#main">Unitech</a><nav aria-label="Principale"><a href="#facciamo">Cosa facciamo</a><a href="#percorso">Percorso</a><a href="#estech">ESTech</a><a href="#progetti">Progetti</a></nav><a class="btn" href="#contatti">Parliamo del progetto</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#facciamo">Cosa facciamo</a><a href="#percorso">Percorso</a><a href="#estech">ESTech</a><a href="#progetti">Progetti</a><a href="#contatti">Parliamo del progetto</a><a class="tel" href="tel:+390577309312">0577 309312</a></div>
+<main id="main">
+<section class="hero" data-camera><div class="palco"><canvas aria-hidden="true"></canvas>
+<div class="passo" data-passo><h1 data-intro>Costruiamo l’aria in cui nascono i farmaci</h1><p>Camere bianche e impianti farmaceutici, dal primo studio alla validazione. Dal 1996, a Monteriggioni.</p><a class="btn" href="#contatti">Parliamo del progetto</a></div>
+<img class="ferma" src="img/ferma-camera.webp" width="1200" height="720" alt="Una camera bianca con al centro un metro cubo d’aria e poche particelle rosse">
+<div class="passo" data-passo><h2>L’aria scende e si porta via le particelle</h2><p>Esce filtrata dal soffitto, attraversa la stanza e viene ripresa in basso. Più la classe è severa, più l’aria deve essere pulita.</p></div>
+<div class="passo" data-passo><h2>Ne restano mille volte meno</h2><p>Progettiamo la stanza, la costruiamo e poi contiamo le particelle, per dimostrare che la classe è quella giusta.</p></div>
+<div class="classe"><p class="n"><span data-numero>3.520.000</span><small>particelle da 0,5 micron in su ammesse in un metro cubo d’aria. Ogni punto rosso ne vale mille.</small></p><div class="iso" role="group" aria-label="Classe ISO 14644-1"><button type="button" data-iso>ISO 8</button><button type="button" data-iso>ISO 7</button><button type="button" data-iso>ISO 6</button><button type="button" data-iso>ISO 5</button></div></div></div></section>
+<section class="fa pad" id="facciamo"><div class="wrap"><h2 data-split>Un solo interlocutore, dal disegno all’avvio</h2><div class="g"><div class="verbi" role="group" aria-label="Attività"><button type="button" data-verbo="11111111">Progettiamo</button><button type="button" data-verbo="11111111">Forniamo</button><button type="button" data-verbo="11101111">Installiamo</button><button type="button" data-verbo="11111111">Validiamo</button><button type="button" data-verbo="11111111">Avviamo</button><button type="button" data-verbo="00001111">Produciamo</button></div><ul class="ambiti" aria-hidden="true"><li data-ambito>Camere bianche</li><li data-ambito>Climatizzazione HVAC</li><li data-ambito>Macchine di processo</li><li data-ambito>Pianificazione generale</li><li data-ambito>Appalto chiavi in mano</li><li data-ambito>Generatori VPHP</li><li data-ambito>Cabine e cappe a flusso laminare</li><li data-ambito>Impianti a osmosi inversa</li></ul></div><p class="sr" data-frase aria-live="polite"></p></div></section>
+<section class="film"><div class="vid" data-video><video muted loop playsinline preload="none" poster="img/v-4745.jpg" width="1280" height="720"><source src="video/4745.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div><div class="tx"><h2>Pressione, temperatura, umidità, filtri</h2><p>Sono le variabili che teniamo sotto controllo in ogni stanza. Le regoliamo in cantiere e le lasciamo scritte nei documenti di qualifica.</p></div></section>
+<section class="str pad" id="percorso"><div class="wrap" data-picker="click"><h2 data-split>Quanto volete affidarci?</h2><div class="scelta" role="group" aria-label="Tipo di incarico"><button type="button" data-pick="gc">Tutto</button><button type="button" data-pick="gp">Progetto e verifiche</button></div>
+<div class="vie"><div data-panel="gc"><p class="lead">General contractor: un solo contratto e un solo responsabile per tutto l’impianto.</p><ol><li><div><h3>Masterplan</h3><p style="margin-top:10px">Studio di fattibilità e prima stima, con uno scarto del 15%.</p></div><b>Unitech</b></li><li><div><h3>Progetto esteso</h3><p style="margin-top:10px">Progetto di base e di dettaglio, gara d’appalto. La stima scende al 10%.</p></div><b>Unitech</b></li><li><div><h3>Esecuzione</h3><p style="margin-top:10px">Materiali, costruzione e cantiere.</p></div><b>Unitech</b></li><li><div><h3>Collaudo e validazione</h3><p style="margin-top:10px">DQ, IQ, OQ e SAT, fino all’avvio.</p></div><b>Unitech</b></li></ol></div><div data-panel="gp"><p class="lead">General planner: pianifichiamo e validiamo noi, i lavori li affidate voi.</p><ol><li><div><h3>Masterplan</h3><p style="margin-top:10px">Studio di fattibilità e prima stima, con uno scarto del 15%.</p></div><b>Unitech</b></li><li><div><h3>Progetto esteso</h3><p style="margin-top:10px">Progetto di base e di dettaglio, gara d’appalto. La stima scende al 10%.</p></div><b>Unitech</b></li><li class=voi><div><h3>Esecuzione</h3><p style="margin-top:10px">Materiali, costruzione e cantiere.</p></div><b>Voi</b></li><li><div><h3>Collaudo e validazione</h3><p style="margin-top:10px">DQ, IQ, OQ e SAT, fino all’avvio.</p></div><b>Unitech</b></li></ol></div></div></div></section>
+<section class="luoghi pad"><div class="wrap"><div class="two"><h2 data-split>Dentro gli impianti</h2><p style="align-self:end;font-size:20px;max-width:34em">Unità di trattamento dell’aria, quadri elettrici, serbatoi di processo, corridoi puliti. Foto dai nostri cantieri.</p></div>
+<div class="g"><figure><img src="img/l1.jpg" width="1600" height="900" alt="Impianto di trattamento dell’aria" loading=lazy></figure><figure><img src="img/l2.jpg" width="900" height="1012" alt="Quadro elettrico e di controllo" loading=lazy></figure><figure><img src="img/l3.jpg" width="1000" height="750" alt="Serbatoi di processo in acciaio inox" loading=lazy></figure><figure><img src="img/l4.jpg" width="1000" height="750" alt="Corridoio di un reparto a contaminazione controllata" loading=lazy></figure><figure><img src="img/l5.jpg" width="1000" height="750" alt="Unità sul tetto di uno stabilimento" loading=lazy></figure></div></div></section>
+<section><div class="wrap duo"><div class="vid" data-video><video muted loop playsinline preload="none" poster="img/v-4779.jpg" width="1280" height="720"><source src="video/4779.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div><div class="vid" data-video><video muted loop playsinline preload="none" poster="img/v-4750.jpg" width="1280" height="720"><source src="video/4750.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div></div></section>
+<section class="vphp pad" id="estech" style="margin-top:clamp(80px,10vw,150px)"><div class="wrap"><div class="two"><h2 data-split>Cosa dovete decontaminare?</h2><p style="align-self:end;font-size:20px;max-width:34em">ESTech è il nostro marchio di generatori VPHP. Usano perossido di idrogeno vaporizzato. Scegliete l’ambiente, vi diciamo quale serve.</p></div><div class="g" data-picker><div class="el"><button type="button" data-pick="cappa"><strong>Una cappa o un isolatore</strong><span>Per filtri HEPA e armadi a rischio biologico.</span></button><button type="button" data-pick="stanza"><strong>Una stanza alla volta</strong><span>Portatile, su ruote: si sposta dove serve.</span></button><button type="button" data-pick="reparto"><strong>Un reparto intero</strong><span>Collegato all’impianto dell’aria, lavora su più stanze.</span></button></div><div class="fo"><figure data-panel="cappa"><img src="img/g1.webp" width="626" height="829" alt="Generatore ESTech LGH 0.8" loading=lazy><figcaption><b>LGH 0.8</b><span>fino a 0,8 kg/h</span></figcaption></figure><figure data-panel="stanza"><img src="img/g2.jpg" width="1120" height="672" alt="Generatore ESTech CMP 3.6-7.2" loading=lazy><figcaption><b>CMP 3.6-7.2</b><span>da 3,6 a 7,2 kg/h</span></figcaption></figure><figure data-panel="reparto"><img src="img/g3.jpg" width="1600" height="1280" alt="Generatore ESTech CMP 16-22-44" loading=lazy><figcaption><b>CMP 16-22-44</b><span>da 16 a 44 kg/h</span></figcaption></figure></div></div></div></section>
+<section class="prog pad" id="progetti"><div class="wrap"><h2 data-split>Tre progetti</h2><ul><li><img src="img/n1.jpg" width="1200" height="900" alt="Biomest, Costantina" loading=lazy><h3>Biomest</h3><p>Costantina, Algeria, 2018</p></li><li><img src="img/n2.jpg" width="1200" height="900" alt="Siegfried, Zofingen" loading=lazy><h3>Siegfried</h3><p>Zofingen, Svizzera, 2016</p></li><li><img src="img/n3.jpg" width="1200" height="900" alt="New Fa Dem, Napoli" loading=lazy><h3>New Fa.Dem.</h3><p>Napoli, 2016</p></li></ul></div></section>
+<section class="film"><div class="vid" data-video><video muted loop playsinline preload="none" poster="img/v-4767.jpg" width="1280" height="720"><source src="video/4767.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div><div class="tx"><h2>Poi il lavoro è vostro</h2><p>Consegniamo l’impianto avviato, con le prove fatte e i documenti in ordine.</p></div></section>
+<section class="faq pad"><div class="wrap two"><h2>Domande frequenti</h2><div><details><summary><h3>Seguite anche solo una parte del lavoro?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Sì. Potete affidarci tutto, dallo studio di fattibilità alla validazione, oppure solo il progetto e le verifiche, con l’esecuzione a cura vostra.</p></details><details><summary><h3>A che norma fate riferimento per le camere bianche?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Alla ISO 14644-1, che fissa quante particelle può contenere un metro cubo d’aria per ogni classe. I processi seguono le GMP.</p></details><details><summary><h3>Che cos’è il VPHP?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>È perossido di idrogeno vaporizzato. Decontamina stanze, isolatori, pass-box e filtri HEPA. I generatori li costruiamo noi, con il marchio ESTech.</p></details><details><summary><h3>Lavorate anche all’estero?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Sì. Abbiamo lavorato in Algeria e in Svizzera, oltre che in Italia.</p></details></div></div></section>
+<section class="end pad" id="contatti"><div class="wrap two even"><div><h2>Che cosa dovete produrre?</h2><p class="lead">Diteci il prodotto, gli spazi che avete e a che punto siete. Partiamo da uno studio di fattibilità.</p><address>Via della Resistenza 67, Badesse<br>53035 Monteriggioni (Siena)<br><a href="tel:+390577309312">0577 309312</a><br><a href="mailto:info@unitech-si.com">info@unitech-si.com</a></address><address>Offerte: Marco Franci, <a href="mailto:franci@unitech-si.com">franci@unitech-si.com</a><br>Direzione tecnica: Michele Carusi, <a href="mailto:carusi@unitech-si.com">carusi@unitech-si.com</a></address></div><form data-mail="info@unitech-si.com" data-subject="Nuovo progetto dal sito"><div class="field"><label for="nome">Nome e azienda</label><input id="nome" name="nome" type="text" required aria-describedby="nome-e" autocomplete='name'><span class="err" id="nome-e"></span></div><div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required aria-describedby="email-e" autocomplete='email'><span class="err" id="email-e"></span></div><div class="field"><label for="telefono">Telefono (facoltativo)</label><input id="telefono" name="telefono" type="tel" aria-describedby="telefono-e" autocomplete='tel'><span class="err" id="telefono-e"></span></div><div class="field"><label for="messaggio">Raccontateci il progetto</label><textarea id="messaggio" name="messaggio" rows="5" required aria-describedby="messaggio-e" ></textarea><span class="err" id="messaggio-e"></span></div><button class="btn">Mandate la richiesta</button><p role="status"></p></form></div></section>
+</main>
+<footer><div class="wrap"><span>Unitech Srl, P.IVA 00905370524</span><span>Soci ISPE, ASHRAE, AiCARR, ASCCA e OICE</span><span>Foto: archivio Unitech. La camera 3D e i video sono illustrativi.</span></div></footer>
+</body></html>

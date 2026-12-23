@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>FO.GI.BE., scatole da vino e imballaggi in cartone a Certaldo</title>
+<meta name="description" content="Scatolificio a Certaldo dal 1964. Scatole in cartone ondulato su misura, specializzati nel vino: wrap around, fondo a scatto, fustellate, bag in box. Consegna anche in 24 ore.">
+<meta property="og:title" content="FO.GI.BE., scatole da vino e imballaggi in cartone a Certaldo">
+<meta property="og:description" content="Scatolificio a Certaldo dal 1964. Scatole in cartone ondulato su misura, specializzati nel vino: wrap around, fondo a scatto, fustellate, bag in box. Consegna anche in 24 ore.">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#7a1230">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%278%27%20fill%3D%27%237a1230%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Arial%2Csans-serif%27%20font-size%3D%2740%27%20font-weight%3D%27700%27%20fill%3D%27%23fff%27%20text-anchor%3D%27middle%27%3EF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@500;700;800&family=Sofia+Sans:wght@400..700&display=swap">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "FO.GI.BE. Srl", "telephone": "+39 0571 650017", "email": "ariella@fogibe.it", "vatID": "03099600482", "address": {"@type": "PostalAddress", "streetAddress": "Via delle Città 75", "postalCode": "50052", "addressLocality": "Certaldo", "addressRegion": "FI", "addressCountry": "IT"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Fate anche scatole che non sono per il vino?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Facciamo scatole in cartone ondulato di qualunque misura, per ogni prodotto. Il vino è la nostra specialità, non l’unico lavoro."}}, {"@type": "Question", "name": "In quanto tempo consegnate?", "acceptedAnswer": {"@type": "Answer", "text": "Anche entro 24 ore dall’ordine. Abbiamo un magazzino e camion nostri, con sponda idraulica per scaricare."}}, {"@type": "Question", "name": "Potete stampare il nostro marchio?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Mandateci il logo o la grafica che usate oggi e prepariamo la stampa."}}, {"@type": "Question", "name": "Il cartone è riciclato?", "acceptedAnswer": {"@type": "Answer", "text": "Usiamo materiali riciclabili e riciclati, e gli scarti di produzione tornano al recupero."}}]}</script>
+<script src="../shared/js/gsap.min.js" defer></script>
+<script src="../shared/js/ScrollTrigger.min.js" defer></script>
+<script src="../shared/js/lenis.min.js" defer></script>
+<script src="../shared/js/scena.js" defer></script>
+<script src="../shared/js/three-scelto.min.js" defer></script>
+<script src="../shared/js/palco.js" defer></script>
+<script src="sito.js" defer></script>
+<style>
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:90px}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-stopped{overflow:hidden}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+h1,h2,h3{text-wrap:balance;line-height:1.08}
+p{text-wrap:pretty}
+ul,ol{padding:0;list-style:none}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+[hidden]{display:none!important}
+section,footer{scroll-margin-top:84px}
+[tabindex="-1"]:focus{outline:none}
+.w{display:inline-block;will-change:transform}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.i{width:22px;height:22px;flex:none}
+.skip{position:absolute;left:12px;top:-80px;z-index:100;background:var(--ink);color:var(--bg);padding:12px 18px}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{width:min(100% - 2*var(--gut),var(--max));margin-inline:auto}
+.vid{position:relative;overflow:hidden}
+.vid video{width:100%;height:100%;object-fit:cover}
+.vid>button{position:absolute;right:20px;bottom:20px;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.55);color:#fff;z-index:2}
+.vid>button .play,.vid>button.paused .pause{display:none}.vid>button.paused .play{display:block}
+.field{display:grid;gap:6px}
+.err{color:var(--err);font-size:15px;min-height:1.4em}
+details summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:24px}
+details summary::-webkit-details-marker{display:none}
+details .i{transition:transform .25s cubic-bezier(.2,.8,.2,1)}details[open] .i{transform:rotate(180deg)}
+dialog{border:0;padding:0;margin:auto;color:inherit;max-width:none;max-height:none}
+dialog::backdrop{background:rgba(12,18,22,.6)}
+dialog[open]{animation:dlg .24s cubic-bezier(.2,.8,.2,1)}
+@keyframes dlg{from{opacity:0;transform:translateY(14px)}}
+#menu{position:fixed;inset:0;z-index:40;visibility:hidden;opacity:0;transition:opacity .22s ease-out,visibility 0s .22s;overflow:auto}
+#menu.open{visibility:visible;opacity:1;transition:opacity .22s ease-out}
+.burger{display:none}
+@media (max-width:960px){.burger{display:grid}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;text-decoration:none;font-weight:600;transition:transform .16s cubic-bezier(.2,.8,.2,1),background-color .16s,color .16s}
+.btn:active{transform:scale(.97)}
+.nav{position:fixed;z-index:50;display:flex;align-items:center;gap:30px}
+.logo{text-decoration:none;margin-right:auto}
+.nav nav{display:flex;gap:28px}.nav nav a{text-decoration:none}
+.nav .btn{min-height:44px;padding:0 20px}
+.burger{width:44px;height:44px;place-items:center}
+@media (hover:hover) and (pointer:fine){.nav nav a:hover,footer a:hover,.logo:hover{text-decoration:underline;text-underline-offset:5px}}
+#menu{padding:110px var(--gut) 40px}
+#menu a{display:block;font-size:36px;text-decoration:none;padding:10px 0}
+#menu .tel{font-size:22px;margin-top:30px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(30px,6vw,110px)}
+.even{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pad{padding-block:clamp(80px,10vw,150px)}
+address{font-style:normal;line-height:1.9}address a{text-underline-offset:4px}
+form{display:grid;gap:12px}
+input:not([type=range]),textarea,select{width:100%;padding:13px 14px;min-height:50px;border-radius:0}
+form .btn{justify-self:start}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between}
+.vid{aspect-ratio:16/9}
+@media (max-width:960px){.nav nav,.nav .btn{display:none}.nav{gap:0}.two,.even{grid-template-columns:minmax(0,1fr)}}
+
+:root{--bg:#c6cad8;--ink:#2b0f1a;--soft:#4c3c4a;--vino:#7a1230;--cart:#c99a63;--focus:#7a1230;--err:#8f0f1f;--gut:clamp(18px,3vw,52px);--max:1640px;--font:"Sofia Sans",system-ui,sans-serif;--str:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif}
+body{font-size:18px}
+h1,h2,.logo,.str{font-family:var(--str);font-weight:800;letter-spacing:-.022em}
+h2{font-size:clamp(58px,9.4vw,172px);line-height:.84}
+h3{font-weight:700;letter-spacing:-.015em}
+.btn{background:var(--vino);color:#fff;border-radius:99px;font-weight:700}
+@media (hover:hover) and (pointer:fine){.btn:hover{background:var(--ink)}}
+.nav{top:0;left:0;right:0;padding:14px var(--gut);transition:background-color .2s}.nav.su{background:var(--bg)}
+.logo{font-size:38px;line-height:1;letter-spacing:-.01em;color:var(--vino)}
+#menu{background:var(--vino);color:#fff}#menu a{font-family:var(--str);font-weight:700;font-size:54px;line-height:1.05}#menu .tel{font-size:32px}.nav:has([aria-expanded=true]){background:none!important}.nav:has([aria-expanded=true]) *{color:#fff}
+.hero{position:relative}.palco{position:relative;padding:96px 0 40px}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;visibility:hidden;z-index:1}.hero.viva canvas{opacity:1;visibility:visible}.gira{cursor:grab}.gira:active{cursor:grabbing}
+.hero h1{font-size:min(19.4vw,43svh);line-height:.8;white-space:nowrap;color:var(--vino);text-align:center;letter-spacing:-.03em}
+.hero.viva{height:520svh}.hero.viva .palco{position:sticky;top:0;height:100svh;overflow:hidden;padding:0}
+.hero.viva h1{position:absolute;left:0;right:0;top:clamp(78px,11svh,120px)}
+.ferma{display:block;width:min(92%,760px);margin:-4vw auto 0;position:relative}.hero.viva .ferma{display:none}
+.prova{padding:30px var(--gut);display:grid;gap:18px;max-width:460px}
+.hero.viva .prova{position:absolute;z-index:2;left:var(--gut);bottom:clamp(24px,5vh,56px);padding:0;width:min(30vw,400px)}
+.prova label,.tinte>span{font-weight:700;font-size:19px}
+.prova input{border:0;border-bottom:3px solid var(--ink);background:none;font-family:var(--str);font-weight:700;font-size:38px;padding:4px 0;line-height:1.1;border-radius:0}.prova input::placeholder{color:var(--ink);opacity:.62}
+.tinte{padding:0 var(--gut) 30px;display:grid;gap:14px;justify-items:start}
+.hero.viva .tinte{position:absolute;z-index:2;right:var(--gut);bottom:clamp(24px,5vh,56px);padding:0;justify-items:end;width:min(28vw,360px);text-align:right}
+.tinte div{display:flex;gap:10px}.tinte button{width:48px;height:48px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px rgba(43,15,26,.22);transition:transform .16s cubic-bezier(.23,1,.32,1)}.tinte button:active{transform:scale(.94)}.tinte [aria-pressed=true]{outline:3px solid var(--ink);outline-offset:3px}
+.passo{padding:30px var(--gut);max-width:760px}.passo h2{font-size:clamp(64px,min(10vw,19svh),190px)}.passo p{font-size:clamp(18px,1.35vw,22px);max-width:30em;margin:20px 0 0}.passo .btn{margin-top:26px}
+.hero.viva .passo{position:absolute;z-index:2;left:0;bottom:clamp(26px,6vh,64px);width:min(48%,760px);padding:0 0 0 var(--gut);visibility:hidden;pointer-events:none}.hero.viva .passo>*{pointer-events:auto}
+.hero.viva .passo.largo{width:100%;max-width:none;padding:0 var(--gut);display:grid;grid-template-columns:auto minmax(0,34em) auto;gap:20px clamp(24px,4vw,70px);align-items:end}.hero.viva .largo h2{font-size:clamp(64px,min(8vw,16svh),150px)}.hero.viva .largo p{margin:0}.hero.viva .largo .btn{margin:0;justify-self:end}
+.form{background:#fff}.form .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(24px,5vw,90px);margin-top:clamp(36px,5vw,80px);align-items:center}
+.form .el button{display:block;width:100%;text-align:left;padding:20px 0;color:var(--ink);opacity:.5;transition:opacity .18s}.form .el strong{display:block;font-family:var(--str);font-weight:800;font-size:clamp(40px,4.4vw,78px);line-height:.92;letter-spacing:-.02em}.form .el span{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s cubic-bezier(.23,1,.32,1);max-width:40ch}.form .el span>em{overflow:hidden;font-style:normal}
+.form .el [aria-pressed=true]{opacity:1;color:var(--vino)}.form .el [aria-pressed=true] span{grid-template-rows:1fr;color:var(--ink)}.form .el em i{display:block;font-style:normal;padding-top:10px}
+.form .fo{display:grid;overflow:hidden}.form .fo img{grid-area:1/1;width:100%;opacity:0;transform:scale(1.03);transition:opacity .3s,transform .5s cubic-bezier(.23,1,.32,1)}.form .fo img.on{opacity:1;transform:none}
+.nastri{overflow:hidden;padding-block:clamp(70px,9vw,140px)}.nastri .wrap{margin-bottom:clamp(36px,5vw,70px)}
+.nastri ul{display:flex;gap:14px;width:max-content;will-change:transform}.nastri ul+ul{margin-top:14px}.nastri img{width:clamp(280px,31vw,560px)}
+.conta{background:var(--cart);color:var(--ink);position:relative;overflow:hidden}
+.conta .riga .n{max-width:none;font-size:clamp(150px,31vw,600px);line-height:.72;font-family:var(--str);font-variant-numeric:tabular-nums;color:var(--vino)}.conta .riga{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:30px clamp(30px,6vw,100px);align-items:end}
+.conta .riga p{font-size:clamp(20px,1.7vw,27px);line-height:1.4;max-width:30em}
+.pila{display:flex;flex-wrap:wrap;gap:5px;min-height:148px;align-content:flex-start;margin-top:clamp(30px,4vw,60px)}.pila i{width:32px;height:24px;background:linear-gradient(#a87641 0 0) center/100% 2px no-repeat,#e2ba86;animation:cade .4s cubic-bezier(.23,1,.32,1)}
+@keyframes cade{from{transform:translateY(-26px);opacity:0}}
+.film{position:relative;background:#000;color:#fff}.film .vid{height:min(94svh,56.25vw);aspect-ratio:auto}.film .tx{position:absolute;inset:0;padding:var(--gut);display:flex;flex-direction:column;justify-content:flex-end;pointer-events:none}.film .tx p{max-width:30em;font-size:20px;margin-top:20px}
+.clienti{background:var(--vino);color:#fff}.clienti ul{margin-top:clamp(30px,4vw,60px);font-family:var(--str);font-weight:700;font-size:clamp(44px,6.4vw,118px);line-height:.96;letter-spacing:-.02em;display:flex;flex-wrap:wrap;gap:0 .42em}.clienti .due{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(30px,5vw,90px);align-items:center}.clienti .vid{aspect-ratio:9/14}.clienti .lead{font-size:20px;margin-top:30px;max-width:34em;color:#f3dcd6}
+.storia ol{margin-top:clamp(36px,5vw,80px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,50px)}.storia li strong{display:block;font-family:var(--str);font-weight:800;font-size:clamp(76px,9vw,170px);line-height:.8;color:var(--vino);letter-spacing:-.03em}.storia li p{margin-top:18px;max-width:28ch}
+.serv{background:#fff}.serv .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,6vw,110px)}.serv h2{font-size:clamp(52px,6.4vw,118px)}.serv p{font-size:20px;margin-top:22px;max-width:32em}
+.faq details{border-bottom:2px solid rgba(43,15,26,.2)}.faq summary{padding:22px 0}.faq h3{font-size:clamp(20px,1.6vw,26px);line-height:1.3}.faq details p{padding:0 40px 26px 0;max-width:58ch;color:var(--soft)}
+.end{background:var(--cart)}.end h2{font-size:clamp(70px,10.4vw,190px)}.end .lead{font-size:20px;margin:24px 0 34px;max-width:32em}.end address+address{margin-top:18px}
+.end input,.end textarea{background:#fff;border:0;border-radius:2px}
+footer{background:var(--ink);color:#dcc6cb;padding:32px 0;font-size:15px}
+@media (max-width:960px){.hero h1{font-size:27vw;white-space:normal;line-height:.76}.hero.viva h1{top:84px}.hero.viva{height:460svh}
+.hero.viva .prova{left:var(--gut);right:var(--gut);width:auto;max-width:none;bottom:104px;gap:6px}.prova input{font-size:32px}.hero.viva .prova .btn{display:none}.hero.viva .tinte{left:var(--gut);right:auto;width:auto;bottom:22px;justify-items:start}.hero.viva .tinte>span{display:none}
+.hero.viva .passo,.hero.viva .passo.largo{width:100%;padding:0 var(--gut);display:block}.hero.viva .largo p{margin:16px 0 0}.hero.viva .largo .btn{margin-top:18px}.passo p{font-size:17px}
+.form .g,.conta .riga,.clienti .due,.serv .g{grid-template-columns:minmax(0,1fr)}.form .fo{order:-1}.form .el button{padding:12px 0}.storia ol{grid-template-columns:repeat(2,minmax(0,1fr))}.film .vid{height:80svh}.clienti .vid{aspect-ratio:4/5}.pila i{width:22px;height:17px}}
+@media (max-width:480px){.storia ol{grid-template-columns:minmax(0,1fr)}}
+
+.moto{display:none;position:fixed;z-index:45;left:50%;bottom:22px;transform:translateX(-50%);align-items:center;gap:12px;min-height:54px;padding:0 26px;border:0;border-radius:27px;background:#fff;color:#111;box-shadow:0 0 0 2px #111;font-family:inherit;font-weight:600;font-size:17px;line-height:1;white-space:nowrap;cursor:pointer}.calmo .moto{display:inline-flex}
+/* sul telefono il testo sopra i video lascia posto al pulsante pausa */
+@media (max-width:960px){.film .tx p{padding-right:64px}}
+</style>
+</head>
+<body><script>(function(){var h=document.documentElement,q='(prefers-reduced-motion: reduce)',mm=matchMedia.bind(window),si;h.classList.add('js');if(!mm(q).matches)return;try{si=sessionStorage.getItem('moto')}catch(e){}
+if(!si){h.classList.add('calmo');return}document.querySelectorAll('style').forEach(function(s){s.textContent=s.textContent.replace('(prefers-reduced-motion:reduce)','not all')});window.matchMedia=function(s){return s===q?mm('not all'):mm(s)}})()</script><button type="button" class="moto" onclick="try{sessionStorage.setItem('moto',1)}catch(e){}location.reload()"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg>Attiva le animazioni</button>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="nav"><a class="logo" href="#main">FO.GI.BE.</a><nav aria-label="Principale"><a href="#formati">Formati</a><a href="#lavori">Scatole</a><a href="#consegna">Consegna</a><a href="#storia">Storia</a></nav><a class="btn" href="#contatti">Chiedete un preventivo</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#formati">Formati</a><a href="#lavori">Scatole</a><a href="#consegna">Consegna</a><a href="#storia">Storia</a><a href="#contatti">Chiedete un preventivo</a><a class="tel" href="tel:+390571650017">0571 650017</a></div>
+<main id="main">
+<section class="hero" data-scatola><div class="palco"><h1 data-primo>Scatole per il vino</h1><canvas aria-hidden="true"></canvas>
+<img class="ferma" src="img/ferma-scatola.webp" width="900" height="900" alt="Una scatola da sei bottiglie in cartone, chiusa e stampata">
+<div class="prova" data-primo><label for="cantina">Come si chiama la vostra cantina?</label><input id="cantina" type="text" maxlength="28" autocomplete="organization" placeholder="Scrivetelo qui"><a class="btn" href="#contatti" data-porta style="justify-self:start">Chiedete un preventivo</a></div>
+<div class="tinte" data-primo><span>Scegliete il cartone</span><div role="group" aria-label="Colore del cartone"><button type="button" data-colore="avana" aria-label="Avana" aria-pressed="true" style="--c:#c99a63"></button><button type="button" data-colore="bianco" aria-label="Bianco" aria-pressed="false" style="--c:#f3f1ec"></button><button type="button" data-colore="bordeaux" aria-label="Bordeaux" aria-pressed="false" style="--c:#7a1230"></button><button type="button" data-colore="verde" aria-label="Verde" aria-pressed="false" style="--c:#23483a"></button><button type="button" data-colore="nero" aria-label="Nero" aria-pressed="false" style="--c:#1d1b1e"></button></div></div>
+<div class="passo" data-passo><h2>Sei bottiglie, ferme</h2><p>Un alveare di cartone le tiene separate. Il vino è la nostra specialità: lavoriamo per cantine del Chianti, di Bolgheri e di Montalcino.</p></div>
+<div class="passo largo" data-passo><h2>Era un foglio</h2><p>Tagliato, stampato, piegato. Misura, spessore e grafica si decidono insieme.</p><a class="btn" href="#contatti" data-porta>Chiedete un preventivo</a></div></div></section>
+<section class="form pad" id="formati"><div class="wrap"><h2 data-split>Quattro modi di chiudere</h2><div class="g" data-picker><div class="el"><button type="button" data-pick="wrap"><strong>Wrap around</strong><span><em><i>Il cartone si avvolge attorno alle bottiglie direttamente sulla linea automatica. In negozio può diventare espositore.</i></em></span></button><button type="button" data-pick="scatto"><strong>Fondo a scatto</strong><span><em><i>Il fondo si blocca da solo aprendo la scatola. Si monta in un gesto, senza nastro.</i></em></span></button><button type="button" data-pick="fust"><strong>Fustellate</strong><span><em><i>Tagliate su sagoma: maniglie, finestre, chiusure a incastro, forme fuori dal comune.</i></em></span></button><button type="button" data-pick="bag"><strong>Bag in box</strong><span><em><i>La scatola con il foro per il rubinetto, per vino e altri liquidi sfusi.</i></em></span></button></div><div class="fo"><img data-panel="wrap" src="img/wrap.jpg" width="1200" height="800" alt="Sei bottiglie su un foglio di cartone che si chiude attorno a loro" loading="lazy"><img data-panel="scatto" src="img/scatto.jpg" width="1200" height="800" alt="Il fondo di una scatola con le ali a incastro" loading="lazy"><img data-panel="fust" src="img/fust.jpg" width="1200" height="800" alt="Confezione bordeaux con maniglia e finestra per due bottiglie, accanto a un astuccio bianco" loading="lazy"><img data-panel="bag" src="img/bag.jpg" width="1200" height="800" alt="Scatola bianca con il rubinetto per il vino sfuso" loading="lazy"></div></div></div></section>
+<section class="nastri" id="lavori"><div class="wrap two"><h2 data-split>Dal foglio alla cantina</h2><p style="align-self:end;font-size:20px;max-width:32em">Cartoni, astucci e confezioni regalo: il formato, il colore e la stampa li decidete voi.</p></div><ul data-nastro><li><img src="img/colori.jpg" width="1200" height="800" alt="Cinque scatole da sei bottiglie: avana, bianco, bordeaux, verde e nero" loading=lazy></li><li><img src="img/u1.jpg" width="900" height="600" alt="Scatole aperte una accanto all’altra" loading=lazy></li><li><img src="img/alto.jpg" width="1200" height="800" alt="Sei bottiglie divise da un alveare di cartone" loading=lazy></li><li><img src="img/u2.jpg" width="900" height="600" alt="Scatola bianca aperta" loading=lazy></li><li><img src="img/u6.jpg" width="900" height="600" alt="Scatola bassa con il coperchio" loading=lazy></li><li><img src="img/u3.jpg" width="900" height="600" alt="Scatole di cartone impilate" loading=lazy></li></ul><ul data-nastro><li><img src="img/u4.jpg" width="900" height="600" alt="Scatola quadrata in cartone avana" loading=lazy></li><li><img src="img/fogli.jpg" width="1200" height="800" alt="Fogli di cartone ondulato impilati" loading=lazy></li><li><img src="img/u7.jpg" width="900" height="600" alt="Vassoio in cartone con le ali aperte" loading=lazy></li><li><img src="img/fust.jpg" width="1200" height="800" alt="Confezione bordeaux con maniglia e finestra" loading=lazy></li><li><img src="img/u8.jpg" width="900" height="600" alt="Mucchio di scatole chiuse con il nastro" loading=lazy></li><li><img src="img/u5.jpg" width="900" height="600" alt="Scatola chiusa su un tavolo" loading=lazy></li></ul></section>
+<section class="conta pad" id="conta"><div class="wrap"><div class="riga"><p class="n str" aria-hidden="true" data-conta>0</p><p>È il numero di scatole che facciamo di solito nel tempo che avete passato qui sopra. Ne escono più di 60.000 al giorno, circa due al secondo in una giornata di otto ore.</p></div><div class="pila" data-pila aria-hidden="true"></div></div></section>
+<section class="film" id="film"><div class="vid" data-video><video muted loop playsinline preload="none" poster="img/v-22734.jpg" width="1280" height="720"><source src="video/22734.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div><div class="tx"><h2>Prima del vino<br>si vede la scatola</h2></div></section>
+<section class="clienti pad" id="clienti"><div class="wrap due"><div><h2 data-split>Chi ci mette le bottiglie</h2><ul aria-label="Alcuni clienti"><li>Cecchi</li><li>Piccini</li><li>Silvio Nardi</li><li>Guicciardini Strozzi</li><li>Camigliano</li><li>Talenti</li><li>Tenuta di Vaira</li><li>La Colombina</li><li>Il Lebbio</li><li>Filicaja</li></ul><p class="lead">E tante altre cantine e aziende che non fanno vino.</p></div><div class="vid" data-video><video muted loop playsinline preload="none" poster="img/v-22744.jpg" width="720" height="1280"><source src="video/22744.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div></div></section>
+<section class="serv pad" id="consegna"><div class="wrap g"><div><h2 data-split>Anche in 24 ore</h2><p>Teniamo scorte in magazzino e consegniamo con camion nostri, con la sponda idraulica. Se finite i cartoni, chiamateci: possiamo consegnare anche entro un giorno dall’ordine.</p></div><div><h2 data-split>Il cartone torna cartone</h2><p>Lavoriamo con materiali riciclabili e riciclati. Gli scarti del taglio non si buttano: tornano al recupero.</p></div></div></section>
+<section class="storia pad" id="storia"><div class="wrap"><h2 data-split>I Fontanelli fanno scatole dal 1964</h2><ol><li><strong>1964</strong><p>Brunetto, Dario e Serafino Fontanelli iniziano con poche scatole al giorno.</p></li><li><strong>1971</strong><p>Nasce Imballaggi Fontanelli &amp; C., poi Scatolificio Fontanelli Serafino.</p></li><li><strong>1980</strong><p>Si registra il nome FO.GI.BE., quello di oggi.</p></li><li><strong>Oggi</strong><p>Più di 60.000 scatole al giorno, dalla stessa famiglia, a Certaldo.</p></li></ol></div></section>
+<section class="faq pad" style="background:#fff"><div class="wrap two"><h2>Domande frequenti</h2><div><details><summary><h3>Fate anche scatole che non sono per il vino?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Sì. Facciamo scatole in cartone ondulato di qualunque misura, per ogni prodotto. Il vino è la nostra specialità, non l’unico lavoro.</p></details><details><summary><h3>In quanto tempo consegnate?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Anche entro 24 ore dall’ordine. Abbiamo un magazzino e camion nostri, con sponda idraulica per scaricare.</p></details><details><summary><h3>Potete stampare il nostro marchio?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Sì. Mandateci il logo o la grafica che usate oggi e prepariamo la stampa.</p></details><details><summary><h3>Il cartone è riciclato?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Usiamo materiali riciclabili e riciclati, e gli scarti di produzione tornano al recupero.</p></details></div></div></section>
+<section class="end pad" id="contatti"><div class="wrap two even"><div><h2>Che scatola vi serve?</h2><p class="lead">Diteci cosa ci va dentro, le misure e quante ne servono. Vi rispondiamo con un preventivo.</p><address>Via delle Città 75<br>50052 Certaldo (Firenze)<br><a href="tel:+390571650017">0571 650017</a></address><address><a href="mailto:ariella@fogibe.it">ariella@fogibe.it</a><br><a href="mailto:duilia@fogibe.it">duilia@fogibe.it</a></address></div><form data-mail="ariella@fogibe.it" data-subject="Richiesta di preventivo dal sito"><div class="field"><label for="nome">Nome e azienda</label><input id="nome" name="nome" type="text" required aria-describedby="nome-e" autocomplete='name'><span class="err" id="nome-e"></span></div><div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required aria-describedby="email-e" autocomplete='email'><span class="err" id="email-e"></span></div><div class="field"><label for="telefono">Telefono (facoltativo)</label><input id="telefono" name="telefono" type="tel" aria-describedby="telefono-e" autocomplete='tel'><span class="err" id="telefono-e"></span></div><div class="field"><label for="messaggio">Cosa ci va dentro, che misura e quante?</label><textarea id="messaggio" name="messaggio" rows="5" required aria-describedby="messaggio-e" ></textarea><span class="err" id="messaggio-e"></span></div><button class="btn">Mandate la richiesta</button><p role="status"></p></form></div></section>
+</main>
+<footer><div class="wrap"><span>FO.GI.BE. Srl, P.IVA 03099600482</span><span>Le scatole in 3D, le foto e i video sono illustrativi.</span></div></footer>
+</body></html>
