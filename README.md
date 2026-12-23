@@ -114,3 +114,6 @@ Siti istituzionali completi, con una cartella per pagina: `2b-ortofrutta/` (9 pa
 - I moduli preparano un'email nel programma di posta del visitatore: non inviano e non salvano niente.
 - Da confermare con 2B: alcuni mesi del catalogo (verza a maggio, carducci a giugno e luglio), gli orari, le certificazioni (il sito attuale dice "prodotti certificati" senza indicarne nessuna).
 - Da confermare con C.A.V.: 60 mezzi e 50 associati sono i numeri del loro sito, La Nazione nel 2022 parlava di 40 mezzi pesanti e 55 persone. La foto del bilico è piccola e va rifatta. I nomi e i cellulari degli autotrasportatori di zona, pubblici sul sito attuale, qui non sono riportati.
+
+## Orsi Cornici e F.L.M Tech
+Siti istituzionali completi in italiano e inglese: `orsi-cornici/` (11 pagine per lingua) e `flm-tech/` (20 pagine per lingua). I generatori sono `orsi.py` e `flm.py` in `_generatore/istituzionali/`. Comandi, fonti, codici di foto e video e dati da confermare con le aziende sono in `_generatore/istituzionali/orsi-flm.md`.
