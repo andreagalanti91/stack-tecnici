@@ -90,6 +90,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-bet
 .vid.pieno video{position:absolute;inset:0}
 .btn{white-space:nowrap}
 @media (prefers-reduced-motion:reduce){.lento *{animation:none!important}}
+.moto{display:none;align-items:center;gap:9px;min-height:44px;padding:0 14px;border:1px solid currentColor;border-radius:99px;background:none;color:inherit;font:inherit;font-size:15px;line-height:1;white-space:nowrap;cursor:pointer}
+.calmo .moto{display:inline-flex}.nav.aperta .moto{display:none}
+@media (max-width:1240px){.moto{width:44px;padding:0;justify-content:center;flex:none}.moto span{display:none}}
 
 :root{--font:'Albert Sans',system-ui,sans-serif;--ink:#171A3D;--bg:#fff;--focus:#171A3D;--gut:clamp(20px,4vw,64px);--max:1440px;--err:#B30F4D;--mag:#CF1B6E;--chiaro:#F3EFF5;--out:cubic-bezier(.23,1,.32,1)}
 h1,h2,h3,.logo,.anno{font-family:'Anybody',sans-serif;letter-spacing:-.02em}
@@ -188,9 +191,10 @@ footer{padding:30px 0;background:var(--ink);color:#D6D8EE;font-size:15.5px}
 }
 </style>
 </head>
-<body>
+<body><script>(function(){var h=document.documentElement,q='(prefers-reduced-motion: reduce)',mm=matchMedia.bind(window),si;if(!mm(q).matches)return;try{si=sessionStorage.getItem('moto')}catch(e){}
+if(!si){h.classList.add('calmo');return}document.querySelectorAll('style').forEach(function(s){s.textContent=s.textContent.replace(/\(prefers-reduced-motion: ?reduce\)/g,'not all')});window.matchMedia=function(s){return mm(s===q?'not all':s)}})()</script>
 <a class="skip" href="#main">Vai al contenuto</a>
-<header class="nav"><a class="logo" href="#main"><svg viewBox="0 0 38 38" aria-hidden="true"><path d="M2 2h34v34H2z" fill="none" stroke="#171A3D" stroke-width="4"/><path d="M12 32V10h9a6.500 6.500 0 0 1 0 13h-9" fill="none" stroke="#CF1B6E" stroke-width="5"/></svg>Pettini</a><nav aria-label="Principale"><a href="#impianto">Come funziona</a><a href="#settori">Settori</a><a href="#prodotti">Prodotti</a><a href="#storia">Dal 1907</a></nav><a class="btn" href="#contatti">Chiedi un sopralluogo</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#impianto">Come funziona</a><a href="#settori">Settori</a><a href="#prodotti">Prodotti</a><a href="#storia">Dal 1907</a><a href="#contatti">Chiedi un sopralluogo</a><a class="tel" href="tel:+390558070052">055 8070052</a></div>
+<header class="nav"><a class="logo" href="#main"><svg viewBox="0 0 38 38" aria-hidden="true"><path d="M2 2h34v34H2z" fill="none" stroke="#171A3D" stroke-width="4"/><path d="M12 32V10h9a6.500 6.500 0 0 1 0 13h-9" fill="none" stroke="#CF1B6E" stroke-width="5"/></svg>Pettini</a><button type="button" class="moto" aria-label="Attiva le animazioni" onclick="try{sessionStorage.setItem('moto',1)}catch(e){}scrollTo(0,0);location.reload()"><svg width="13" height="13" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg><span>Attiva le animazioni</span></button><nav aria-label="Principale"><a href="#impianto">Come funziona</a><a href="#settori">Settori</a><a href="#prodotti">Prodotti</a><a href="#storia">Dal 1907</a></nav><a class="btn" href="#contatti">Chiedi un sopralluogo</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#impianto">Come funziona</a><a href="#settori">Settori</a><a href="#prodotti">Prodotti</a><a href="#storia">Dal 1907</a><a href="#contatti">Chiedi un sopralluogo</a><a class="tel" href="tel:+390558070052">055 8070052</a></div>
 <main id="main">
 <section class="aria"><div class="fondo"><img src="img/curve.webp" width="1207" height="904" alt="" fetchpriority=high></div><canvas aria-hidden="true"></canvas>
 <h1><span>Aria pulita</span><span>in officina</span></h1>
