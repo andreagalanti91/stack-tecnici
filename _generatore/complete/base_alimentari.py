@@ -29,6 +29,7 @@ p{text-wrap:pretty}
 ul,ol{padding:0;list-style:none}
 button,input,textarea,select{font:inherit;color:inherit}
 button{cursor:pointer;background:none;border:0}
+main section>*,main .wrap>*,main article>*,main form>*,main figure,main li,.guida .testo>*{min-width:0}
 [hidden]{display:none!important}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .i{width:24px;height:24px;flex:none}
@@ -44,6 +45,7 @@ button{cursor:pointer;background:none;border:0}
 input:not([type=range]):not([type=radio]):not([type=checkbox]):not([type=color]),textarea,select{width:100%;padding:12px 14px;min-height:50px}
 .err{color:var(--errore);font-size:16px}.err:empty{display:none}
 .stato{font-weight:600}.stato:empty{display:none}
+.copia{display:block;margin-top:8px;min-height:44px;text-decoration:underline;text-underline-offset:.2em;font-weight:600;padding:0}
 .trappola{position:absolute;left:-9999px}
 """
 
@@ -106,7 +108,7 @@ JS = r"""(function () {
   var nav = $('.nav'), burger = $('.burger'), menu = $('#menu');
   function apri(si) {
     nav.classList.toggle('aperta', si); menu.classList.toggle('open', si); menu.inert = !si; burger.setAttribute('aria-expanded', si);
-    d.documentElement.style.overflow = si ? 'hidden' : '';
+    d.documentElement.style.overflow = si ? 'hidden' : ''; $$('main,footer').forEach(function (x) { x.inert = si; });
   }
   if (burger) {
     menu.inert = true;
@@ -121,7 +123,7 @@ JS = r"""(function () {
     if (menu && menu.classList.contains('open')) { apri(false); burger.focus(); }
     tendine.forEach(function (t) { if (t.open) { t.open = false; $('summary', t).focus(); } });
   });
-  d.addEventListener('click', function (e) { tendine.forEach(function (t) { if (t.open && !t.contains(e.target)) t.open = false; }); });
+  d.addEventListener('click', function (e) { tendine.forEach(function (t) { if (t.open && (!t.contains(e.target) || e.target.closest('a'))) t.open = false; }); });
   tendine.forEach(function (t) { t.addEventListener('focusout', function (e) { if (e.relatedTarget && !t.contains(e.relatedTarget)) t.open = false; }); });
 
   /* Video: si caricano vicino allo schermo, vanno solo quando si vedono */
@@ -138,8 +140,8 @@ JS = r"""(function () {
   });
 
   /* Moduli: controllo dei campi e preparazione dell'email */
-  var T = d.documentElement.lang === 'en' ? { vuoto: 'Fill in this field.', mail: 'Check the address: something like name@company.com.', ok: 'Your email app is opening with the message ready. If nothing happens, write to ' }
-    : { vuoto: 'Compila questo campo.', mail: 'Controlla l’indirizzo: serve qualcosa come nome@azienda.it.', ok: 'Si apre il tuo programma di posta con il messaggio pronto. Se non succede nulla, scrivi a ' };
+  var T = d.documentElement.lang === 'en' ? { vuoto: 'Fill in this field.', mail: 'Check the address: something like name@company.com.', ok: 'Your email app is opening with the message ready. If nothing happens, copy the message and send it to ', copia: 'Copy the message', fatto: 'Copied' }
+    : { vuoto: 'Compila questo campo.', mail: 'Controlla l’indirizzo: serve qualcosa come nome@azienda.it.', ok: 'Si apre il tuo programma di posta con il messaggio pronto. Se non succede nulla, copia il messaggio e mandalo a ', copia: 'Copia il messaggio', fatto: 'Copiato' };
   function errore(c) {
     var t = c.required && !c.value.trim() ? T.vuoto : c.type === 'email' && c.value && !/^\S+@\S+\.\S{2,}$/.test(c.value) ? T.mail : '', s = d.getElementById(c.id + '-e');
     if (s) s.textContent = t; if (t) c.setAttribute('aria-invalid', 'true'); else c.removeAttribute('aria-invalid'); return t;
@@ -155,6 +157,10 @@ JS = r"""(function () {
       if (f.dataset.allegato && window[f.dataset.allegato]) righe.push('', window[f.dataset.allegato]());
       location.href = 'mailto:' + f.dataset.mail + '?subject=' + encodeURIComponent(f.dataset.oggetto) + '&body=' + encodeURIComponent(righe.join('\n'));
       $('.stato', f).textContent = T.ok + f.dataset.mail + '.';
+      /* Chi usa la posta dal browser non ha un programma che si apre: può copiare tutto */
+      var c = $('.copia', f); if (!c) { c = d.createElement('button'); c.type = 'button'; c.className = 'copia'; f.appendChild(c); }
+      c.textContent = T.copia; c.hidden = !navigator.clipboard;
+      c.onclick = function () { navigator.clipboard.writeText(righe.join('\n')).then(function () { c.textContent = T.fatto; }); };
     });
   });
 /*SITO*/
