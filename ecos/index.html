@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ecos, gestione di rifiuti speciali a Barberino Tavarnelle</title>
+<meta name="description" content="Raccolta, trasporto, stoccaggio e trattamento di rifiuti speciali, pericolosi e non pericolosi. Dal 1989 a Barberino Tavarnelle, nel Gruppo Estra.">
+<meta property="og:title" content="Ecos, gestione di rifiuti speciali a Barberino Tavarnelle">
+<meta property="og:description" content="Raccolta, trasporto, stoccaggio e trattamento di rifiuti speciali, pericolosi e non pericolosi. Dal 1989 a Barberino Tavarnelle, nel Gruppo Estra.">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1b57a6">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%278%27%20fill%3D%27%231b57a6%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Arial%2Csans-serif%27%20font-size%3D%2740%27%20font-weight%3D%27700%27%20fill%3D%27%23fff%27%20text-anchor%3D%27middle%27%3Ee%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@400..800&display=swap">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Ecos S.r.l.", "telephone": "+39 055 8078094", "email": "info@ecos-italia.it", "vatID": "00756180527", "parentOrganization": {"@type": "Organization", "name": "Estra S.p.A."}, "openingHours": ["Mo-Fr 08:00-12:00", "Mo-Fr 13:00-17:00"], "address": {"@type": "PostalAddress", "streetAddress": "Via Pisana 47", "postalCode": "50028", "addressLocality": "Barberino Tavarnelle", "addressRegion": "FI", "addressCountry": "IT"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ritirate anche rifiuti pericolosi?", "acceptedAnswer": {"@type": "Answer", "text": "Sì, solidi e liquidi, compresi gli infiammabili. Prima del ritiro facciamo l’omologa, cioè la verifica del rifiuto."}}, {"@type": "Question", "name": "Non so che codice ha il mio rifiuto. Posso scrivervi lo stesso?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Descrivetelo come lo descrivereste a voce: da quale lavorazione esce, se è solido o liquido, quanto ne avete."}}, {"@type": "Question", "name": "Quando si può scaricare in impianto?", "acceptedAnswer": {"@type": "Answer", "text": "Dal lunedì al venerdì, dalle 8 alle 12 e dalle 13 alle 17."}}, {"@type": "Question", "name": "Che rapporto c’è con Estra?", "acceptedAnswer": {"@type": "Answer", "text": "Ecos è una società del Gruppo Estra, che ne ha acquisito il 100% nel 2021."}}]}</script>
+<script src="../shared/js/gsap.min.js" defer></script>
+<script src="../shared/js/ScrollTrigger.min.js" defer></script>
+<script src="../shared/js/lenis.min.js" defer></script>
+<script src="../shared/js/scena.js" defer></script>
+<script src="../shared/js/tre.js" defer></script>
+<script src="sito.js" defer></script>
+<style>
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:90px}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-stopped{overflow:hidden}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+h1,h2,h3{text-wrap:balance;line-height:1.08}
+p{text-wrap:pretty}
+ul,ol{padding:0;list-style:none}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+[hidden]{display:none!important}
+section,footer{scroll-margin-top:84px}
+[tabindex="-1"]:focus{outline:none}
+.w{display:inline-block;will-change:transform}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.i{width:22px;height:22px;flex:none}
+.skip{position:absolute;left:12px;top:-80px;z-index:100;background:var(--ink);color:var(--bg);padding:12px 18px}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{width:min(100% - 2*var(--gut),var(--max));margin-inline:auto}
+.vid{position:relative;overflow:hidden}
+.vid video{width:100%;height:100%;object-fit:cover}
+.vid>button{position:absolute;right:20px;bottom:20px;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.55);color:#fff;z-index:2}
+.vid>button .play,.vid>button.paused .pause{display:none}.vid>button.paused .play{display:block}
+.field{display:grid;gap:6px}
+.err{color:var(--err);font-size:15px;min-height:1.4em}
+details summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:24px}
+details summary::-webkit-details-marker{display:none}
+details .i{transition:transform .25s cubic-bezier(.2,.8,.2,1)}details[open] .i{transform:rotate(180deg)}
+dialog{border:0;padding:0;margin:auto;color:inherit;max-width:none;max-height:none}
+dialog::backdrop{background:rgba(12,18,22,.6)}
+dialog[open]{animation:dlg .24s cubic-bezier(.2,.8,.2,1)}
+@keyframes dlg{from{opacity:0;transform:translateY(14px)}}
+#menu{position:fixed;inset:0;z-index:40;visibility:hidden;opacity:0;transition:opacity .22s ease-out,visibility 0s .22s;overflow:auto}
+#menu.open{visibility:visible;opacity:1;transition:opacity .22s ease-out}
+.burger{display:none}
+@media (max-width:960px){.burger{display:grid}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+:root{--font:'Wix Madefor Display',Arial,sans-serif;--blu:#1b57a6;--notte:#0c2a57;--ver:#2b7f3b;--bg:#fff;--ink:#0c2a57;--ch:#e8f1ea;--focus:#f9b808;--err:#a3122a;--gut:clamp(20px,4vw,64px);--max:1480px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;text-decoration:none;font-weight:600;transition:transform .16s cubic-bezier(.2,.8,.2,1),background-color .16s,color .16s}
+.btn:active{transform:scale(.97)}
+.nav{position:fixed;z-index:50;display:flex;align-items:center;gap:30px}
+.logo{text-decoration:none;margin-right:auto}
+.nav nav{display:flex;gap:28px}.nav nav a{text-decoration:none}
+.nav .btn{min-height:44px;padding:0 20px}
+.burger{width:44px;height:44px;place-items:center}
+@media (hover:hover) and (pointer:fine){.nav nav a:hover,footer a:hover,.logo:hover{text-decoration:underline;text-underline-offset:5px}}
+.nav.aperta{--sulmenu:1;background:none!important;box-shadow:none!important}
+.nav.aperta .logo{color:inherit}
+#menu{padding:110px var(--gut) 40px}
+#menu a{display:block;font-size:36px;text-decoration:none;padding:10px 0}
+#menu .tel{font-size:22px;margin-top:30px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(30px,6vw,110px)}
+.even{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pad{padding-block:clamp(80px,10vw,150px)}
+address{font-style:normal;line-height:1.9}address a{text-underline-offset:4px}
+form{display:grid;gap:12px}
+input:not([type=range]),textarea,select{width:100%;padding:13px 14px;min-height:50px;border-radius:0}
+form .btn{justify-self:start}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between}
+.vid{aspect-ratio:16/9}
+@media (max-width:960px){.nav nav,.nav .btn{display:none}.nav{gap:0}.two,.even{grid-template-columns:minmax(0,1fr)}}
+
+.fermo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.js .hero:not(.statico) .fermo{visibility:hidden}
+html:not(.js) .vetro>:first-child,html:not(.js) .quadro>:first-child{opacity:1;transform:none}
+@media (max-width:960px){.fermo img{object-position:bottom}}
+
+h1,h2,h3{font-weight:700;letter-spacing:-.045em}
+h2{font-size:clamp(40px,6vw,100px);line-height:.96}h3{font-size:clamp(26px,2.6vw,42px);letter-spacing:-.03em}
+.btn{background:var(--ver);color:#fff;border-radius:40px}
+.nav{inset:0 0 auto;padding:16px var(--gut);color:#fff;transition:background-color .25s,color .25s}.nav.su{background:rgba(255,255,255,.985);color:var(--ink)}
+.nav .btn{background:#fff;color:var(--ink)}.nav.su .btn{background:var(--blu);color:#fff}
+.logo{font-weight:700;font-size:32px;letter-spacing:-.05em;line-height:1}.logo small{font-size:14px;font-weight:500;letter-spacing:0;margin-left:10px}
+.nav nav a{font-weight:500}
+#menu{background:var(--notte);color:#fff}#menu a{font-weight:700;letter-spacing:-.04em}
+.hero{position:relative;height:100svh;min-height:680px;background:var(--blu);color:#fff;overflow:hidden}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero h1{position:absolute;left:var(--gut);top:clamp(104px,17vh,190px);font-size:min(7vw,13.4vh);line-height:.9;letter-spacing:-.06em;pointer-events:none}.hero h1 span{display:block}
+.piede{position:absolute;left:var(--gut);right:var(--gut);bottom:clamp(24px,4.4vh,54px);display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.piede>div{max-width:400px}.piede p{font-size:20px;line-height:1.4;margin-bottom:20px}
+[data-tieni]{display:none;touch-action:none;user-select:none;-webkit-user-select:none;align-items:center;gap:16px;min-height:76px;padding:0 30px 0 14px;border-radius:44px;background:#fff;color:var(--ink);font-weight:600;font-size:18px;transition:transform .2s cubic-bezier(.23,1,.32,1)}
+.vivo [data-tieni]{display:flex}[data-tieni]::before{content:'';width:50px;height:50px;border-radius:50%;background:var(--focus);transition:transform .2s cubic-bezier(.23,1,.32,1)}[data-tieni].giu{transform:scale(.96)}[data-tieni].giu::before{transform:scale(.66)}
+.dire .g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 24px}.dire p{grid-column:1/12;font-size:clamp(30px,4.1vw,68px);line-height:1.1;letter-spacing:-.04em;font-weight:600}
+.fasi{background:var(--ch)}.fasi .corpo{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(30px,6vw,110px);margin-top:clamp(20px,3vw,50px)}
+.fasi .fermi{position:sticky;top:12vh;height:76vh;border-radius:28px;overflow:hidden;background:var(--notte)}.fermi>*{position:absolute;inset:0;opacity:0;transform:scale(1.05);transition:opacity .45s ease-out,transform .9s cubic-bezier(.23,1,.32,1)}.fermi>.on{opacity:1;transform:none}.fermi img,.fermi .vid{width:100%;height:100%;object-fit:cover;aspect-ratio:auto}
+.fasi li{min-height:62vh;display:flex;flex-direction:column;justify-content:center;transition:opacity .3s}.js .fasi li{opacity:.3}.js .fasi li.on{opacity:1}
+.fasi li:first-child{min-height:76vh}.fasi li h3{font-size:clamp(34px,4vw,66px);line-height:1}.fasi li b{font-size:20px;font-weight:600;color:var(--ver);margin-bottom:12px}.fasi li p{font-size:21px;margin-top:16px;max-width:27em}.fasi li img,.fasi li .vid{display:none}
+.serv ul{margin-top:clamp(34px,5vw,80px)}.serv li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 40px;padding:26px 0;border-top:2px solid var(--ink);align-items:baseline}.serv li p{font-size:20px;max-width:32em}.serv h3{font-size:clamp(30px,3.6vw,58px);line-height:1}
+.film{position:relative}.film .vid{aspect-ratio:auto;height:min(100vh,62vw);min-height:460px}.film .sopra{position:absolute;left:0;right:0;bottom:clamp(30px,5vw,80px);color:#fff;pointer-events:none}.film::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,42,87,.86),rgba(12,42,87,0) 66%);pointer-events:none}.film .sopra{z-index:1}.film .vid>button{z-index:3;bottom:auto;top:20px}
+.film .sopra p{font-size:clamp(19px,1.6vw,24px);max-width:36em;margin-top:18px}
+.num{background:var(--ver);color:#fff;--focus:#fff}.num dl{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:34px 30px;align-items:start}.num dl>div{display:flex;flex-direction:column-reverse;justify-content:flex-end}.num dd{margin:0;font-weight:700;letter-spacing:-.06em;line-height:.88;font-size:clamp(54px,6.6vw,118px)}.num dt{font-size:18px;margin-top:14px;max-width:15em}
+.carte .due{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(30px,6vw,110px);align-items:start}.carte .due p{font-size:20px;margin-top:22px;max-width:30em}.carte ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.carte li{background:var(--ch);border-radius:22px;padding:28px;min-height:230px;display:flex;flex-direction:column}.carte li b{font-weight:600;margin-top:8px}.carte li p{margin-top:auto;font-size:17px}
+.faq details{border-top:2px solid var(--ink);padding:20px 0}.faq h3{font-size:clamp(21px,1.7vw,27px);line-height:1.2}.faq details p{padding-top:12px;max-width:62ch}
+.cont{background:var(--blu);color:#fff}.cont input:not([type=radio]),.cont textarea{background:#fff;color:var(--ink);border:0;border-radius:12px}.cont .btn{background:var(--focus);color:var(--ink)}.cont .err{color:#ffe08a;font-weight:600}
+.cont .big{display:block;font-size:clamp(38px,5vw,84px);font-weight:700;letter-spacing:-.055em;text-decoration:none;margin:28px 0;line-height:1}
+fieldset{border:0;padding:0;margin:0 0 14px;min-width:0}legend{font-weight:600;padding:0;margin-bottom:8px}fieldset>div{display:flex;flex-wrap:wrap;gap:8px}fieldset label{cursor:pointer}fieldset input{position:absolute;opacity:0;width:1px!important;min-height:0!important;padding:0!important}fieldset span{display:flex;align-items:center;min-height:46px;padding:0 18px;border-radius:30px;background:rgba(255,255,255,.15);transition:background-color .16s,color .16s}fieldset input:checked+span{background:#fff;color:var(--ink);font-weight:600}fieldset input:focus-visible+span{outline:3px solid var(--focus);outline-offset:2px}
+@media (hover:hover) and (pointer:fine){fieldset span:hover{background:rgba(255,255,255,.28)}fieldset input:checked+span:hover{background:#fff}}
+footer{padding:34px 0;font-size:16px}
+@media (max-width:960px){.hero::before{content:'';position:absolute;inset:0 0 auto;height:calc(92px + min(12.6vw,8.6vh)*2.7 + 34px);background:linear-gradient(var(--blu) 80%,transparent);z-index:1}.hero h1{z-index:2;font-size:min(12.6vw,8.6vh);top:92px}.piede p{font-size:17px;margin-bottom:14px;max-width:21em}.piede>div,.piede>div .btn{width:100%}.piede{gap:10px}[data-tieni]{width:100%;min-height:56px;font-size:16px;gap:12px;padding:0 20px 0 8px}[data-tieni]::before{width:40px;height:40px}
+.dire p{grid-column:1/-1}.fasi .corpo{grid-template-columns:minmax(0,1fr)}.fasi .fermi{display:none}.fasi li,.fasi li:first-child{min-height:0;padding:34px 0}.js .fasi li{opacity:1}.fasi li img,.fasi li .vid{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px;margin-bottom:20px}
+.serv li,.carte .due,.carte ul{grid-template-columns:minmax(0,1fr)}.carte li{min-height:190px}.num dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body><script>document.documentElement.classList.add('js')</script><a class="skip" href="#main">Vai al contenuto</a>
+<header class="nav"><a class="logo" href="#main">ecos<small>Gruppo Estra</small></a><nav aria-label="Principale"><a href="#fasi">Come lavoriamo</a><a href="#servizi">Servizi</a><a href="#documenti">Autorizzazioni</a></nav><a class="btn" href="#contatti">Descriveteci il rifiuto</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#fasi">Come lavoriamo</a><a href="#servizi">Servizi</a><a href="#documenti">Autorizzazioni</a><a href="#contatti">Descriveteci il rifiuto</a><a class="tel" href="tel:+390558078094">055 8078094</a></div>
+<main id="main" tabindex="-1">
+<section class="hero" data-pressa><picture class="fermo"><source media="(max-width:960px)" srcset="img/hero-m.webp" width="780" height="1688"><img src="img/hero.webp" width="1440" height="900" alt=""></picture><canvas aria-hidden="true"></canvas>
+<h1><span>Rifiuti speciali.</span><span>Da qui ci</span><span>pensiamo noi.</span></h1>
+<div class="piede"><div><p>Li raccogliamo, li trasportiamo e li trattiamo. A Barberino Tavarnelle dal 1989.</p><a class="btn" href="#contatti">Descriveteci il rifiuto</a></div><button type="button" data-tieni><span>Tenete premuto per pressare</span></button></div></section>
+<section class="dire pad"><div class="wrap g"><p data-bright>Fanghi, solventi, imballaggi sporchi, polveri, scarti di lavorazione. Ogni azienda ne ha qualcuno che non sa bene dove mandare. Noi sì.</p></div></section>
+<section class="fasi pad" id="fasi"><div class="wrap"><h2 data-split>Cosa succede dopo la vostra telefonata</h2><div class="corpo"><div class="fermi" aria-hidden="true"><div data-figura="0" class=on><img src="img/f1.jpg" width="1200" height="1400" alt="" loading=lazy></div><div data-figura="1"><img src="img/f2.jpg" width="1200" height="1400" alt="" loading=lazy></div><div data-figura="2"><div class="vid" data-video><video muted loop playsinline preload="none" poster="img/f3.jpg" width="1280" height="720"><source src="video/f3.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div></div><div data-figura="3"><img src="img/f4.jpg" width="1200" height="1400" alt="" loading=lazy></div><div data-figura="4"><div class="vid" data-video><video muted loop playsinline preload="none" poster="img/f5.jpg" width="1280" height="720"><source src="video/f5.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div></div></div>
+<ol><li data-fase="0" class=on><img src="img/f1.jpg" width="1200" height="1400" alt="Taniche e fusti di plastica di vari colori" loading=lazy><b>1</b><h3>Omologa</h3><p>Prima del ritiro verifichiamo che cos’è il rifiuto, da dove viene e se possiamo accettarlo. Se non possiamo, ve lo diciamo subito.</p></li><li data-fase="1"><img src="img/f2.jpg" width="1200" height="1400" alt="Fusti colorati impilati" loading=lazy><b>2</b><h3>Scarico e stoccaggio</h3><p>Solidi da una parte, liquidi dall’altra. Gli infiammabili stanno in una zona separata, sotto copertura.</p></li><li data-fase="2"><div class="vid" data-video><video muted loop playsinline preload="none" poster="img/f3.jpg" width="1280" height="720"><source src="video/f3.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div><b>3</b><h3>Cernita</h3><p>Separiamo a mano i materiali, così quello che si può recuperare non finisce insieme al resto.</p></li><li data-fase="3"><img src="img/f4.jpg" width="1200" height="1400" alt="Balle di cartone pressato" loading=lazy><b>4</b><h3>Riduzione di volume</h3><p>Pressiamo, trituriamo, travasiamo i liquidi. Quello che occupa meno spazio viaggia meglio.</p></li><li data-fase="4"><div class="vid" data-video><video muted loop playsinline preload="none" poster="img/f5.jpg" width="1280" height="720"><source src="video/f5.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div><b>5</b><h3>Conferimento</h3><p>Carichiamo e consegniamo agli impianti finali. Dove si può, scegliamo il recupero invece dello smaltimento.</p></li></ol></div></div></section>
+<section class="serv pad" id="servizi"><div class="wrap"><h2 data-split>Un solo interlocutore, dal ritiro al conferimento</h2><ul><li><h3>Raccolta e trasporto</h3><p>Ritiriamo presso la vostra azienda, con iscrizione all’Albo Gestori Ambientali per il trasporto conto terzi.</p></li><li><h3>Stoccaggio</h3><p>Un impianto coperto a Barberino Tavarnelle, vicino alle strade principali.</p></li><li><h3>Trattamento</h3><p>Cernita, pressatura, triturazione con aspirazione, travaso di liquidi e solventi.</p></li><li><h3>Intermediazione</h3><p>Se il vostro rifiuto deve andare altrove, troviamo l’impianto e seguiamo il percorso.</p></li><li><h3>Bonifica</h3><p>Interventi su siti contaminati.</p></li></ul></div></section>
+<section class="film"><div class="vid" data-video><video muted loop playsinline preload="none" poster="img/v-film.jpg" width="1280" height="720"><source src="video/film.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div><div class="sopra"><div class="wrap"><h2>Prima il recupero, poi lo smaltimento</h2><p>È uno degli impegni scritti nella nostra politica ambientale, insieme al controllo di emissioni e consumi e alla formazione di chi lavora in impianto.</p></div></div></section>
+<section class="num pad"><div class="wrap"><dl><div><dt>anno di fondazione</dt><dd>1989</dd></div><div><dt>metri quadri di impianto</dt><dd>9.500</dd></div><div><dt>tonnellate di capacità massima</dt><dd>85.000</dd></div><div><dt>tonnellate gestite in un anno, nel 2023</dt><dd>10.454</dd></div></dl></div></section>
+<section class="carte pad" id="documenti"><div class="wrap due"><div><h2 data-split>Le carte in regola, tutte</h2><p>Chi produce un rifiuto resta responsabile di dove va a finire. Per questo è giusto controllare le autorizzazioni di chi lo ritira: ecco le nostre.</p><p>L’impianto lavora con autorizzazione integrata ambientale, rilasciata nel 2023.</p></div><ul><li><h3>EMAS</h3><b>Registrazione IT-001244</b><p>La dichiarazione ambientale 2024-2027 è pubblica e convalidata da RINA.</p></li><li><h3>ISO 14001</h3><b>Dal 2008</b><p>Gestione ambientale.</p></li><li><h3>ISO 45001</h3><b>Dal 2013, prima come OHSAS 18001</b><p>Salute e sicurezza sul lavoro.</p></li><li><h3>Albo Gestori Ambientali</h3><b>Iscrizione FI01163</b><p>Trasporto conto terzi e intermediazione.</p></li></ul></div></section>
+<section class="faq pad" style="padding-top:0"><div class="wrap two"><h2>Domande frequenti</h2><div><details><summary><h3>Ritirate anche rifiuti pericolosi?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Sì, solidi e liquidi, compresi gli infiammabili. Prima del ritiro facciamo l’omologa, cioè la verifica del rifiuto.</p></details><details><summary><h3>Non so che codice ha il mio rifiuto. Posso scrivervi lo stesso?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Sì. Descrivetelo come lo descrivereste a voce: da quale lavorazione esce, se è solido o liquido, quanto ne avete.</p></details><details><summary><h3>Quando si può scaricare in impianto?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Dal lunedì al venerdì, dalle 8 alle 12 e dalle 13 alle 17.</p></details><details><summary><h3>Che rapporto c’è con Estra?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Ecos è una società del Gruppo Estra, che ne ha acquisito il 100% nel 2021.</p></details></div></div></section>
+<section class="cont pad" id="contatti"><div class="wrap two even"><div><h2>Che cosa dovete smaltire?</h2><a class="big" href="tel:+390558078094">055 8078094</a><address><a href="mailto:info@ecos-italia.it">info@ecos-italia.it</a><br>Via Pisana 47<br>50028 Barberino Tavarnelle (Firenze)<br>Scarico in impianto: lunedì-venerdì, 8-12 e 13-17</address></div>
+<form data-mail="info@ecos-italia.it" data-subject="Rifiuto da smaltire, richiesta dal sito"><div class="field"><label for="nome">Nome e azienda</label><input id="nome" name="nome" type="text" required aria-describedby="nome-e" autocomplete='name'><span class="err" id="nome-e"></span></div><div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required aria-describedby="email-e" autocomplete='email'><span class="err" id="email-e"></span></div><div class="field"><label for="telefono">Telefono (facoltativo)</label><input id="telefono" name="telefono" type="tel" aria-describedby="telefono-e" autocomplete='tel'><span class="err" id="telefono-e"></span></div><div data-guida><fieldset><legend>Com’è</legend><div><label><input type="radio" name="stato" value="Solido"><span>Solido</span></label><label><input type="radio" name="stato" value="Liquido"><span>Liquido</span></label><label><input type="radio" name="stato" value="Fangoso"><span>Fangoso</span></label></div></fieldset><fieldset><legend>È pericoloso</legend><div><label><input type="radio" name="pericolo" value="Sì"><span>Sì</span></label><label><input type="radio" name="pericolo" value="No"><span>No</span></label><label><input type="radio" name="pericolo" value="Non lo so"><span>Non lo so</span></label></div></fieldset><fieldset><legend>Quanto ne avete</legend><div><label><input type="radio" name="quanto" value="Qualche fusto"><span>Qualche fusto</span></label><label><input type="radio" name="quanto" value="Qualche bancale"><span>Qualche bancale</span></label><label><input type="radio" name="quanto" value="Un camion"><span>Un camion</span></label><label><input type="radio" name="quanto" value="Ogni mese"><span>Ogni mese</span></label></div></fieldset></div><div class="field"><label for="messaggio">Descrivete il rifiuto</label><textarea id="messaggio" name="messaggio" rows="5" required aria-describedby="messaggio-e" ></textarea><span class="err" id="messaggio-e"></span></div><button class="btn">Chiedete il ritiro</button><p role="status"></p></form></div></section>
+</main>
+<footer><div class="wrap"><span>Ecos S.r.l., società del Gruppo Estra S.p.A., P.IVA 00756180527</span><span>Foto e video sono illustrativi.</span></div></footer>
+</body></html>
