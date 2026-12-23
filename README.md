@@ -64,3 +64,10 @@ Stesso sistema dei tre siti sopra: un generatore per sito in `_generatore/medie/
 - Foto illustrative da Unsplash: il tondino e l'armatura di Triax (`1745909247906-123b53b70e06`, `1768677903496-becc4be07258`). L'apertura di Ortimini è disegnata in WebGL a partire dalle foto dei loro tre getti (`img/pezzi.webp`) e dalle loro sagome (`img/forma.png`).
 - Video da Mixkit con licenza gratuita a uso commerciale: Triax 4010, Gori 4319, Cosmec 39695, T.M. 2236, Ortimini 2861, Torneria Toscana 2238 e 2252, Elettro.Tec. 2244.
 - Da confermare con le aziende: la norma ISO 9001 di Ortimini (sul loro sito c'è un'edizione vecchia), la partita IVA di Cosmec (non è sul sito attuale), i dati tecnici delle macchine Triax e Cosmec.
+
+## Roofy, Unibloc, L.G.M., Casa della Cornice ed Ecos
+Solo la home, con lo stesso sistema: un generatore per sito in `_generatore/medie/` (`cornice.py` scrive `casa-della-cornice/`) e la scena 3D in `<cartella>/sito.js`. `_generatore/medie/fermo.py` contiene l'immagine che sostituisce la scena senza WebGL, senza JavaScript o con "riduci movimento".
+
+- Foto e dati di Roofy, Unibloc e L.G.M. vengono dai loro siti attuali, con i testi riscritti. Le foto di Casa della Cornice erano troppo piccole: quelle d'ambiente sono di Pexels (16641359, 11643074, 16746357, 5137775). Il sito di Ecos è "in costruzione": testi da fonti pubbliche, foto di Pexels (3806781, 6546299, 2967770).
+- Video da Mixkit con licenza gratuita a uso commerciale: Roofy 2716, L.G.M. 4149 e 2861, Casa della Cornice 39690, 772, 39689, 39694. Video da Pexels: Roofy 3196563, Unibloc 15920905 e 5526255, Ecos 3192259, 3195440, 5598972.
+- Da confermare con le aziende: la resistenza al vento di Roofy (275 km/h nelle domande frequenti, 280 nella scheda), la superficie coperta di L.G.M. (il loro sito dà due valori, la pagina usa solo i 20.000 m² totali), i dati di Ecos (superficie e capacità dell'impianto, autorizzazioni), presi da documenti pubblici.
