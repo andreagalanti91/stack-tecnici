@@ -35,6 +35,8 @@ Un sito per azienda, ognuno nella sua cartella. Pronto per GitHub Pages: carica 
 | medea/ | Medea Srl |
 | vetrotecnica-valpesana/ | Vetrotecnica Valpesana Srl |
 | diemig/ | Diemig Tecnomeccanica Srl |
+| agriserv/ (italiano), agriserv/en/ (inglese) | Agriserv Srl |
+| isvea/ (italiano), isvea/en/ (inglese) | Isvea Srl |
 
 `shared/` contiene video (Mixkit, solo clip con "Mixkit Stock Video Free License", valida per uso commerciale: la "Restricted License" è solo per uso personale, quindi va controllata la pagina di ogni clip) e foto stock (Unsplash) usati da più siti. Le foto in `<cartella>/img/` vengono dai siti attuali delle aziende.
 
@@ -51,6 +53,16 @@ Solo la home: `lcm-lamiere/`, `mugnaini-agricoltura/`, `cmc-verniciature/`, `tcs
 - Foto, testi e dati vengono dai siti attuali delle aziende, con i testi riscritti.
 - Video da Mixkit con licenza gratuita a uso commerciale: CMC 51810, 51823, 51801; LCM 3463, 2244, 2247; T.C.S. 2236, 2252, 2238, 2241; Lombardini 2233, 3463; Mugnaini 827, 2851, 3006, 4070, 4881. Il filmato YouTube di CMC è il loro e si carica solo se richiesto.
 - Da confermare con le aziende: i prezzi di noleggio di Mugnaini (listino del 2019) e la garanzia di cinque anni sull'X7.618, i materiali e gli spessori di LCM, le misure delle macchine T.C.S.
+
+## Agriserv e Isvea (siti completi)
+Siti istituzionali con tutte le pagine: `agriserv/` (15 pagine) e `isvea/` (23 pagine), entrambi con una pagina in inglese. I generatori sono in `_generatore/completi/`: `telaio.py`, `base.css` e `base.js` sono comuni ai due siti, `agriserv.py` e `isvea.py` contengono le pagine, `isvea_dati.py` le analisi, le zone di ritiro e le notizie. Rigenerare: `python3 _generatore/completi/agriserv.py` e `python3 _generatore/completi/isvea.py`.
+
+- Movimento minimo: non usano `shared/js/moto.js`. I filmati partono da soli, anche con "riduci movimento", e ognuno ha il pulsante per fermarlo; la scelta vale per tutto il sito. Con il risparmio dati resta l'immagine.
+- I moduli preparano un messaggio nel programma di posta di chi scrive: per l'invio diretto serve un servizio a parte.
+- Testi, dati e foto dei cantieri e del laboratorio vengono dai siti attuali. I dati dei cloni di vite vengono dalle schede Tos.Co.Vit dell'Università di Pisa.
+- Filmati Pexels, licenza gratuita anche per uso commerciale. Agriserv: 27110506, 32844402, 35647500, 9101576, 4706797, 5739716, 8150144. Isvea: 4061837, 13098884, 7283374, 4121894, 8940765, 8852698, 5537825, 7686963, 3119659.
+- Foto Pexels, stessa licenza. Agriserv: 33261307, 36511066, 31953687, 38802691. Isvea: 928250, 7283416, 12413454, 3500006, 27695817, 14918364, 34785886, 14515698.
+- Da confermare con le aziende: per Agriserv il periodo a cui si riferiscono le 800.000 barbatelle; per Isvea il numero di accreditamento (0390 L sul certificato ACCREDIA, 00347 sul sito attuale), i calendari di ritiro e le informative privacy.
 
 ## Animazioni
 `shared/js/moto.js` decide per tutti i siti. Le animazioni partono da sole, anche con "riduci movimento" attivo sul dispositivo: in quel caso accanto al logo c'è il pulsante per fermarle. La pagina resta ferma, con il pulsante per accenderle, se:
