@@ -65,6 +65,7 @@ footer{padding:30px 0;background:#14181C;color:#C9D0D5;font-size:15.5px;border-t
 .lavoro>*{grid-column:1/-1!important}
 .corsa h2{font-size:14vw}
 }
+@media (max-width:1140px){.calmo .nav nav a:first-child{display:none}}
 """
 LOGO = '<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#D7232B"/><g fill="none" stroke="#fff" stroke-width="3.4"><path d="M8 20a7 7 0 1 1 14 0 7 7 0 1 1-14 0M26.500 12v16"/></g><path d="M31 12h3v16h-3z" fill="#fff" opacity=".55"/></svg><span>Officine<br>Italiana Compositi</span>'
 def cil(L, D, n, dida):

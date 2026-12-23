@@ -91,6 +91,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-bet
 .vid.pieno video{position:absolute;inset:0}
 .btn{white-space:nowrap}
 @media (prefers-reduced-motion:reduce){.lento *{animation:none!important}}
+.moto{display:none;align-items:center;gap:9px;min-height:44px;padding:0 14px;border:1px solid currentColor;border-radius:99px;background:none;color:inherit;font:inherit;font-size:15px;line-height:1;white-space:nowrap;cursor:pointer}
+.calmo .moto{display:inline-flex}.nav.aperta .moto{display:none}
+@media (max-width:1240px){.moto{width:44px;padding:0;justify-content:center;flex:none}.moto span{display:none}}
 
 :root{--font:'Hedvig Letters Sans',system-ui,sans-serif;--ink:#16211F;--bg:#fff;--focus:#C2371F;--gut:clamp(20px,4vw,64px);--max:1400px;--err:#B32012;--pino:#E9C78F;--rosso:#C2371F;--muro:#E3E8E8;--out:cubic-bezier(.23,1,.32,1)}
 h1,h2,h3,.logo,.serif{font-family:'Hedvig Letters Serif',serif;font-weight:400;letter-spacing:-.02em}
@@ -172,11 +175,13 @@ footer{padding:30px 0;font-size:15.5px;background:#16211F;color:#DCE3E1;border-t
 .legno figure:nth-child(n){grid-column:1/-1}
 .sezioni{gap:44px 30px}
 }
+@media (max-width:1140px){.calmo .nav nav a:first-child{display:none}}
 </style>
 </head>
-<body>
+<body><script>(function(){var h=document.documentElement,q='(prefers-reduced-motion: reduce)',mm=matchMedia.bind(window),si;if(!mm(q).matches)return;try{si=sessionStorage.getItem('moto')}catch(e){}
+if(!si){h.classList.add('calmo');return}document.querySelectorAll('style').forEach(function(s){s.textContent=s.textContent.replace(/\(prefers-reduced-motion: ?reduce\)/g,'not all')});window.matchMedia=function(s){return mm(s===q?'not all':s)}})()</script>
 <a class="skip" href="#main">Vai al contenuto</a>
-<header class="nav"><a class="logo" href="#main">Lucas Moulding</a><nav aria-label="Principale"><a href="#prova">Prova la cornice</a><a href="#sezioni">Profili</a><a href="#legno">Lavorazione</a><a href="#condizioni">Condizioni</a></nav><a class="btn" href="#contatti">Chiedi un campione</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#prova">Prova la cornice</a><a href="#sezioni">Profili</a><a href="#legno">Lavorazione</a><a href="#condizioni">Condizioni</a><a href="#contatti">Chiedi un campione</a><a class="tel" href="tel:+390571665039">0571 665039</a></div>
+<header class="nav"><a class="logo" href="#main">Lucas Moulding</a><button type="button" class="moto" aria-label="Attiva le animazioni" onclick="try{sessionStorage.setItem('moto',1)}catch(e){}scrollTo(0,0);location.reload()"><svg width="13" height="13" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg><span>Attiva le animazioni</span></button><nav aria-label="Principale"><a href="#prova">Prova la cornice</a><a href="#sezioni">Profili</a><a href="#legno">Lavorazione</a><a href="#condizioni">Condizioni</a></nav><a class="btn" href="#contatti">Chiedi un campione</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#prova">Prova la cornice</a><a href="#sezioni">Profili</a><a href="#legno">Lavorazione</a><a href="#condizioni">Condizioni</a><a href="#contatti">Chiedi un campione</a><a class="tel" href="tel:+390571665039">0571 665039</a></div>
 <main id="main">
 <section class="prova" id="prova"><canvas aria-hidden="true"></canvas>
 <div class="pannello"><h1 data-intro>La cornice si sceglie provandola</h1>

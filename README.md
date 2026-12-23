@@ -33,6 +33,7 @@ Home page per aziende tra 1 e 10 milioni di fatturato: `gvm/`, `lucas-moulding/`
 
 - Foto, testi e dati vengono dai siti attuali. Per Lucas Moulding le sezioni dei nove profili sono ricalcate dai disegni del loro catalogo e le finiture dalle foto dei campioni.
 - Video Mixkit con licenza gratuita a uso commerciale: GVM 4069, 1280, 2186, 2716, 570; Lucas 5197, 772, 39690, 776, 39696; Compositi 39917, 65, 2230; Pettini 39690, 3463, 1960, 2252; Simec 43603, 2250, 4319.
+- Con "riduci movimento" attivo sul dispositivo la pagina è ferma e accanto al logo compare il pulsante "Attiva le animazioni", che vale per quella visita (`MOTO` in `_generatore/grandi/base.py`).
 - Da confermare con le aziende: i listini PDF di GVM (sono del 2010-2014), il minimo d'ordine e le finiture di Lucas Moulding, i partner di Officine Italiana Compositi, gli abbinamenti lavorazione/filtro di Pettini, i dati delle opere di Simec. Il filmato della diga in apertura di Simec è illustrativo e lo dice in pagina.
 
 ## LCM, Mugnaini Agricoltura, CMC, T.C.S. e Lombardini Ferruccio
