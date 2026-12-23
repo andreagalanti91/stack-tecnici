@@ -54,6 +54,6 @@ Tre siti con impaginazione propria, generati da `_generatore/medie/<sito>.py` (i
 Stesso sistema dei tre siti sopra: un generatore per sito in `_generatore/medie/` e il movimento specifico di ogni pagina in `<cartella>/sito.js`.
 
 - Foto e dati vengono dai siti attuali delle aziende, con i testi riscritti.
-- Foto illustrative da Unsplash: il tondino e l'armatura di Triax (`1745909247906-123b53b70e06`, `1768677903496-becc4be07258`), la sabbia di Ortimini (`1534593963832-01c3595183bd`). La scritta "Alluminio" di Ortimini è un'immagine creata per il sito.
+- Foto illustrative da Unsplash: il tondino e l'armatura di Triax (`1745909247906-123b53b70e06`, `1768677903496-becc4be07258`). L'apertura di Ortimini è disegnata in WebGL a partire dalle foto dei loro tre getti (`img/pezzi.webp`) e dalle loro sagome (`img/forma.png`).
 - Video da Mixkit con licenza gratuita a uso commerciale: Triax 4010, Gori 4319, Cosmec 39695, T.M. 2236, Ortimini 2861, Torneria Toscana 2238 e 2252, Elettro.Tec. 2244.
 - Da confermare con le aziende: la norma ISO 9001 di Ortimini (sul loro sito c'è un'edizione vecchia), la partita IVA di Cosmec (non è sul sito attuale), i dati tecnici delle macchine Triax e Cosmec.
