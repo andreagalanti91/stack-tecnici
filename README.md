@@ -66,7 +66,7 @@ Stesso sistema dei tre siti sopra: un generatore per sito in `_generatore/medie/
 - Da confermare con le aziende: la norma ISO 9001 di Ortimini (sul loro sito c'è un'edizione vecchia), la partita IVA di Cosmec (non è sul sito attuale), i dati tecnici delle macchine Triax e Cosmec.
 
 ## Roofy, Unibloc, L.G.M., Casa della Cornice ed Ecos
-Solo la home, con lo stesso sistema: un generatore per sito in `_generatore/medie/` (`cornice.py` scrive `casa-della-cornice/`) e la scena 3D in `<cartella>/sito.js`. `_generatore/medie/fermo.py` contiene l'immagine che sostituisce la scena senza WebGL, senza JavaScript o con "riduci movimento".
+Solo la home, con lo stesso sistema: un generatore per sito in `_generatore/medie/` (`cornice.py` scrive `casa-della-cornice/`) e la scena 3D in `<cartella>/sito.js`. `_generatore/medie/fermo.py` contiene l'immagine che sostituisce la scena senza WebGL, senza JavaScript o con "riduci movimento". In quest'ultimo caso un pulsante permette di accendere le animazioni per quella visita.
 
 - Foto e dati di Roofy, Unibloc e L.G.M. vengono dai loro siti attuali, con i testi riscritti. Le foto di Casa della Cornice erano troppo piccole: quelle d'ambiente sono di Pexels (16641359, 11643074, 16746357, 5137775). Il sito di Ecos è "in costruzione": testi da fonti pubbliche, foto di Pexels (3806781, 6546299, 2967770).
 - Video da Mixkit con licenza gratuita a uso commerciale: Roofy 2716, L.G.M. 4149 e 2861, Casa della Cornice 39690, 772, 39689, 39694. Video da Pexels: Roofy 3196563, Unibloc 15920905 e 5526255, Ecos 3192259, 3195440, 5598972.
