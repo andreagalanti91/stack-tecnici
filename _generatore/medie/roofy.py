@@ -14,7 +14,7 @@ FAQ = [('Posso montarle da solo?','Sì, è il motivo per cui esiste la linea Roo
 GAR = [('10 anni','di garanzia sulle tegole'),('Eurofins','ha verificato la conformità del prodotto'),('Istituto Giordano','ha eseguito le prove di urto e di invecchiamento')]
 
 CSS = """
-:root{--font:'Figtree',Arial,sans-serif;--cielo:#8ecbf2;--mos:#4a1412;--ver:#2f6b3c;--bg:#fff;--ink:#3b100e;--ch:#e6f3fb;--focus:#0b5fae;--err:#a3122a;--gut:clamp(20px,4vw,64px);--max:1480px}
+:root{--menu:var(--ink);--font:'Figtree',Arial,sans-serif;--cielo:#8ecbf2;--mos:#4a1412;--ver:#2f6b3c;--bg:#fff;--ink:#3b100e;--ch:#e6f3fb;--focus:#0b5fae;--err:#a3122a;--gut:clamp(20px,4vw,64px);--max:1480px}
 """ + OSSA + fermo.CSS + """
 h1,h2,h3,.logo,.big{font-family:'Unbounded',Arial,sans-serif;font-weight:600;letter-spacing:-.045em}
 h2{font-size:clamp(33px,4.7vw,78px);line-height:1.04}h3{font-size:clamp(21px,1.9vw,30px);letter-spacing:-.03em}

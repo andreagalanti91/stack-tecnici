@@ -14,7 +14,7 @@ FAQ = [('Vendete al dettaglio?','Lavoriamo all’ingrosso, per mobilifici, faleg
  ('Il rivestimento si stacca con il caldo?','Usiamo colle poliuretaniche, che resistono al calore e all’umidità.')]
 
 CSS = """
-:root{--font:'Epilogue',Arial,sans-serif;--sal:#c9d8c5;--ver:#123524;--bg:#fff;--ink:#123524;--mie:#d79b4a;--focus:#8a3d12;--err:#a3122a;--gut:clamp(20px,5vw,90px);--max:1440px}
+:root{--menu:#fff;--font:'Epilogue',Arial,sans-serif;--sal:#c9d8c5;--ver:#123524;--bg:#fff;--ink:#123524;--mie:#d79b4a;--focus:#8a3d12;--err:#a3122a;--gut:clamp(20px,5vw,90px);--max:1440px}
 """ + OSSA + fermo.CSS + """
 h1,h2,h3{font-weight:600;letter-spacing:-.055em}
 h2{font-size:clamp(38px,5.4vw,92px);line-height:1}h3{font-size:clamp(24px,2.3vw,37px);letter-spacing:-.04em;line-height:1.08}

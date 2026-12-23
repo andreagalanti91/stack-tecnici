@@ -24,12 +24,9 @@
   }
 
   /* Pannello di navigazione su telefono */
-  var menu = d.getElementById('menu'), burger = d.querySelector('[data-menu]'), segno = burger && burger.querySelector('svg'), righe = segno && segno.innerHTML;
+  var menu = d.getElementById('menu'), burger = d.querySelector('[data-menu]');
   function setMenu(open) {
     menu.classList.toggle('open', open); burger.setAttribute('aria-expanded', open);
-    var testa = burger.closest('.nav');
-    if (testa) { testa.classList.toggle('aperta', open); testa.style.color = open && getComputedStyle(testa).getPropertyValue('--sulmenu') ? getComputedStyle(menu).color : ''; }   /* la barra prende il colore del pannello, se no non si vede come chiuderlo */
-    segno.innerHTML = open ? '<path d="M18 6L6 18M6 6L18 18"/>' : righe;
     menu.inert = !open; d.documentElement.style.overflow = open ? 'hidden' : '';
     if (lenis) lenis[open ? 'stop' : 'start']();
     if (open) { var a = menu.querySelector('a'); a && a.focus({ preventScroll: true }); }

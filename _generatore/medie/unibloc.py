@@ -17,7 +17,7 @@ FAQ = [('Fate anche la posa?','Sì, oltre a produrre possiamo occuparci della po
 n0 = lambda t: 'tel:+39' + t.replace(' ','')
 
 CSS = """
-:root{--font:'Albert Sans',Arial,sans-serif;--ros:#d9232b;--cem:#dcd9d2;--bg:#fff;--ink:#17181a;--focus:#1b5fd0;--err:#a3122a;--gut:clamp(20px,3.4vw,54px);--max:1640px}
+:root{--menu:#fff;--font:'Albert Sans',Arial,sans-serif;--ros:#d9232b;--cem:#dcd9d2;--bg:#fff;--ink:#17181a;--focus:#1b5fd0;--err:#a3122a;--gut:clamp(20px,3.4vw,54px);--max:1640px}
 """ + OSSA + fermo.CSS + """
 h1,h2,h3,.logo,.big,.nm{font-family:'Big Shoulders',Impact,sans-serif;font-weight:800;letter-spacing:-.022em}
 h2{font-size:clamp(50px,8.4vw,150px);line-height:.88}h3{font-size:clamp(30px,3.2vw,54px);line-height:.96}

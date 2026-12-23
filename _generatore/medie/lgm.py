@@ -13,7 +13,7 @@ FAQ = [('Che cosa vi serve per un’offerta?','Il disegno dell’anima o del get
  ('Come so a che punto è il mio ordine?','La produzione è seguita da un software in tempo reale: chiamateci e ve lo diciamo.')]
 
 CSS = """
-:root{--font:'Bricolage Grotesque',Arial,sans-serif;--oc:#f0b22e;--mat:#8c4326;--bg:#fff;--ink:#241608;--gri:#e4e6e7;--focus:#0b5fae;--err:#8f1224;--gut:clamp(20px,4.4vw,76px);--max:1500px}
+:root{--menu:var(--ink);--font:'Bricolage Grotesque',Arial,sans-serif;--oc:#f0b22e;--mat:#8c4326;--bg:#fff;--ink:#241608;--gri:#e4e6e7;--focus:#0b5fae;--err:#8f1224;--gut:clamp(20px,4.4vw,76px);--max:1500px}
 body{font-size:18px}
 """ + OSSA + fermo.CSS + """
 h1,h2,h3{font-weight:700;letter-spacing:-.04em}

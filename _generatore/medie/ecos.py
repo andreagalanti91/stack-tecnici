@@ -25,7 +25,7 @@ FAQ = [('Ritirate anche rifiuti pericolosi?','Sì, solidi e liquidi, compresi gl
 def scelta(nome, leg, voci): return f'<fieldset><legend>{leg}</legend><div>' + ''.join(f'<label><input type="radio" name="{nome}" value="{v}"><span>{v}</span></label>' for v in voci) + '</fieldset>'.replace('</fieldset>','</div></fieldset>')
 
 CSS = """
-:root{--font:'Wix Madefor Display',Arial,sans-serif;--blu:#1b57a6;--notte:#0c2a57;--ver:#2b7f3b;--bg:#fff;--ink:#0c2a57;--ch:#e8f1ea;--focus:#f9b808;--err:#a3122a;--gut:clamp(20px,4vw,64px);--max:1480px}
+:root{--menu:#fff;--font:'Wix Madefor Display',Arial,sans-serif;--blu:#1b57a6;--notte:#0c2a57;--ver:#2b7f3b;--bg:#fff;--ink:#0c2a57;--ch:#e8f1ea;--focus:#f9b808;--err:#a3122a;--gut:clamp(20px,4vw,64px);--max:1480px}
 """ + OSSA + fermo.CSS + """
 h1,h2,h3{font-weight:700;letter-spacing:-.045em}
 h2{font-size:clamp(40px,6vw,100px);line-height:.96}h3{font-size:clamp(26px,2.6vw,42px);letter-spacing:-.03em}
