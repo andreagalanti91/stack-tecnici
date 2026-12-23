@@ -89,7 +89,7 @@
   var profilo = [[0, .02], [.3, 0], [.365, .05], [.372, .2], [.372, 1.72], [.35, 1.9], [.24, 2.08], [.152, 2.24], [.14, 2.4], [.14, 2.78], [.158, 2.8], [.158, 2.9], [.12, 2.92]].map(function (q) { return new T.Vector3(q[0], q[1], 0); });
   var gB = new T.LatheGeometry(new T.CatmullRomCurve3(profilo).getPoints(80).map(function (q) { return new T.Vector2(Math.max(0, q.x), q.y); }), 48), vetro = new T.MeshPhysicalMaterial({ color: '#16211a', roughness: .08, clearcoat: 1, clearcoatRoughness: .05, envMapIntensity: 1.5 });
   var gC = new T.CylinderGeometry(.166, .156, .66, 40), capsula = new T.MeshPhysicalMaterial({ color: '#7a1230', roughness: .32, metalness: .35, clearcoat: .5 });
-  var cEt = tela(760, 560), tEt = stampa(cEt), gE = new T.CylinderGeometry(.3755, .3755, .92, 40, 1, true, -1.15, 2.3), mEt = new T.MeshStandardMaterial({ map: tEt, roughness: .75 });
+  var cEt = tela(760, 560), tEt = stampa(cEt), gE = new T.CylinderGeometry(.381, .381, .92, 40, 1, true, -1.15, 2.3), mEt = new T.MeshStandardMaterial({ map: tEt, roughness: .75 });
   function etichetta(t) { var x = cEt.getContext('2d'); x.fillStyle = '#f5f0e6'; x.fillRect(0, 0, 760, 560); x.fillStyle = '#4a1426'; x.textAlign = 'center'; x.font = '800 300px ' + FONT; x.fillText(t.charAt(0).toUpperCase(), 380, 290); adatta(x, t, 600, 130, 700); x.fillText(t, 380, 440); tEt.needsUpdate = true; }
   var bott = [], casse = new T.Group();
   for (var r = 0; r < 2; r++) for (var c = 0; c < 3; c++) { var b = new T.Group(), cap = new T.Mesh(gC, capsula), et = new T.Mesh(gE, mEt); cap.position.y = 2.6; et.position.y = 1.02; b.add(new T.Mesh(gB, vetro), cap, et); b.position.set((c - 1) * .81, .04, -D / 2 + (r - .5) * .81); b.rotation.y = (c - 1) * -.25; casse.add(b); bott.push(b); }
