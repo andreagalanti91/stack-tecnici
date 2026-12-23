@@ -1,6 +1,6 @@
 V='../shared/video/'; S='../shared/stock/'; I='img/'
 SITE=dict(
- slug='falegnameria-pironti', schema='HomeAndConstructionBusiness', name='Falegnameria Pironti', legal_name='Falegnameria Pironti snc', title='Falegnameria Pironti · Mobili e infissi su misura a Monteriggioni',
+ slug='falegnameria-pironti', schema_type='HomeAndConstructionBusiness', name='Falegnameria Pironti', legal_name='Falegnameria Pironti snc', title='Falegnameria Pironti · Mobili e infissi su misura a Monteriggioni',
  description='Falegnameria Pironti, a Monteriggioni dal 1971: mobili, cucine, porte e finestre su misura. Showroom di 420 mq a Le Badesse e preventivi gratuiti a domicilio.',
  phone='0577 318424', email='info@falegnameriapironti.it', street='Via Pietro Nenni 29, Loc. Le Badesse', city='Monteriggioni', cap='53035', address='Via Pietro Nenni 29, Loc. Le Badesse, 53035 Monteriggioni (SI)', piva='00840440523',
  wordmark=('PIRONTI',' falegnameria'), tagline='Monteriggioni, dal 1971',

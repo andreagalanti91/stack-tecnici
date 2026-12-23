@@ -1,6 +1,6 @@
 V='../shared/video/'; S='../shared/stock/'; I='img/'
 SITE=dict(
- slug='spazio-arredo', schema='FurnitureStore', name='Spazio Arredo', legal_name='Spazio Arredo', title='Spazio Arredo · Mobili e consulenza d’interni a Poggibonsi',
+ slug='spazio-arredo', schema_type='FurnitureStore', name='Spazio Arredo', legal_name='Spazio Arredo', title='Spazio Arredo · Mobili e consulenza d’interni a Poggibonsi',
  description='Spazio Arredo a Poggibonsi: cucine, camere, soggiorni, divani e arredi su misura con la consulenza dell’interior designer Andrea Cellesi. Preventivi gratuiti.',
  phone='0577 980714', email='info@spazioarredo.biz', street='Via Pisana 40', city='Poggibonsi', cap='53036', address='Via Pisana 40, 53036 Poggibonsi (SI)', piva='01323290526',
  wordmark=('SPAZIO','ARREDO'), tagline='Interni a Poggibonsi',

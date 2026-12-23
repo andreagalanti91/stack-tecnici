@@ -1,6 +1,6 @@
 V='../shared/video/'; S='../shared/stock/'; I='img/'
 SITE=dict(
- slug='artigianlegno', schema='HomeAndConstructionBusiness', name='Artigianlegno', legal_name='Artigianlegno s.n.c.', title="Artigianlegno · Falegnameria artigianale a Colle di Val d'Elsa",
+ slug='artigianlegno', schema_type='HomeAndConstructionBusiness', name='Artigianlegno', legal_name='Artigianlegno s.n.c.', title="Artigianlegno · Falegnameria artigianale a Colle di Val d'Elsa",
  description="Falegnameria artigianale a Colle di Val d'Elsa da oltre 50 anni: arredi su misura, scale, infissi, porte e restauro di mobili. Preventivi gratuiti.",
  phone='0577 928077', email='angelostancoas@libero.it', street="Pian dell'Olmino", city="Colle di Val d'Elsa", cap='53034', address="Pian dell'Olmino, 53034 Colle di Val d'Elsa (SI)", piva='00744210527',
  wordmark=('ARTIGIAN','LEGNO'), tagline='Falegnameria artigianale',

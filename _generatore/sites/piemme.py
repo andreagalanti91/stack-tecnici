@@ -1,6 +1,6 @@
 V='../shared/video/'; S='../shared/stock/'; I='img/'
 SITE=dict(
- slug='impresa-piemme', schema='GeneralContractor', name='Impresa Edile Piemme', legal_name='Impresa Edile Piemme di Panti Marco & C. s.a.s.', title='Impresa Edile Piemme · Costruzioni e restauri a Poggibonsi',
+ slug='impresa-piemme', schema_type='GeneralContractor', name='Impresa Edile Piemme', legal_name='Impresa Edile Piemme di Panti Marco & C. s.a.s.', title='Impresa Edile Piemme · Costruzioni e restauri a Poggibonsi',
  description='Impresa edile a Poggibonsi: ristrutturazioni, nuove costruzioni, tetti, restauri e cappotti in sughero. Da tre generazioni in Valdelsa. Preventivi gratuiti.',
  phone='335 6285501', email='info@impresaedilepiemme.it', street='Piazza G. La Pira 17', city='Poggibonsi', cap='53036', address='Piazza G. La Pira 17, 53036 Poggibonsi (SI)', piva='01055490526', area='Valdelsa e provincia di Siena',
  wordmark=('PIEMME',' edile'), tagline='Costruzioni e restauri',

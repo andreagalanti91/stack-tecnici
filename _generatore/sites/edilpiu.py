@@ -1,6 +1,6 @@
 V='../shared/video/'; S='../shared/stock/'; I='img/'
 SITE=dict(
- slug='edilpiu', schema='GeneralContractor', name='Edilpiù', legal_name="EDILPIU' di Radi Vera & C. snc", title="Edilpiù · Bioedilizia e ristrutturazioni a Colle di Val d'Elsa",
+ slug='edilpiu', schema_type='GeneralContractor', name='Edilpiù', legal_name="EDILPIU' di Radi Vera & C. snc", title="Edilpiù · Bioedilizia e ristrutturazioni a Colle di Val d'Elsa",
  description="Edilpiù ristruttura e costruisce case in bioedilizia a Colle di Val d'Elsa: poderi, appartamenti ed edifici storici, con materiali naturali e tecniche attuali.",
  phone='0577 921087', email='info@edilpiu-siena.it', street='Piazza Martiri di Montemaggio 21-22-23', city="Colle di Val d'Elsa", cap='53034', address="Piazza Martiri di Montemaggio 21-22-23, 53034 Colle di Val d'Elsa (SI)", piva='00813880523',
  wordmark=('EDIL','PIÙ'), tagline='Costruzioni e ristrutturazioni',

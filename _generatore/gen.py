@@ -351,7 +351,7 @@ def srcset(html_text, root):
 
 
 def jsonld(c):
-    return {"@context": "https://schema.org", "@type": c.get('schema', 'Plumber'), "name": c['legal_name'], "telephone": c['phone'],
+    return {"@context": "https://schema.org", "@type": c.get('schema_type', 'Plumber'), "name": c['legal_name'], "telephone": c['phone'],
             "email": c.get('email') or None, "address": {"@type": "PostalAddress", "streetAddress": c['street'],
             "addressLocality": c['city'], "postalCode": c.get('cap'), "addressRegion": "SI", "addressCountry": "IT"},
             "areaServed": c.get('area', 'Provincia di Siena')}

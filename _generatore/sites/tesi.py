@@ -1,6 +1,6 @@
 V='../shared/video/'; S='../shared/stock/'; I='img/'
 SITE=dict(
- slug='terrecotte-tesi', schema='Store', name='Terrecotte Tesi', legal_name='Terrecotte Tesi', title="Terrecotte Tesi · Ceramiche e cotto artigianale a Colle di Val d'Elsa",
+ slug='terrecotte-tesi', schema_type='Store', name='Terrecotte Tesi', legal_name='Terrecotte Tesi', title="Terrecotte Tesi · Ceramiche e cotto artigianale a Colle di Val d'Elsa",
  description="Dal 1949 Terrecotte Tesi crea a mano vasi e arredi in cotto per il giardino, pentole in ceramica da fuoco e ceramiche decorate. Showroom a Colle di Val d'Elsa.",
  phone='0577 928130', email='info@terrecottetesi.it', street="Pian dell'Olmino 46", city="Colle di Val d'Elsa", cap='53034', address="Pian dell'Olmino 46, 53034 Colle di Val d'Elsa (SI)", piva='00067530527',
  wordmark=('TERRECOTTE',' TESI'), tagline='Ceramica artigianale dal 1949',

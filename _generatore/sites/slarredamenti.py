@@ -1,6 +1,6 @@
 V='../shared/video/'; S='../shared/stock/'; I='img/'
 SITE=dict(
- slug='sl-arredamenti', schema='HomeAndConstructionBusiness', name='SL Arredamenti', legal_name='SL Arredamenti srl', title='SL Arredamenti · Cucine e arredi su misura a Monteriggioni',
+ slug='sl-arredamenti', schema_type='HomeAndConstructionBusiness', name='SL Arredamenti', legal_name='SL Arredamenti srl', title='SL Arredamenti · Cucine e arredi su misura a Monteriggioni',
  description='Dal 1981 SL Arredamenti progetta e produce cucine, armadi e arredi su misura per case, bar, negozi, alberghi e ristoranti. Castellina Scalo, Monteriggioni (Siena).',
  phone='0577 305095', email='info@slarredamenti.com', street="Via dell'Industria 11, Castellina Scalo", city='Monteriggioni', cap='53035', address="Via dell'Industria 11, Castellina Scalo, 53035 Monteriggioni (SI)", piva='00526880521',
  wordmark=('SL',' ARREDAMENTI'), tagline='Su misura dal 1981',
