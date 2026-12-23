@@ -10,7 +10,7 @@ SITE=dict(
  sections=[
   dict(type='hero', eyebrow="Casole d'Elsa · Alta Valdelsa", h1='Impianti termoidraulici <em>certificati</em>.',
        sub="Realizzazione, fornitura e manutenzione di impianti per la casa e la campagna. Da oltre vent'anni, con serietà e una squadra organizzata.",
-       ctas=[('Chiama 339 3822998','tel:+393393822998'),('Le nostre attività','#attivita')], video=V+'welding-closeup.mp4', poster=I+'01.jpg',
+       ctas=[('Chiama 339 3822998','tel:+393393822998'),('Le nostre attività','#attivita')], video=V+'drill-steel-2247.mp4', poster=I+'01.jpg',
        facts=[('20+ anni','nel settore'),('0 €','preventivo dopo il sopralluogo'),('Conformità','rilasciata a fine lavori')]),
   dict(type='statement', id='chi', eyebrow='Chi siamo', h2="Un'esperienza ventennale nel termoidraulico. <span>E l'impegno di rispettare tempi e accordi.</span>",
        img=I+'02.jpg', alt='Accumulo e vasi di espansione in un locale tecnico', caption='Un nostro locale tecnico con accumulo e vasi di espansione.',
@@ -23,7 +23,7 @@ SITE=dict(
   dict(type='split', rev=True, eyebrow='Irrigazione', h2='Il giardino si annaffia da solo.', img=I+'07.jpg', alt='Prato con irrigatori in funzione accanto a un pozzo in pietra',
        lead='Progettiamo e installiamo impianti di irrigazione per giardini e terreni, con scavi e collegamenti al pozzo o alla rete.',
        checks=['Irrigatori a scomparsa','Collegamento a pozzi e cisterne','Scavi con mezzi propri']),
-  dict(type='band', id='clima', eyebrow='Climatizzazione e pompe di calore', h2='Fresco d’estate, caldo d’inverno.', video=V+'air-conditioning-units-49185.mp4', poster=I+'15.jpg',
+  dict(type='band', id='clima', eyebrow='Climatizzazione e pompe di calore', h2='Fresco d’estate, caldo d’inverno.', video=V+'green-valley-4070.mp4', poster=I+'15.jpg',
        p='Pompe di calore, fan coil e impianti canalizzati con bocchette, anche abbinati al riscaldamento a pavimento, alla caldaia a gas o a biomassa e al solare.',
        cards=[('Canalizzati','Bocchette a soffitto, nessuno split a vista.'),('Pompe di calore','Riscaldamento e raffrescamento con una sola macchina.'),('Soluzioni combinate','Caldaia, biomassa e solare insieme.')]),
   dict(type='certs', eyebrow='I nostri valori', h2='Cosa ci chiedono i clienti, e cosa diamo.',
@@ -31,7 +31,7 @@ SITE=dict(
   dict(type='gallery', id='lavori', eyebrow='Galleria', h2='Dai nostri cantieri.',
        items=[(I+'01.jpg','Centrale termica'),(I+'03.jpg','Caldaia in casetta esterna'),(I+'04.jpg','Posa di fosse di trattamento'),(I+'05.jpg','Scavo per tubazioni'),(I+'10.jpg','Accumuli e addolcitore'),(I+'06.jpg','Bagno con scaldasalviette'),(I+'14.jpg','Climatizzazione canalizzata'),(I+'15.jpg','Manutenzione unità esterna')]),
   dict(type='contact', h2='Sopralluogo e preventivo gratuiti.', p='Le operazioni partono sempre da un sopralluogo. A fine lavori rilasciamo la certificazione di conformità.',
-       video=V+'tuscany-vineyards-landscape.mp4', poster=S+'tuscan-farmhouse.jpg',
+       video=V+'hills-sunrise-3128.mp4', poster=S+'hills-sunrise-3128.jpg',
        info=[('Sede',"Via E. Bastianini 14, Loc. Monteguidi, Casole d'Elsa (SI)"),('Telefono','<a href="tel:+393393822998">339 3822998</a>'),('Email','<a href="mailto:rctermoidraulica@gmail.com">rctermoidraulica@gmail.com</a>')],
        options=['Impianto idro-termo-sanitario','Trattamento acqua','Climatizzazione o pompa di calore','Irrigazione','Solare o geotermico','Riparazione','Altro'], placeholder='Casa in campagna con pozzo, vorrei un addolcitore…', submit='Richiedi il sopralluogo'),
  ])

@@ -11,7 +11,7 @@ SITE=dict(
  sections=[
   dict(type='hero_split', eyebrow="Colle di Val d'Elsa · Siena", h1='La giusta <em>differenza</em> di temperatura.',
        sub='Impianti termoidraulici per case e aziende della Valdelsa: riscaldamento, raffrescamento, acqua e gas, progettati e installati da una squadra di tecnici.',
-       ctas=[('Chiama 0577 929054','tel:+390577929054'),('Gli impianti','#servizi')], video=V+'welding-closeup.mp4', poster=S+'yellow-gas-pipe.jpg',
+       ctas=[('Chiama 0577 929054','tel:+390577929054'),('Gli impianti','#servizi')], video=V+'embers-2709.mp4', poster=S+'embers-2709.jpg',
        badge=('Lun–Ven','8:00–18:00 in sede'), facts=[('Srl','struttura e continuità'),('Valdelsa','e provincia di Siena'),('Su misura','per case e aziende')]),
   dict(type='tiles', id='servizi', h2='Impianti termoidraulici completi.', lead='Dal progetto alla manutenzione, con un unico referente.',
        items=[dict(tag='Riscaldamento',h3='Caldaie e radiatori',p='Generatori ad alta efficienza e distribuzione del calore in ogni stanza.',img=S+'radiator-panel.jpg'),
@@ -20,10 +20,10 @@ SITE=dict(
               dict(tag='Gas',h3='Impianti e tubazioni gas',p='Reti gas sicure e a norma.',img=S+'yellow-gas-pipe.jpg')]),
   dict(type='metric', id='deltat', num='ΔT', unit='', eyebrow='Perché ci chiamiamo così', h2='Ogni impianto termico lavora su una differenza di temperatura.',
        p='Il ΔT tra mandata e ritorno dice quanto bene un impianto scambia calore. Progettarlo con cura significa più comfort e meno consumi: è il punto da cui partiamo in ogni lavoro.'),
-  dict(type='band', eyebrow='In cantiere', h2='Saldature pulite, impianti ordinati.', video=V+'plumber-checking-installations.mp4', poster=S+'pipe-wrenches.jpg',
+  dict(type='band', eyebrow='In cantiere', h2='Saldature pulite, impianti ordinati.', video=V+'drill-steel-2247.mp4', poster=S+'drill-steel-2247.jpg',
        p='Ogni impianto viene montato con cura e controllato prima della consegna, così funziona bene dal primo giorno.'),
   dict(type='steps', id='metodo', eyebrow='Come lavoriamo', items=[('Sopralluogo','Rileviamo spazi, consumi ed esigenze.'),('Progetto','Dimensioniamo l’impianto e ti diamo un preventivo chiaro.'),('Installazione','Montaggio e collaudo da parte dei nostri tecnici.'),('Assistenza','Manutenzione e interventi nel tempo.')]),
-  dict(type='contact', h2='Parliamo del tuo impianto.', p='Siamo in sede dal lunedì al venerdì, dalle 8 alle 18.', video=V+'sun-over-tuscan-vineyards.mp4', poster=S+'tuscan-farmhouse.jpg',
+  dict(type='contact', h2='Parliamo del tuo impianto.', p='Siamo in sede dal lunedì al venerdì, dalle 8 alle 18.', video=V+'hills-sunrise-3128.mp4', poster=S+'hills-sunrise-3128.jpg',
        info=[('Sede',"Loc. Pian dell'Olmino 76, Colle di Val d'Elsa (SI)"),('Telefono e fax','<a href="tel:+390577929054">0577 929054</a>'),('Email','<a href="mailto:info@deltatsrl.com">info@deltatsrl.com</a>'),('Orari','Lunedì–venerdì, 8:00–18:00')],
        options=['Riscaldamento','Pompa di calore','Idrosanitario','Gas','Manutenzione','Altro'], placeholder='Capannone a Colle, impianto di riscaldamento da rifare…', submit='Chiedi il preventivo'),
  ])

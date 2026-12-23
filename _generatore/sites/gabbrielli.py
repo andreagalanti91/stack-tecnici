@@ -10,7 +10,7 @@ SITE=dict(
  sections=[
   dict(type='hero', eyebrow='Province di Firenze e Siena', h1='Cinquant’anni di impianti <em>fatti a regola d’arte</em>.',
        sub='Progettiamo, installiamo e manteniamo impianti per case, negozi e aziende: dall’acqua al riscaldamento, dall’antincendio alle energie rinnovabili.',
-       ctas=[('Sopralluogo e preventivo gratuiti','#contatti'),('Scopri gli impianti','#impianti')], video=V+'plumber-checking-installations.mp4', poster=I+'03.jpg',
+       ctas=[('Sopralluogo e preventivo gratuiti','#contatti'),('Scopri gli impianti','#impianti')], video=V+'blueprints-1439.mp4', poster=I+'03.jpg',
        facts=[('50+ anni','di attività'),('11 tipi','di impianto'),('0 €','sopralluogo e preventivo')]),
   dict(type='statement', id='azienda', eyebrow="L'azienda", h2='Un punto di riferimento tra Chianti e Valdelsa. <span>Per impianti civili, commerciali e industriali.</span>',
        img=I+'03.jpg', alt='Il personale di Gabbrielli e Poggi con i furgoni aziendali', caption='La nostra squadra e i nostri mezzi.',
@@ -32,7 +32,7 @@ SITE=dict(
        items=['Impianti idrosanitari','Impianti di riscaldamento','Trattamento acque','Trattamento aria','Impianti di irrigazione','Antincendio','Condizionamento','Impianti solari','Impianti geotermici','Biomassa','Vendita stufe a pellet','Impianti gas']),
   dict(type='steps', eyebrow='Come lavoriamo', items=[('Sopralluogo','Gratuito, per capire esigenze e spazi.'),('Progetto','La soluzione più adatta, con un preventivo chiaro.'),('Installazione','Squadra interna e materiali certificati.'),('Manutenzione','Assistenza nel tempo, anche dopo la consegna.')]),
   dict(type='contact', h2='Sopralluoghi e preventivi gratuiti.', p='Raccontaci cosa ti serve: ti ricontattiamo per fissare un sopralluogo senza impegno.',
-       video=V+'tuscany-vineyards-landscape.mp4', poster=S+'tuscan-farmhouse.jpg',
+       video=V+'green-valley-4070.mp4', poster=S+'green-valley-4070.jpg',
        info=[('Sede','Via della Libertà 21, Tavarnelle Val di Pesa (FI)'),('Telefono','<a href="tel:+390558077293">055 807 7293</a>'),('Email','<a href="mailto:info@termoidraulicatoscana.com">info@termoidraulicatoscana.com</a>')],
        options=['Idrosanitario','Riscaldamento','Condizionamento','Pellet e biomassa','Solare o geotermico','Antincendio','Irrigazione','Altro'], placeholder='Casale in Chianti, vorrei passare al pellet…', submit='Richiedi il sopralluogo'),
  ])

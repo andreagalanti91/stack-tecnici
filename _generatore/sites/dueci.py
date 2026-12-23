@@ -26,7 +26,7 @@ SITE=dict(
   dict(type='chips', eyebrow='Tutte le installazioni', h2='Cosa possiamo fare per te.',
        items=['Caldaie e generatori di calore','Pompe di calore','Solare termico','Riscaldamento','Climatizzazione estiva','Trattamento aria','Idrosanitario','Ristrutturazione chiavi in mano','Impianti gas','Irrigazione','Manutenzione e adeguamenti']),
   dict(type='contact', h2='Richiedi online il nostro intervento.', p='Lasciaci i tuoi dati: ti richiamiamo per un sopralluogo o un preventivo senza impegno.',
-       video=V+'tuscany-vineyards-landscape.mp4', poster=S+'tuscan-farmhouse.jpg',
+       video=V+'hills-sunrise-3128.mp4', poster=S+'hills-sunrise-3128.jpg',
        info=[('Sede legale','Via dei Ciliegi 62, Sovicille (SI)'),('Officina e magazzino','Via Toscana 13, Zona Artigianale La Macchia, Sovicille (SI)'),('Telefono','<a href="tel:+393478724039">347 8724039</a>')],
        options=['Caldaia o pompa di calore','Climatizzazione','Bagno o cucina','Ristrutturazione','Gas','Irrigazione','Altro'], placeholder='Vorrei sostituire la caldaia con una pompa di calore…', submit='Richiedi il sopralluogo'),
  ])

@@ -16,7 +16,7 @@ Un sito per azienda, ognuno nella sua cartella. Pronto per GitHub Pages: carica 
 | dueci/ | DUECI Termoidraulica |
 | puntillo/ | Puntillo Termoidraulica |
 
-`shared/` contiene video (Mixkit, licenza gratuita) e foto stock (Unsplash) usati da più siti. Le foto in `<cartella>/img/` vengono dai siti attuali delle aziende.
+`shared/` contiene video (Mixkit, solo clip con "Mixkit Stock Video Free License", valida per uso commerciale: la "Restricted License" è solo per uso personale, quindi va controllata la pagina di ogni clip) e foto stock (Unsplash) usati da più siti. Le foto in `<cartella>/img/` vengono dai siti attuali delle aziende.
 
 ## Prima di mandarli online davvero
 - Ogni pagina ha `noindex`: Google non la indicizza finché è una proposta. Toglilo quando il cliente firma e il sito va sul suo dominio.
