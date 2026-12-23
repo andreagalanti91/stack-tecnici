@@ -2,8 +2,8 @@
 Direzione: l'azzurro della campana del marchio a tutto campo, titoli tondi e pesanti come pezzi imbutiti, foto dei pezzi veri scontornate dal bianco.
 Momento forte: una pressa in 3D con stampo progressivo; ogni colpo forma il pezzo, anche il titolo sente l'urto."""
 from comune import *
-import moto
-CSS = OSSA + moto.CSS + """
+from fermo import JS
+CSS = OSSA + """
 :root{--cielo:#3fb0ee;--bg:#fff;--ink:#05202f;--soft:#3f5a69;--notte:#07293f;--velo:#e3f1fa;--focus:#05202f;--err:#a3190f;--gut:clamp(20px,4vw,64px);--max:1440px;--font:"Figtree",system-ui,sans-serif}
 h1,h2,h3{font-family:"Unbounded",var(--font);font-weight:700;letter-spacing:-.045em}
 h2{font-size:clamp(30px,4.3vw,72px);line-height:1.04}
@@ -72,7 +72,7 @@ html = head(title='Lombardini Ferruccio, stampi e stampaggio a Poggibonsi', desc
  fonts='family=Figtree:wght@400;500;600;700&family=Unbounded:wght@600;700;800', css=CSS, faq=FAQ, js=['../shared/js/three-siti.min.js','../shared/js/scene3d.js','sito.js'],
  ld={'@type':'Organization','name':'Lombardini Ferruccio Srl','telephone':'+39 0577 980239','email':'produzione@meccanicalombardini.it','vatID':'00655840528','foundingDate':'1968','address':{'@type':'PostalAddress','streetAddress':'Via Marche','postalCode':'53036','addressLocality':'Poggibonsi','addressRegion':'SI','addressCountry':'IT'}}) + f"""<body>
 <a class="skip" href="#main">Vai al contenuto</a>
-{moto.HTML}
+{JS}
 {nav([('#stampi','Stampi'),('#pezzi','Pezzi'),('#presse','Presse'),('#storia','Storia')],'Chiedete un preventivo','0577 980239','<img class="a" src="img/campana.png" width="292" height="360" alt=""><img class="b" src="img/campana-blu.png" width="292" height="360" alt=""><span>Lombardini<br>Ferruccio</span>')}
 <main id="main">
 <section class="hero"><img class="ferma" src="img/pressa.jpg" width="2000" height="1500" alt="Una pressa di Lombardini Ferruccio con il robot di carico"><canvas data-pressa aria-hidden="true"></canvas>

@@ -3,26 +3,8 @@
    "riduci movimento", le pagine restano complete e leggibili. */
 (function () {
   'use strict';
-  var d = document, RM = '(prefers-reduced-motion: reduce)', reduce = matchMedia(RM).matches, acceso;
+  var d = document, reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;   /* la risposta passa da moto.js */
 
-  /* Chi ha "riduci movimento" sul dispositivo vede la pagina ferma, ma può accendere le animazioni per quella visita.
-     Il pulsante sta nella barra in alto. Le pagine che ne hanno già uno proprio (.moto) non vengono toccate. */
-  try { acceso = sessionStorage.getItem('moto'); } catch (e) { /* memoria del browser non disponibile */ }
-  if (reduce && !d.querySelector('.moto')) {
-    if (acceso) {
-      var vero = matchMedia.bind(window); reduce = false;
-      window.matchMedia = function (q) { return q === RM ? vero('not all') : vero(q); };
-      d.querySelectorAll('style').forEach(function (e) { e.textContent = e.textContent.replace(/\(prefers-reduced-motion:\s*reduce\)/g, 'not all').replace(/\(prefers-reduced-motion:\s*no-preference\)/g, '(min-width:0)'); });
-    } else {
-      var logo = d.querySelector('.nav .logo'), b = d.createElement('button'), en = d.documentElement.lang === 'en', st = d.createElement('style');
-      st.textContent = '.moto{display:inline-flex;align-items:center;gap:9px;flex:none;min-height:44px;padding:0 18px 0 15px;margin-left:8px;border:0;border-radius:22px;background:color-mix(in srgb,currentColor 14%,transparent);color:inherit;font:600 16px/1 var(--font,inherit);white-space:nowrap;cursor:pointer}' +
-        '@media (max-width:1279px){.moto{width:44px;padding:0;justify-content:center}.moto span{display:none}}.nav.aperta .moto{visibility:hidden}';
-      b.type = 'button'; b.className = 'moto'; b.title = en ? 'Turn on animations' : 'Attiva le animazioni'; b.setAttribute('aria-label', b.title);
-      b.innerHTML = '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg><span>' + b.title + '</span>';
-      b.addEventListener('click', function () { try { sessionStorage.setItem('moto', 1); } catch (e) { return; } scrollTo(0, 0); location.reload(); });
-      if (logo) { d.head.appendChild(st); logo.after(b); }
-    }
-  }
   var $ = function (s, r) { return Array.prototype.slice.call((r || d).querySelectorAll(s)); };
   var T = Object.assign({ pause: 'Ferma il video', play: 'Riproduci il video', required: 'Compilate questo campo.', email: 'Controllate l’indirizzo email: manca qualcosa.', sent: 'Abbiamo preparato la richiesta nel vostro programma di posta. Premete Invia da lì. Se non si apre nulla, scrivete a ' }, window.SITE_TEXT || {});
   var lenis = null, hasGsap = !!(window.gsap && window.ScrollTrigger);

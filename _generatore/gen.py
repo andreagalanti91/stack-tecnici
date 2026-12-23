@@ -280,7 +280,8 @@ def page(c):
 <style>
 {BASE_CSS.replace('/*TOKENS*/', tokens(t))}
 {t.get('extra_css','')}
-{MOTION_CSS + chr(10) if c.get('motion') else ''}</style>{MOTION_HEAD if c.get('motion') else ''}
+{MOTION_CSS + chr(10) if c.get('motion') else ''}</style>
+<script src="../shared/js/moto.js"></script>{MOTION_HEAD if c.get('motion') else ''}
 </head>
 <body>
 <header class="nav"><div class="wrap">

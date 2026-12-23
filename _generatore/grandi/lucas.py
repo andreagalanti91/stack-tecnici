@@ -103,7 +103,6 @@ footer{padding:30px 0;font-size:15.5px;background:#16211F;color:#DCE3E1;border-t
 .legno figure:nth-child(n){grid-column:1/-1}
 .sezioni{gap:44px 30px}
 }
-@media (max-width:1140px){.calmo .nav nav a:first-child{display:none}}
 """
 
 prof = ''.join(f'<button type="button" data-profilo aria-pressed="{"true" if i == 0 else "false"}" aria-label="{p["nome"]}, {p["mis"]} mm" title="{p["nome"]}">{sez(p)}</button>' for i, p in enumerate(PROFILI))

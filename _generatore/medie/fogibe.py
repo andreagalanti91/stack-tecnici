@@ -3,7 +3,7 @@ Direzione: il grigio lavanda dello studio in cui sono fotografate le loro scatol
 Momento forte: la scatola si monta da sola e chi visita ci stampa sopra il nome della cantina. Poi si apre, escono le bottiglie, torna un foglio.
 Foto: sito attuale di FO.GI.BE. Video Mixkit, licenza gratuita commerciale: 22734, 22744."""
 from comune import *
-import calmo
+from fermo import JS
 CSS = OSSA + """
 :root{--bg:#c6cad8;--ink:#2b0f1a;--soft:#4c3c4a;--vino:#7a1230;--cart:#c99a63;--focus:#7a1230;--err:#8f0f1f;--gut:clamp(18px,3vw,52px);--max:1640px;--font:"Sofia Sans",system-ui,sans-serif;--str:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif}
 body{font-size:18px}
@@ -75,8 +75,10 @@ FAQ = [('Fate anche scatole che non sono per il vino?','Sì. Facciamo scatole in
  ('Potete stampare il nostro marchio?','Sì. Mandateci il logo o la grafica che usate oggi e prepariamo la stampa.'),
  ('Il cartone è riciclato?','Usiamo materiali riciclabili e riciclati, e gli scarti di produzione tornano al recupero.')]
 html = head(title='FO.GI.BE., scatole da vino e imballaggi in cartone a Certaldo', desc='Scatolificio a Certaldo dal 1964. Scatole in cartone ondulato su misura, specializzati nel vino: wrap around, fondo a scatto, fustellate, bag in box. Consegna anche in 24 ore.', theme='#7a1230', letter='F',
- fonts='family=Sofia+Sans+Extra+Condensed:wght@500;700;800&family=Sofia+Sans:wght@400..700', css=CSS + calmo.CSS, faq=FAQ, js=['../shared/js/three-scelto.min.js','../shared/js/palco.js','sito.js'],
- ld={'@type':'LocalBusiness','name':'FO.GI.BE. Srl','telephone':'+39 0571 650017','email':'ariella@fogibe.it','vatID':'03099600482','address':{'@type':'PostalAddress','streetAddress':'Via delle Città 75','postalCode':'50052','addressLocality':'Certaldo','addressRegion':'FI','addressCountry':'IT'}}) + f"""<body>{calmo.INIZIO}
+ fonts='family=Sofia+Sans+Extra+Condensed:wght@500;700;800&family=Sofia+Sans:wght@400..700', css=CSS + """/* sul telefono il testo sopra i video lascia posto al pulsante pausa */
+@media (max-width:960px){.film .tx p{padding-right:64px}}
+""", faq=FAQ, js=['../shared/js/three-scelto.min.js','../shared/js/palco.js','sito.js'],
+ ld={'@type':'LocalBusiness','name':'FO.GI.BE. Srl','telephone':'+39 0571 650017','email':'ariella@fogibe.it','vatID':'03099600482','address':{'@type':'PostalAddress','streetAddress':'Via delle Città 75','postalCode':'50052','addressLocality':'Certaldo','addressRegion':'FI','addressCountry':'IT'}}) + f"""<body>{JS}
 <a class="skip" href="#main">Vai al contenuto</a>
 {nav([('#formati','Formati'),('#lavori','Scatole'),('#consegna','Consegna'),('#storia','Storia')],'Chiedete un preventivo','0571 650017','FO.GI.BE.')}
 <main id="main">

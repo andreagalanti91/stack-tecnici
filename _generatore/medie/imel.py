@@ -3,7 +3,7 @@ Direzione: il verde lime e il blu del loro marchio; una casa in sezione con i bo
 Momento forte: gli impianti si disegnano dentro i muri uno alla volta, poi viene sera e la casa si accende.
 Foto: sito attuale di IM.EL. Video Mixkit, licenza gratuita commerciale: 4880, 10342, 1437, 3891."""
 from comune import *
-import calmo
+from fermo import JS
 CSS = OSSA + """
 :root{--bg:#f7f9ef;--ink:#142646;--soft:#4a5975;--lime:#d5e39c;--blu:#1f56a0;--focus:#1f56a0;--err:#b3190c;--gut:clamp(20px,3.4vw,60px);--max:1560px;--font:"Parkinsans",system-ui,sans-serif}
 body{font-size:17.5px}
@@ -59,8 +59,10 @@ FAQ = [('Lavorate per i privati o per le aziende?','Per entrambi, e anche per gl
  ('Potete seguire un appalto pubblico?','Sì. Abbiamo l’attestazione SOA per le categorie OS28, classifica I, e OS30, classifica II.'),
  ('Potete fare insieme elettrico e idraulico?','Sì, ed è il modo in cui lavoriamo meglio: le squadre sono della stessa azienda e si coordinano in cantiere.')]
 html = head(title='IM.EL., impianti elettrici, idraulici e climatizzazione a Barberino Tavarnelle', desc='Impianti elettrici, termoidraulici, climatizzazione e impianti speciali per case, aziende ed enti pubblici. Dal 1980 tra Firenze e Siena. Reperibilità 24 ore su 24. SOA, ISO 9001, F-Gas.', theme='#1f56a0', letter='I',
- fonts='family=Parkinsans:wght@400..700', css=CSS + calmo.CSS, faq=FAQ, js=['../shared/js/three-scelto.min.js','../shared/js/palco.js','sito.js'],
- ld={'@type':'Electrician','name':'IM.EL. Srl','telephone':'+39 055 8078567','email':'info@imel-srl.it','vatID':'00520330523','foundingDate':'1980','openingHours':'Mo-Fr 08:00-18:30','address':{'@type':'PostalAddress','streetAddress':'Via Pisana 84','postalCode':'50028','addressLocality':'Barberino Tavarnelle','addressRegion':'FI','addressCountry':'IT'}}) + f"""<body>{calmo.INIZIO}
+ fonts='family=Parkinsans:wght@400..700', css=CSS + """/* sul telefono il testo sopra i video lascia posto al pulsante pausa */
+@media (max-width:960px){.film .tx p{padding-right:64px}}
+""", faq=FAQ, js=['../shared/js/three-scelto.min.js','../shared/js/palco.js','sito.js'],
+ ld={'@type':'Electrician','name':'IM.EL. Srl','telephone':'+39 055 8078567','email':'info@imel-srl.it','vatID':'00520330523','foundingDate':'1980','openingHours':'Mo-Fr 08:00-18:30','address':{'@type':'PostalAddress','streetAddress':'Via Pisana 84','postalCode':'50028','addressLocality':'Barberino Tavarnelle','addressRegion':'FI','addressCountry':'IT'}}) + f"""<body>{JS}
 <a class="skip" href="#main">Vai al contenuto</a>
 {nav([('#lavori','Lavori'),('#impianti','Impianti'),('#azienda','Azienda')],'Chiedete un sopralluogo','055 8078567','IM.EL.')}
 <main id="main">

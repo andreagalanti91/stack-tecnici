@@ -74,6 +74,8 @@ dialog[open]{animation:dlg .24s cubic-bezier(.2,.8,.2,1)}
 .nav .btn{min-height:44px;padding:0 20px}
 .burger{width:44px;height:44px;place-items:center}
 @media (hover:hover) and (pointer:fine){.nav nav a:hover,footer a:hover,.logo:hover{text-decoration:underline;text-underline-offset:5px}}
+.nav.aperta{--sulmenu:1;background:none!important;box-shadow:none!important}
+.nav.aperta .logo{color:inherit}
 #menu{padding:110px var(--gut) 40px}
 #menu a{display:block;font-size:36px;text-decoration:none;padding:10px 0}
 #menu .tel{font-size:22px;margin-top:30px}
@@ -125,14 +127,12 @@ footer{background:#0d1a33;color:#b5c1d8;padding:32px 0;font-size:15px}
 @media (max-width:960px){.hero.viva{height:620svh}.hero.viva .passo{width:100%;padding:0 var(--gut);top:auto;bottom:24px;transform:none}.passo h1{font-size:clamp(38px,11vw,78px)}.passo p{font-size:16.5px;margin-top:12px}.vai{margin-top:18px;gap:6px}.vai button{min-height:44px;font-size:15px;padding:0 12px 0 10px;gap:8px}.passo:first-child .btn,.hero.viva .passo:first-of-type .btn{display:none}
 .lav figure:nth-child(n){grid-column:span 6}.lav figure:nth-child(1),.lav figure:nth-child(7){grid-column:1/-1}.lav figure:nth-child(n)>div{aspect-ratio:4/3;height:auto}.film .vid{height:80svh}.ser .r,.duo,.chi .g{grid-template-columns:minmax(0,1fr)}.duo .vid{height:56vw}.cert{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.lav figure:nth-child(n){grid-column:1/-1}}
-
-.moto{display:none;position:fixed;z-index:45;left:50%;bottom:22px;transform:translateX(-50%);align-items:center;gap:12px;min-height:54px;padding:0 26px;border:0;border-radius:27px;background:#fff;color:#111;box-shadow:0 0 0 2px #111;font-family:inherit;font-weight:600;font-size:17px;line-height:1;white-space:nowrap;cursor:pointer}.calmo .moto{display:inline-flex}
 /* sul telefono il testo sopra i video lascia posto al pulsante pausa */
 @media (max-width:960px){.film .tx p{padding-right:64px}}
 </style>
+<script src="../shared/js/moto.js" data-3d></script>
 </head>
-<body><script>(function(){var h=document.documentElement,q='(prefers-reduced-motion: reduce)',mm=matchMedia.bind(window),si;h.classList.add('js');if(!mm(q).matches)return;try{si=sessionStorage.getItem('moto')}catch(e){}
-if(!si){h.classList.add('calmo');return}document.querySelectorAll('style').forEach(function(s){s.textContent=s.textContent.replace('(prefers-reduced-motion:reduce)','not all')});window.matchMedia=function(s){return s===q?mm('not all'):mm(s)}})()</script><button type="button" class="moto" onclick="try{sessionStorage.setItem('moto',1)}catch(e){}location.reload()"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg>Attiva le animazioni</button>
+<body><script>document.documentElement.classList.add('js')</script>
 <a class="skip" href="#main">Vai al contenuto</a>
 <header class="nav"><a class="logo" href="#main">IM.EL.</a><nav aria-label="Principale"><a href="#lavori">Lavori</a><a href="#impianti">Impianti</a><a href="#azienda">Azienda</a></nav><a class="btn" href="#contatti">Chiedete un sopralluogo</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#lavori">Lavori</a><a href="#impianti">Impianti</a><a href="#azienda">Azienda</a><a href="#contatti">Chiedete un sopralluogo</a><a class="tel" href="tel:+390558078567">055 8078567</a></div>
 <main id="main">
