@@ -5,7 +5,7 @@ SITE=dict(
  phone='0577 930158', email='info@omvmoulds.com', street='Loc. Belvedere, ingresso 2', city="Colle di Val d'Elsa", cap='53034', address="Loc. Belvedere, ingresso 2, 53034 Colle di Val d'Elsa (SI)", piva='00046350526',
  wordmark=('O.M.V.',' stampi'), tagline="Stampi per l'industria del vetro",
  nav=[('azienda','Azienda'),('settori','Settori'),('progetto','Progettazione'),('officina','Officina'),('lavori','Lavori'),('storia','Storia')], nav_cta='Richiedi uno stampo',
- theme=dict(display='Barlow', fonts=[('Barlow','600;800'),('Inter','400;500;600')], radius='10px',
+ theme=dict(extra_css='@media (prefers-color-scheme:dark){.ctabar .cb-write{color:#10151c}}@media (min-width:861px){.hero::after{background:linear-gradient(90deg,rgba(8,12,18,.86) 0%,rgba(8,12,18,.6) 50%,rgba(8,12,18,.2) 100%)}}@media (max-width:860px){.hero::after{background:rgba(8,12,18,.62)}}', display='Barlow', fonts=[('Barlow','600;800'),('Inter','400;500;600')], radius='10px',
    light=dict(c1='#24506b',c2='#b8480f',c3='#ffb27a',deep='#18242d'), dark=dict(c1='#8fc3e0',c2='#c4531a',c3='#ffb27a',deep='#141d24')),
  sections=[
   dict(type='hero', eyebrow="Colle di Val d'Elsa · dal 1953", h1='Lo stampo prima <em>del vetro</em>.',
@@ -23,7 +23,7 @@ SITE=dict(
   dict(type='split', id='progetto', eyebrow='Progettazione', h2='Vedi il pezzo prima di fonderlo.', img=I+'sezione.jpg', alt='Sezione tridimensionale di uno stampo al CAD',
        lead='Studiamo forma, parison e materiali con software 2D e 3D. Ricevi il rendering e, se serve, un prototipo in plexiglass da tenere in mano.',
        checks=['Rendering di ogni progetto','Prototipi in plexiglass','Reverse engineering con tastatori Renishaw','Strategie per risparmiare tempo e risorse in produzione']),
-  dict(type='band', id='officina', eyebrow='Officina', h2="Ghisa, acciaio, bronzo.", video=V+'welding-closeup.mp4', poster=I+'fresa.jpg',
+  dict(type='band', id='officina', eyebrow='Officina', h2="Ghisa, acciaio, bronzo.", video=V+'industrial-machine-spinning.mp4', poster=I+'fresa.jpg',
        p='Lo stampo nasce, si consuma e torna in produzione qui. Riportiamo il metallo dove serve e lo prepariamo alla prossima campagna.',
        cards=[('Metallizzazione','Al plasma, a TIG e con pistole spray, su stampi, maschi e collarini.'),('Ricondizionamento','Ripristino degli stampi dopo la produzione.'),('Controllo e lucidatura','Verifica finale delle misure e finitura delle superfici.')]),
   dict(type='gallery', id='lavori', eyebrow='Lavori', h2='Dalla nostra officina.',

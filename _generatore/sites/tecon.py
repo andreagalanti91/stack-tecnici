@@ -5,7 +5,7 @@ SITE=dict(
  phone='0577 978036', email='tecon@tecon.it', street='Via di Scarna 20, Z.I. Belvedere, ingresso 5', city="Colle di Val d'Elsa", cap='53034', address="Via di Scarna 20, Z.I. Belvedere ingr. 5, 53034 Colle di Val d'Elsa (SI)", piva='00954060521',
  wordmark=('TECON',' lame'), tagline='Le originali lame italiane',
  nav=[('azienda','Azienda'),('prodotti','Prodotti'),('star','Tecon Star'),('scarn','Scarn 01'),('originali','Originali')], nav_cta='Chiedi un preventivo',
- theme=dict(display='Saira', fonts=[('Saira','600;800'),('Inter','400;500;600')], radius='8px',
+ theme=dict(extra_css='@media (prefers-color-scheme:dark){.ctabar .cb-write{color:#10151c}}@media (min-width:861px){.hero::after{background:linear-gradient(90deg,rgba(8,12,18,.86) 0%,rgba(8,12,18,.6) 50%,rgba(8,12,18,.2) 100%)}}@media (max-width:860px){.hero::after{background:rgba(8,12,18,.62)}}', display='Saira', fonts=[('Saira','600;800'),('Inter','400;500;600')], radius='8px',
    light=dict(c1='#1f2937',c2='#d10a14',c3='#ff9b9f',deep='#1b1f27'), dark=dict(c1='#dfe5ee',c2='#d81620',c3='#ff9b9f',deep='#151921')),
  sections=[
   dict(type='hero', eyebrow='Calzatura · Pelletteria · Arredamento', h1='Il filo che <em>scarnisce</em> la pelle.',
@@ -26,6 +26,9 @@ SITE=dict(
   dict(type='split', rev=True, id='scarn', eyebrow='Scarnitrice Tecon Scarn 01', h2='La macchina, firmata da chi fa le lame.', img=I+'scarn_v.jpg', alt='Scarnitrice Tecon Scarn 01',
        lead='Scarnitura precisa, comandi semplici e un sistema che raccoglie polveri e scarti. Chiedici una dimostrazione gratuita.',
        checks=['Larghezza di scarnitura fino a 50 mm','Angolo da 0° a -20°','Estrazione delle polveri e separazione degli scarti','Versione in alluminio 0E1AL per i mercati extra UE']),
+  dict(type='band', eyebrow='Efficienza e qualità', h2='Acciaio tedesco, mani toscane.', video=V+'industrial-machine-spinning.mp4', poster=I+'officina.jpg',
+       p='Scegliamo il materiale, misuriamo ogni fase e proviamo il risultato. Una lama ben bilanciata si monta prima e lavora meglio.',
+       cards=[('Durezza','Acciai da utensili di prima qualità.'),('Tolleranze','Controllo su tutte le lame dopo la rettifica.'),('Bilanciamento','Rotazione regolare e scarnitura pulita.')]),
   dict(type='chips', eyebrow='Catalogo', h2='Tutto per scarnire e spaccare.',
        items=['Lame Tecon Star','Lame Tecon','Lame frastagliate','Lame a scodella','Lame spaccapelle','Lame taglio carta','Mole per scarnitrice','Mole per spaccapelle','Mole Borazon','Rulli in pietra 34 e 50 mm','Rulli in gomma e Vulkollan','Rulli in acciaio','Piedini da 20 a 50 mm','Bastoncini levafilo','Lavorazioni meccaniche conto terzi']),
   dict(type='cards', id='originali', eyebrow='Attenzione alle copie', h2='Se costa troppo poco, forse non è Tecon.',

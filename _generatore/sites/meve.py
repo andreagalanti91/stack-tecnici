@@ -5,7 +5,7 @@ SITE=dict(
  phone='0577 920197', email='info@me-ve.com', street='Via Gramsci 101B', city="Colle di Val d'Elsa", cap='53034', address="Via Gramsci 101B, 53034 Colle di Val d'Elsa (SI)", piva='00096780523',
  wordmark=('ME.VE.',' meccanica vetraria'), tagline="Colle di Val d'Elsa, dal 1972",
  nav=[('chi','Chi siamo'),('stampi','Stampi'),('cristalli','Cristalli'),('freddo','Riporto a freddo'),('catalogo','Catalogo')], nav_cta='Chiedi il catalogo',
- theme=dict(display='Sora', fonts=[('Sora','600;800'),('Inter','400;500;600')], radius='16px',
+ theme=dict(extra_css='@media (prefers-color-scheme:dark){.ctabar .cb-write{color:#10151c}}', display='Sora', fonts=[('Sora','600;800'),('Inter','400;500;600')], radius='16px',
    light=dict(c1='#3a4a4a',c2='#c93217',c3='#ffb59f',deep='#2b2320'), dark=dict(c1='#c2d3d1',c2='#d0391d',c3='#ffb59f',deep='#221b18')),
  sections=[
   dict(type='hero_split', eyebrow="Colle di Val d'Elsa, la città del cristallo", h1='Costruiamo lo stampo. <em>E il cristallo.</em>',
@@ -21,7 +21,7 @@ SITE=dict(
               dict(tag='Iniezione',h3='Statue, coppe, stemmi',p='Per macchine con iniezione dal basso.',img=I+'cad2.jpg'),
               dict(tag='Centrifuga',h3='Centrotavola e vassoi',p='Per centrifughe singole o a giostra.',img=I+'texture.jpg')]),
   dict(type='steps', eyebrow='Dal disegno al pezzo', items=[('Studio','Partiamo da uno schizzo, da un disegno tecnico o da un oggetto da rilevare.'),('Campione','Plexiglass, lexan, legno o prototipazione rapida per vedere la forma.'),('Stampo','Tornitura, fresatura, rettifica, incisione a mano e lucidatura.'),('Fornitura','Un lotto campione o la fornitura completa in vetro o cristallo.')]),
-  dict(type='band', eyebrow='Lavorazioni meccaniche', h2='Acciaio, ghisa, bronzo e altro ancora.', video=V+'welding-closeup.mp4', poster=I+'texture.jpg',
+  dict(type='band', eyebrow='Lavorazioni meccaniche', h2='Acciaio, ghisa, bronzo e altro ancora.', video=V+'worker-industrial-lathe.mp4', poster=I+'texture.jpg',
        p='Lavoriamo su macchine tradizionali e CNC, anche alluminio, ottone, rame, plexiglass e legno.',
        cards=[('Macchine','Tornitura, fresatura, trapanatura e rettifica.'),('Digitale','Modellazione 3D, rendering, rilievo di superfici e reverse engineering.'),('A mano','Incisione, saldatura e lucidatura.')]),
   dict(type='split', id='cristalli', eyebrow='Arte funeraria', h2='Un segno di luce che resta.', img=I+'loto.jpg', alt='Fiore di loto in cristallo',
