@@ -6,13 +6,14 @@
   /* Menu del telefono */
   var apri = d.querySelector('.apri'), menu = d.getElementById('menu');
   function mostra(si) {
+    [].forEach.call(d.querySelectorAll('main, footer, .barra'), function (x) { x.inert = si; });
     menu.hidden = !si; apri.setAttribute('aria-expanded', si); apri.setAttribute('aria-label', si ? 'Chiudi il menu' : 'Menu');
     apri.querySelector('path').setAttribute('d', si ? 'M5 5l14 14M19 5L5 19' : 'M3 7h18M3 12h18M3 17h18');
     d.body.style.overflow = si ? 'hidden' : '';
   }
   apri.addEventListener('click', function () { mostra(menu.hidden); });
   d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) { mostra(false); apri.focus(); } });
-  matchMedia('(min-width:1221px)').addEventListener('change', function (e) { if (e.matches) mostra(false); });
+  matchMedia('(min-width:1261px)').addEventListener('change', function (e) { if (e.matches) mostra(false); });
 
   /* Video: partono quando si vedono e si fermano quando escono, così non pesano */
   [].forEach.call(d.querySelectorAll('.vid'), function (box) {
@@ -37,12 +38,16 @@
       e.preventDefault();
       var campi = [].filter.call(f.elements, function (c) { return c.name && c.type !== 'checkbox'; }), male = campi.filter(function (c) { return !controlla(c); });
       if (male.length) { male[0].focus(); esito.textContent = ''; return; }
-      var righe = campi.filter(function (c) { return c.value.trim(); }).map(function (c) { return c.name + ': ' + c.value.trim(); });
+      var righe = campi.filter(function (c) { return c.value.trim(); }).map(function (c) { var v = c.value.trim(); return c.name + (v.indexOf('\n') > -1 ? ':\n' : ': ') + v; });
       [].forEach.call(f.querySelectorAll('fieldset[data-nome]'), function (g) {
         var s = [].map.call(g.querySelectorAll('input:checked'), function (c) { return c.value; }); if (s.length) righe.push(g.dataset.nome + ': ' + s.join(', '));
       });
-      location.href = 'mailto:' + f.dataset.mail + '?subject=' + encodeURIComponent(f.dataset.oggetto) + '&body=' + encodeURIComponent(righe.join('\n'));
-      esito.textContent = 'Abbiamo preparato l’email nel vostro programma di posta: controllatela e premete Invia. Se non si apre, scrivete a ' + f.dataset.mail + '.';
+      location.href = 'mailto:' + f.dataset.mail + '?subject=' + encodeURIComponent(f.dataset.oggetto) + '&body=' + encodeURIComponent(righe.join('\n').replace(/\r?\n/g, '\r\n'));
+      esito.textContent = 'Abbiamo preparato l’email nel vostro programma di posta: controllatela e premete Invia. Se non si apre, copiate il testo e mandatelo a ' + f.dataset.mail + '.';
+      if (navigator.clipboard) {
+        var k = d.createElement('button'); k.type = 'button'; k.className = 'copia'; k.textContent = 'Copia il testo'; esito.appendChild(k);
+        k.addEventListener('click', function () { navigator.clipboard.writeText(righe.join('\n')).then(function () { k.textContent = 'Testo copiato'; }, function () { k.textContent = 'Copia non riuscita'; }); });
+      }
     });
   });
 })();
@@ -64,6 +69,7 @@
       var m = b.dataset.mese, n = 0; premi(bm, b); centra(b);
       tutti('.prod', st).forEach(function (p) { var si = p.dataset.mesi.split(' ').indexOf(m) > -1; if (si) n++; p.hidden = !si || n > 8; });
       st.querySelector('[data-nome-mese]').textContent = MESI[m - 1].toLowerCase(); st.querySelector('[data-conta]').textContent = n;
+      st.querySelector('[data-vai]').href = 'prodotti/?mese=' + m;
     };
     bm.forEach(function (b) { b.addEventListener('click', function () { mostra(b); }); }); mostra(bm[new Date().getMonth()]);
   }
@@ -79,6 +85,8 @@
     var sali = function () { var y = cat.getBoundingClientRect().top + scrollY - 78; if (scrollY > y) scrollTo(0, y); };
     mb.forEach(function (b) { b.addEventListener('click', function () { mese = b.dataset.mese; premi(mb, b); centra(b); filtra(); sali(); }); });
     tb.forEach(function (b) { b.addEventListener('click', function () { tipo = b.dataset.tipo; premi(tb, b); filtra(); sali(); }); });
+    var chiesto = new URLSearchParams(location.search).get('mese'), giusto = mb.filter(function (b) { return b.dataset.mese === chiesto; })[0];
+    if (giusto) giusto.click();
     var segna = function () {
       var l = leggi(); barra.hidden = !l.length; barra.querySelector('p').textContent = l.length === 1 ? '1 prodotto nella richiesta' : l.length + ' prodotti nella richiesta';
       tutti('.agg', cat).forEach(function (b) { var si = l.indexOf(b.dataset.agg) > -1; b.hidden = false; b.setAttribute('aria-pressed', si); b.textContent = si ? 'Aggiunto' : 'Aggiungi'; b.setAttribute('aria-label', b.textContent + ': ' + b.dataset.agg); });
@@ -91,12 +99,24 @@
   /* Contatti: i prodotti scelti entrano nel modulo */
   var sc = d.querySelector('[data-scelti]');
   if (sc) {
-    var area = d.getElementById('prodotti'), scritto = '';
-    var disegna = function (primo) {
-      var l = leggi(), ul = sc.querySelector('ul'); sc.hidden = !l.length; ul.textContent = '';
-      l.forEach(function (n) { var li = d.createElement('li'), b = d.createElement('button'); li.textContent = n; b.type = 'button'; b.textContent = '×'; b.setAttribute('aria-label', 'Togli ' + n); b.onclick = function () { salva(leggi().filter(function (x) { return x !== n; })); disegna(); }; li.appendChild(b); ul.appendChild(li); });
-      if (primo || area.value === scritto) { scritto = l.map(function (n) { return n + ': '; }).join('\n'); area.value = scritto; area.rows = Math.min(12, Math.max(4, l.length + 1)); }
+    /* Il testo resta anche se si torna al catalogo ad aggiungere un prodotto: si aggiungono e si tolgono solo le righe dei prodotti scelti */
+    var area = d.getElementById('prodotti'), BOZZA = '2b:bozza', messi = [];
+    try { var bozza = JSON.parse(sessionStorage.getItem(BOZZA)); if (bozza) { area.value = bozza.testo; messi = bozza.messi; } } catch (e) {}
+    var ricorda = function () { try { sessionStorage.setItem(BOZZA, JSON.stringify({ testo: area.value, messi: messi })); } catch (e) {} };
+    var disegna = function () {
+      var l = leggi(), ul = sc.querySelector('ul'), righe = area.value ? area.value.split('\n') : [];
+      var ha = function (n) { return function (r) { return r.indexOf(n + ':') === 0; }; };
+      sc.hidden = !l.length; ul.textContent = '';
+      messi.forEach(function (n) { if (l.indexOf(n) < 0) righe = righe.filter(function (r) { return !ha(n)(r); }); });
+      l.forEach(function (n) {
+        if (!righe.some(ha(n))) righe.push(n + ': ');
+        var li = d.createElement('li'), b = d.createElement('button'); li.textContent = n; b.type = 'button'; b.textContent = '×'; b.setAttribute('aria-label', 'Togli ' + n);
+        b.onclick = function () { salva(leggi().filter(function (x) { return x !== n; })); disegna(); (ul.querySelector('button') || area).focus(); };
+        li.appendChild(b); ul.appendChild(li);
+      });
+      messi = l; area.value = righe.join('\n'); area.rows = Math.min(12, Math.max(4, righe.length + 1)); ricorda();
     };
-    disegna(true);
+    area.addEventListener('input', ricorda); addEventListener('pageshow', function (e) { if (e.persisted) disegna(); });
+    disegna();
   }
 })();
