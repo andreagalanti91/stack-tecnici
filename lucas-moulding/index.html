@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lucas Moulding, aste in legno per cornici | Certaldo</title>
+<meta name="description" content="Aste in legno per cornici, contemporanee e classiche. Provate profili e finiture su una cornice in 3D e chiedete il campione gratuito. Certaldo (Firenze).">
+<meta property="og:title" content="Lucas Moulding, aste in legno per cornici | Certaldo">
+<meta property="og:description" content="Aste in legno per cornici, contemporanee e classiche. Provate profili e finiture su una cornice in 3D e chiedete il campione gratuito. Certaldo (Firenze).">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#16211F">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%278%27%20fill%3D%27%2316211F%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Arial%2Csans-serif%27%20font-size%3D%2740%27%20font-weight%3D%27700%27%20fill%3D%27%23fff%27%20text-anchor%3D%27middle%27%3EL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=Hedvig+Letters+Sans&display=swap">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Lucas Moulding Srl", "telephone": "+39 0571 665039", "email": "lucas@lucasmoulding.it", "vatID": "IT00852140524", "address": {"@type": "PostalAddress", "streetAddress": "Via della Città 200, loc. Steccaia", "postalCode": "50052", "addressLocality": "Certaldo", "addressRegion": "FI", "addressCountry": "IT"}}</script>
+<script src="../shared/js/gsap.min.js" defer></script>
+<script src="../shared/js/ScrollTrigger.min.js" defer></script>
+<script src="../shared/js/lenis.min.js" defer></script>
+<script src="../shared/js/scena.js" defer></script>
+<script src="../shared/js/tre.js" defer></script>
+<script src="sito.js" defer></script>
+<style>
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:90px}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-stopped{overflow:hidden}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+h1,h2,h3{text-wrap:balance;line-height:1.08}
+p{text-wrap:pretty}
+ul,ol{padding:0;list-style:none}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+[hidden]{display:none!important}
+section,footer{scroll-margin-top:84px}
+[tabindex="-1"]:focus{outline:none}
+.w{display:inline-block;will-change:transform}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.i{width:22px;height:22px;flex:none}
+.skip{position:absolute;left:12px;top:-80px;z-index:100;background:var(--ink);color:var(--bg);padding:12px 18px}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{width:min(100% - 2*var(--gut),var(--max));margin-inline:auto}
+.vid{position:relative;overflow:hidden}
+.vid video{width:100%;height:100%;object-fit:cover}
+.vid>button{position:absolute;right:20px;bottom:20px;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.55);color:#fff;z-index:2}
+.vid>button .play,.vid>button.paused .pause{display:none}.vid>button.paused .play{display:block}
+.field{display:grid;gap:6px}
+.err{color:var(--err);font-size:15px;min-height:1.4em}
+details summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:24px}
+details summary::-webkit-details-marker{display:none}
+details .i{transition:transform .25s cubic-bezier(.2,.8,.2,1)}details[open] .i{transform:rotate(180deg)}
+dialog{border:0;padding:0;margin:auto;color:inherit;max-width:none;max-height:none}
+dialog::backdrop{background:rgba(12,18,22,.6)}
+dialog[open]{animation:dlg .24s cubic-bezier(.2,.8,.2,1)}
+@keyframes dlg{from{opacity:0;transform:translateY(14px)}}
+#menu{position:fixed;inset:0;z-index:40;visibility:hidden;opacity:0;transition:opacity .22s ease-out,visibility 0s .22s;overflow:auto}
+#menu.open{visibility:visible;opacity:1;transition:opacity .22s ease-out}
+.burger{display:none}
+@media (max-width:960px){.burger{display:grid}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;text-decoration:none;font-weight:600;transition:transform .16s cubic-bezier(.2,.8,.2,1),background-color .16s,color .16s}
+.btn:active{transform:scale(.97)}
+.nav{position:fixed;z-index:50;display:flex;align-items:center;gap:30px}
+.logo{text-decoration:none;margin-right:auto}
+.nav nav{display:flex;gap:28px}.nav nav a{text-decoration:none}
+.nav .btn{min-height:44px;padding:0 20px}
+.burger{width:44px;height:44px;place-items:center}
+@media (hover:hover) and (pointer:fine){.nav nav a:hover,footer a:hover,.logo:hover{text-decoration:underline;text-underline-offset:5px}}
+#menu{padding:110px var(--gut) 40px}
+#menu a{display:block;font-size:36px;text-decoration:none;padding:10px 0}
+#menu .tel{font-size:22px;margin-top:30px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(30px,6vw,110px)}
+.even{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pad{padding-block:clamp(80px,10vw,150px)}
+address{font-style:normal;line-height:1.9}address a{text-underline-offset:4px}
+form{display:grid;gap:12px}
+input:not([type=range]),textarea,select{width:100%;padding:13px 14px;min-height:50px;border-radius:0}
+form .btn{justify-self:start}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between}
+.vid{aspect-ratio:16/9}
+@media (max-width:960px){.nav nav,.nav .btn{display:none}.nav{gap:0}.two,.even{grid-template-columns:minmax(0,1fr)}}
+
+.nav.aperta{--sulmenu:1;background:none!important;box-shadow:none!important}
+.vid.pieno{aspect-ratio:auto;position:absolute;inset:0}
+.vid.pieno video{position:absolute;inset:0}
+.btn{white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.lento *{animation:none!important}}
+
+:root{--font:'Hedvig Letters Sans',system-ui,sans-serif;--ink:#16211F;--bg:#fff;--focus:#C2371F;--gut:clamp(20px,4vw,64px);--max:1400px;--err:#B32012;--pino:#E9C78F;--rosso:#C2371F;--muro:#E3E8E8;--out:cubic-bezier(.23,1,.32,1)}
+h1,h2,h3,.logo,.serif{font-family:'Hedvig Letters Serif',serif;font-weight:400;letter-spacing:-.02em}
+h2{font-size:clamp(38px,5.6vw,88px);line-height:1}
+h3{font-size:clamp(25px,2.3vw,34px)}
+.btn{background:var(--ink);color:#fff;font-weight:400;border-radius:4px}
+@media (hover:hover) and (pointer:fine){.btn:hover{background:var(--rosso)}}
+.nav{top:0;left:0;right:0;height:76px;padding:0 var(--gut);mix-blend-mode:normal;background:linear-gradient(rgba(255,255,255,.95),rgba(255,255,255,.95));transition:background-color .2s}
+.logo{font-size:27px}
+#menu{background:#fff}#menu a{font-family:'Hedvig Letters Serif'}
+.prova{position:relative;min-height:max(100svh,760px);background:var(--muro);padding:clamp(96px,13vh,130px) var(--gut) 28px;display:flex;overflow:hidden;transition:color .4s}
+.prova.scura{color:#fff}
+.prova canvas{position:absolute;inset:0;width:100%;height:100%}
+.pannello{position:relative;width:min(430px,33vw);display:flex;flex-direction:column;gap:20px}
+.prova h1{font-size:clamp(44px,5.1vw,84px);line-height:.98;margin-bottom:auto}
+.gruppo>span{display:block;margin-bottom:9px;font-size:16px}
+.profili{display:grid;grid-template-columns:repeat(9,1fr);gap:6px}
+.profili button{height:52px;display:grid;place-items:center;border-radius:4px;background:rgba(255,255,255,.55);color:#16211F;transition:background-color .16s,transform .16s var(--out)}
+.profili svg{width:auto;height:auto;max-width:78%;max-height:28px;fill:currentColor}
+.profili button:active,.fin:active,.taglie button:active{transform:scale(.95)}
+.profili button[aria-pressed=true]{background:#16211F;color:var(--pino)}
+.scura .profili button[aria-pressed=true]{background:#fff;color:#16211F}
+.finiture{display:flex;gap:8px;min-height:52px}
+.fin{width:84px;height:52px;border-radius:4px;background-size:auto 100%;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:transform .16s var(--out)}
+.fin[aria-pressed=true]{outline:3px solid currentColor;outline-offset:3px}
+.taglie{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
+.taglie button{min-height:44px;padding:0 2px;border-bottom:2px solid transparent;transition:transform .16s var(--out)}
+.taglie button[aria-pressed=true]{border-color:currentColor}
+.taglie span{display:flex;gap:12px}.taglie .p{width:44px;height:44px;min-height:0;border-radius:50%;border:2px solid rgba(255,255,255,.9);box-shadow:0 0 0 1px rgba(0,0,0,.25)}
+.taglie .p[aria-pressed=true]{outline:3px solid currentColor;outline-offset:3px;border-color:#fff}
+.scelta{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center}
+.scelta p{line-height:1.4}.scelta b{display:block;font-weight:400;font-size:21px;font-family:'Hedvig Letters Serif'}
+.scelta b::first-letter{text-transform:uppercase}
+.scura .btn{background:#fff;color:#16211F}
+.vista{position:absolute;right:var(--gut);bottom:28px;display:flex;gap:8px;z-index:1}
+.vista button{min-height:44px;padding:0 18px;border-radius:4px;background:#fff;color:#16211F}
+.fermo .vista,.fermo canvas{display:none}
+.casa{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}
+.casa p.serif{grid-column:1/9;font-size:clamp(28px,3.7vw,58px);line-height:1.14}
+.casa div{grid-column:9/13;align-self:end}
+.naturale{background:var(--pino);--mm:3.78px}
+.naturale .testa{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:30px clamp(30px,6vw,110px);align-items:end}
+.tessera{display:flex;gap:24px;align-items:center;margin-top:44px;flex-wrap:wrap}
+.tessera i{display:block;width:calc(var(--mm)*85.6);height:calc(var(--mm)*54);border-radius:calc(var(--mm)*3.2);border:2px dashed #16211F;flex:none}
+.tessera div{flex:1 1 280px;max-width:430px}
+input[type=range]{width:100%;height:44px;accent-color:#16211F}
+.sezioni{display:flex;flex-wrap:wrap;gap:54px 46px;align-items:flex-end;margin-top:70px}
+.sezioni li{display:grid;gap:12px;justify-items:start}
+.sezioni svg{display:block;width:calc(var(--w)*var(--mm));height:calc(var(--h)*var(--mm));fill:#16211F}
+.sezioni a{text-underline-offset:4px;min-height:44px;display:inline-flex;align-items:center}
+.sezioni small{font-size:15.5px;display:block}
+.sezioni strong{font-weight:400;font-family:'Hedvig Letters Serif';font-size:23px}
+.legno{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(50px,7vw,110px) 24px;margin-top:80px}
+.legno figure:nth-child(1){grid-column:1/9}.legno figure:nth-child(2){grid-column:9/13;align-self:end}.legno figure:nth-child(3){grid-column:4/13}
+.legno figure:nth-child(2) .vid{aspect-ratio:4/5}
+.legno figcaption{margin-top:18px;max-width:44ch}.legno h3{margin-bottom:6px}
+.finite{overflow:hidden;padding-bottom:clamp(80px,10vw,150px)}
+.finite .wrap{margin-bottom:56px}
+.liste{display:grid;gap:10px}
+.liste div{height:clamp(44px,6.4vw,96px);background-size:auto 100%;margin-inline:-12vw;box-shadow:0 10px 18px -8px rgba(0,0,0,.4)}
+.patti{background:#16211F;color:#fff}
+.patti dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:50px clamp(24px,4vw,70px);margin-top:70px}
+.patti dt{font-family:'Hedvig Letters Serif';font-size:clamp(32px,3.6vw,56px);line-height:1.04;color:var(--pino)}
+.patti dd{margin:16px 0 0;max-width:36ch;color:#DCE3E1}
+input:not([type=range]),textarea,select{border:1.5px solid #8C9A97;border-radius:4px;background:#fff}
+address{margin-top:28px;font-size:18px}
+footer{padding:30px 0;font-size:15.5px;background:#16211F;color:#DCE3E1;border-top:1px solid #34423F}
+@media (max-width:960px){
+.nav{height:66px}
+.prova{flex-direction:column;padding-top:86px;min-height:0;padding-bottom:36px}
+.prova h1{font-size:12.4vw;margin:0}
+.prova canvas{top:0;height:calc(86px + 122vw);bottom:auto;-webkit-mask:linear-gradient(#000 84%,transparent);mask:linear-gradient(#000 84%,transparent)}
+.prova .pannello{width:100%;gap:22px}.prova h1{margin-bottom:98vw}
+.vista{top:calc(86px + 27vw + 80vw);bottom:auto;right:var(--gut);left:var(--gut);justify-content:center}.vista button{padding:0 13px;font-size:15.5px}
+.profili{grid-template-columns:repeat(5,1fr)}
+.fin{flex:1;width:auto}
+.casa p.serif,.casa div{grid-column:1/-1}
+.naturale .testa,.patti dl{grid-template-columns:minmax(0,1fr)}
+.legno figure:nth-child(n){grid-column:1/-1}
+.sezioni{gap:44px 30px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="nav"><a class="logo" href="#main">Lucas Moulding</a><nav aria-label="Principale"><a href="#prova">Prova la cornice</a><a href="#sezioni">Profili</a><a href="#legno">Lavorazione</a><a href="#condizioni">Condizioni</a></nav><a class="btn" href="#contatti">Chiedi un campione</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#prova">Prova la cornice</a><a href="#sezioni">Profili</a><a href="#legno">Lavorazione</a><a href="#condizioni">Condizioni</a><a href="#contatti">Chiedi un campione</a><a class="tel" href="tel:+390571665039">0571 665039</a></div>
+<main id="main">
+<section class="prova" id="prova"><canvas aria-hidden="true"></canvas>
+<div class="pannello"><h1 data-intro>La cornice si sceglie provandola</h1>
+<div class="gruppo" role="group" aria-label="Profilo"><span>Profilo</span><div class="profili"><button type="button" data-profilo aria-pressed="true" aria-label="Trento, 43 × 20 mm" title="Trento"><svg viewBox="0 0 43 20.6" style="--w:43;--h:20.6" aria-hidden="true"><path d="M0.5 11.3L1.1 11.0L1.6 10.6L2.2 10.5L2.7 10.8L3.3 11.0L3.8 11.7L4.4 12.5L4.9 12.7L5.4 12.8L6.0 12.8L6.5 12.7L7.1 12.4L7.6 11.7L8.2 10.8L8.7 9.8L9.3 8.7L9.8 7.8L10.3 7.0L10.9 6.2L11.4 5.4L12.0 4.8L12.5 4.1L13.1 3.4L13.6 2.9L14.2 2.4L14.7 2.2L15.2 1.6L15.8 1.3L16.3 1.1L16.9 0.8L17.4 0.5L18.0 0.5L18.5 0.0L19.1 0.0L19.6 0.0L20.1 0.0L20.7 0.0L21.2 0.0L21.8 0.0L22.3 0.0L22.9 0.5L23.4 0.7L23.9 1.1L24.5 1.3L25.0 1.6L25.6 2.2L26.1 2.7L26.7 3.3L27.2 4.0L27.8 4.4L28.3 4.4L28.8 4.4L29.4 4.0L29.9 4.0L30.5 4.0L31.0 4.1L31.6 4.5L32.1 4.6L32.7 4.9L33.2 5.1L33.7 5.3L34.3 5.4L34.8 5.4L35.4 5.4L35.9 5.4L36.5 5.4L37.0 5.3L37.6 5.3L38.1 5.1L38.6 4.9L39.2 4.6L39.7 4.5L40.3 4.8L40.8 5.3L41.4 5.6L41.9 5.9L42.5 6.2L43.0 6.8L43.0 10.0L36.5 10.0L36.5 20.6L0.5 20.6Z"/></svg></button><button type="button" data-profilo aria-pressed="false" aria-label="Napoli, 40 × 20 mm" title="Napoli"><svg viewBox="0 0 40 20.2" style="--w:40;--h:20.2" aria-hidden="true"><path d="M0.0 4.9L0.5 2.9L1.6 1.8L3.3 1.4L4.9 1.1L7.1 0.8L8.8 0.7L11.0 0.5L13.7 0.2L17.5 0.0L26.3 0.0L29.6 0.3L31.8 0.7L34.0 1.3L36.2 1.8L37.8 2.5L38.9 2.7L40.0 4.5L40.0 6.0L34.5 6.0L34.5 20.2L0.0 20.2Z"/></svg></button><button type="button" data-profilo aria-pressed="false" aria-label="Onda, 72 × 32 mm" title="Onda"><svg viewBox="0 0 72 34.3" style="--w:72;--h:34.3" aria-hidden="true"><path d="M0.0 19.7L1.7 13.3L5.0 8.0L8.3 5.0L11.6 2.8L16.1 1.1L20.5 0.0L26.6 0.0L29.9 1.0L33.2 2.8L39.9 6.8L45.4 9.4L51.5 10.8L53.2 10.7L57.0 10.0L60.9 7.8L64.2 6.6L65.9 6.9L68.7 8.9L71.4 13.7L71.4 16.2L63.7 16.2L63.7 34.3L0.0 34.3Z"/></svg></button><button type="button" data-profilo aria-pressed="false" aria-label="Maremma, 73,5 × 25 mm" title="Maremma"><svg viewBox="0 0 73.5 24.1" style="--w:73.5;--h:24.1" aria-hidden="true"><path d="M0.0 20.8L1.1 18.9L5.5 14.4L11.0 10.7L16.5 7.8L21.9 5.5L27.4 3.8L32.9 2.5L38.4 1.6L46.6 0.7L52.1 0.5L63.1 0.5L68.0 1.1L73.0 2.5L73.0 4.9L65.3 4.9L65.3 24.1L0.0 24.1Z"/></svg></button><button type="button" data-profilo aria-pressed="false" aria-label="Profilo 1030, 63,5 × 26 mm" title="Profilo 1030"><svg viewBox="0 0 63.5 25.6" style="--w:63.5;--h:25.6" aria-hidden="true"><path d="M0.0 16.6L2.7 17.7L7.1 18.6L10.4 17.8L14.8 14.2L19.7 8.8L24.6 3.3L27.9 0.5L29.6 0.0L32.3 0.0L35.0 0.8L38.9 2.7L42.2 5.5L43.8 4.7L44.9 4.4L46.5 4.9L49.3 6.6L52.0 7.4L55.3 7.4L58.0 6.6L59.7 6.2L61.3 6.9L63.5 8.8L63.5 13.4L54.2 13.4L54.2 25.6L0.0 25.6Z"/></svg></button><button type="button" data-profilo aria-pressed="false" aria-label="Sirmione, 62 × 30 mm" title="Sirmione"><svg viewBox="0 0 62 29.6" style="--w:62;--h:29.6" aria-hidden="true"><path d="M0.0 19.8L1.6 15.4L5.5 12.1L9.3 10.8L15.4 10.3L21.9 10.0L27.4 9.8L31.8 9.3L40.1 8.2L46.6 6.2L53.2 3.3L57.6 0.9L59.3 0.2L60.9 1.1L62.0 3.3L62.0 18.1L45.5 18.1L45.5 29.6L0.0 29.6Z"/></svg></button><button type="button" data-profilo aria-pressed="false" aria-label="Profilo 1103, 58 × 56 mm" title="Profilo 1103"><svg viewBox="0 0 58 54.4" style="--w:58;--h:54.4" aria-hidden="true"><path d="M0.0 24.3L1.1 17.7L2.8 12.2L5.0 7.7L7.2 3.9L9.9 1.4L12.2 0.7L16.0 0.7L17.7 3.5L19.9 9.9L22.1 13.8L24.3 16.6L28.7 20.4L32.0 22.1L35.4 23.2L39.8 23.6L44.2 23.6L48.6 22.6L52.5 21.4L55.8 21.4L58.0 23.2L58.0 28.7L48.6 28.7L48.6 54.4L0.0 54.4Z"/></svg></button><button type="button" data-profilo aria-pressed="false" aria-label="Milano, 40 × 14 mm" title="Milano"><svg viewBox="0 0 40 13.6" style="--w:40;--h:13.6" aria-hidden="true"><path d="M0.0 0.7L0.2 0.2L0.7 0.0L11.0 0.0L21.9 0.0L32.9 0.0L39.3 0.0L39.8 0.2L40.0 0.7L40.0 3.7L34.5 3.7L34.5 13.6L0.0 13.6Z"/></svg></button><button type="button" data-profilo aria-pressed="false" aria-label="Ferrara, 23 × 18 mm" title="Ferrara"><svg viewBox="0 0 23 16.5" style="--w:23;--h:16.5" aria-hidden="true"><path d="M0.0 10.1L1.1 6.7L2.8 2.8L5.0 0.8L6.7 1.3L8.4 3.0L10.4 3.9L12.3 4.5L14.6 4.9L17.4 4.9L19.6 4.2L20.8 4.0L21.9 4.7L23.0 6.2L23.0 7.3L17.4 7.3L17.4 16.5L0.0 16.5Z"/></svg></button></div></div>
+<div class="gruppo" role="group" aria-label="Finitura"><span>Finitura</span><div class="finiture" data-finiture></div></div>
+<div class="taglie" role="group" aria-label="Formato e colore della parete"><button type="button" data-formato aria-pressed="true">40 × 30 cm</button><button type="button" data-formato aria-pressed="false">70 × 50 cm</button><button type="button" data-formato aria-pressed="false">100 × 70 cm</button><span><button type="button" class="p" data-parete="#E3E8E8" data-scura="0" aria-pressed="true" aria-label="Parete grigio chiaro" style="background:#E3E8E8"></button><button type="button" class="p" data-parete="#C9B7A2" data-scura="0" aria-pressed="false" aria-label="Parete sabbia" style="background:#C9B7A2"></button><button type="button" class="p" data-parete="#2F5A50" data-scura="1" aria-pressed="false" aria-label="Parete verde" style="background:#2F5A50"></button><button type="button" class="p" data-parete="#8E2F22" data-scura="1" aria-pressed="false" aria-label="Parete rosso mattone" style="background:#8E2F22"></button></span></div>
+<div class="scelta"><p data-scelta aria-live="polite"></p><a class="btn" href="#contatti">Chiedi questo campione</a></div></div>
+<div class="vista"><button type="button" data-angolo aria-pressed="false">Guarda l’angolo</button><button type="button" data-cambia>Cambia quadro</button><button type="button" data-ferma>Ferma il video</button></div>
+</section>
+<section class="pad"><div class="wrap casa"><p class="serif" data-bright>Produciamo aste in legno per cornici a Certaldo. La collezione è soprattutto contemporanea, con una piccola parte dedicata alla tradizione.</p><div><p>Lavoriamo legno europeo, come il pino scandinavo, e legni africani come ayous e ramin. Il catalogo conta oltre settanta profili e più di trecento finiture, dall’oro alle tinte graffiate a mano.</p></div></div></section>
+<section class="naturale pad" id="sezioni"><div class="wrap"><div class="testa"><h2 data-split>Nove profili a grandezza naturale</h2><p>Appoggiate allo schermo una tessera, per esempio il bancomat, e spostate il cursore finché il rettangolo coincide. Da quel momento le sezioni sono in scala 1:1.</p></div>
+<div class="tessera"><i aria-hidden="true"></i><div><label for="taratura">Dimensione della tessera sullo schermo</label><input id="taratura" type="range" min="230" max="560" step="1" value="324"></div></div>
+<ul class="sezioni"><li><svg viewBox="0 0 43 20.6" style="--w:43;--h:20.6" aria-hidden="true"><path d="M0.5 11.3L1.1 11.0L1.6 10.6L2.2 10.5L2.7 10.8L3.3 11.0L3.8 11.7L4.4 12.5L4.9 12.7L5.4 12.8L6.0 12.8L6.5 12.7L7.1 12.4L7.6 11.7L8.2 10.8L8.7 9.8L9.3 8.7L9.8 7.8L10.3 7.0L10.9 6.2L11.4 5.4L12.0 4.8L12.5 4.1L13.1 3.4L13.6 2.9L14.2 2.4L14.7 2.2L15.2 1.6L15.8 1.3L16.3 1.1L16.9 0.8L17.4 0.5L18.0 0.5L18.5 0.0L19.1 0.0L19.6 0.0L20.1 0.0L20.7 0.0L21.2 0.0L21.8 0.0L22.3 0.0L22.9 0.5L23.4 0.7L23.9 1.1L24.5 1.3L25.0 1.6L25.6 2.2L26.1 2.7L26.7 3.3L27.2 4.0L27.8 4.4L28.3 4.4L28.8 4.4L29.4 4.0L29.9 4.0L30.5 4.0L31.0 4.1L31.6 4.5L32.1 4.6L32.7 4.9L33.2 5.1L33.7 5.3L34.3 5.4L34.8 5.4L35.4 5.4L35.9 5.4L36.5 5.4L37.0 5.3L37.6 5.3L38.1 5.1L38.6 4.9L39.2 4.6L39.7 4.5L40.3 4.8L40.8 5.3L41.4 5.6L41.9 5.9L42.5 6.2L43.0 6.8L43.0 10.0L36.5 10.0L36.5 20.6L0.5 20.6Z"/></svg><div><strong>Trento</strong><small>43 × 20 mm, codice 1028</small><a href="#prova" data-prova="0">Provalo sulla cornice</a></div></li><li><svg viewBox="0 0 40 20.2" style="--w:40;--h:20.2" aria-hidden="true"><path d="M0.0 4.9L0.5 2.9L1.6 1.8L3.3 1.4L4.9 1.1L7.1 0.8L8.8 0.7L11.0 0.5L13.7 0.2L17.5 0.0L26.3 0.0L29.6 0.3L31.8 0.7L34.0 1.3L36.2 1.8L37.8 2.5L38.9 2.7L40.0 4.5L40.0 6.0L34.5 6.0L34.5 20.2L0.0 20.2Z"/></svg><div><strong>Napoli</strong><small>40 × 20 mm, codice 040</small><a href="#prova" data-prova="1">Provalo sulla cornice</a></div></li><li><svg viewBox="0 0 72 34.3" style="--w:72;--h:34.3" aria-hidden="true"><path d="M0.0 19.7L1.7 13.3L5.0 8.0L8.3 5.0L11.6 2.8L16.1 1.1L20.5 0.0L26.6 0.0L29.9 1.0L33.2 2.8L39.9 6.8L45.4 9.4L51.5 10.8L53.2 10.7L57.0 10.0L60.9 7.8L64.2 6.6L65.9 6.9L68.7 8.9L71.4 13.7L71.4 16.2L63.7 16.2L63.7 34.3L0.0 34.3Z"/></svg><div><strong>Onda</strong><small>72 × 32 mm, codice 1208</small><a href="#prova" data-prova="2">Provalo sulla cornice</a></div></li><li><svg viewBox="0 0 73.5 24.1" style="--w:73.5;--h:24.1" aria-hidden="true"><path d="M0.0 20.8L1.1 18.9L5.5 14.4L11.0 10.7L16.5 7.8L21.9 5.5L27.4 3.8L32.9 2.5L38.4 1.6L46.6 0.7L52.1 0.5L63.1 0.5L68.0 1.1L73.0 2.5L73.0 4.9L65.3 4.9L65.3 24.1L0.0 24.1Z"/></svg><div><strong>Maremma</strong><small>73,5 × 25 mm, codice 343</small><a href="#prova" data-prova="3">Provalo sulla cornice</a></div></li><li><svg viewBox="0 0 63.5 25.6" style="--w:63.5;--h:25.6" aria-hidden="true"><path d="M0.0 16.6L2.7 17.7L7.1 18.6L10.4 17.8L14.8 14.2L19.7 8.8L24.6 3.3L27.9 0.5L29.6 0.0L32.3 0.0L35.0 0.8L38.9 2.7L42.2 5.5L43.8 4.7L44.9 4.4L46.5 4.9L49.3 6.6L52.0 7.4L55.3 7.4L58.0 6.6L59.7 6.2L61.3 6.9L63.5 8.8L63.5 13.4L54.2 13.4L54.2 25.6L0.0 25.6Z"/></svg><div><strong>Profilo 1030</strong><small>63,5 × 26 mm, codice 1030</small><a href="#prova" data-prova="4">Provalo sulla cornice</a></div></li><li><svg viewBox="0 0 62 29.6" style="--w:62;--h:29.6" aria-hidden="true"><path d="M0.0 19.8L1.6 15.4L5.5 12.1L9.3 10.8L15.4 10.3L21.9 10.0L27.4 9.8L31.8 9.3L40.1 8.2L46.6 6.2L53.2 3.3L57.6 0.9L59.3 0.2L60.9 1.1L62.0 3.3L62.0 18.1L45.5 18.1L45.5 29.6L0.0 29.6Z"/></svg><div><strong>Sirmione</strong><small>62 × 30 mm, codice 1216</small><a href="#prova" data-prova="5">Provalo sulla cornice</a></div></li><li><svg viewBox="0 0 58 54.4" style="--w:58;--h:54.4" aria-hidden="true"><path d="M0.0 24.3L1.1 17.7L2.8 12.2L5.0 7.7L7.2 3.9L9.9 1.4L12.2 0.7L16.0 0.7L17.7 3.5L19.9 9.9L22.1 13.8L24.3 16.6L28.7 20.4L32.0 22.1L35.4 23.2L39.8 23.6L44.2 23.6L48.6 22.6L52.5 21.4L55.8 21.4L58.0 23.2L58.0 28.7L48.6 28.7L48.6 54.4L0.0 54.4Z"/></svg><div><strong>Profilo 1103</strong><small>58 × 56 mm, codice 1103</small><a href="#prova" data-prova="6">Provalo sulla cornice</a></div></li><li><svg viewBox="0 0 40 13.6" style="--w:40;--h:13.6" aria-hidden="true"><path d="M0.0 0.7L0.2 0.2L0.7 0.0L11.0 0.0L21.9 0.0L32.9 0.0L39.3 0.0L39.8 0.2L40.0 0.7L40.0 3.7L34.5 3.7L34.5 13.6L0.0 13.6Z"/></svg><div><strong>Milano</strong><small>40 × 14 mm, codice 340</small><a href="#prova" data-prova="7">Provalo sulla cornice</a></div></li><li><svg viewBox="0 0 23 16.5" style="--w:23;--h:16.5" aria-hidden="true"><path d="M0.0 10.1L1.1 6.7L2.8 2.8L5.0 0.8L6.7 1.3L8.4 3.0L10.4 3.9L12.3 4.5L14.6 4.9L17.4 4.9L19.6 4.2L20.8 4.0L21.9 4.7L23.0 6.2L23.0 7.3L17.4 7.3L17.4 16.5L0.0 16.5Z"/></svg><div><strong>Ferrara</strong><small>23 × 18 mm, codice 045</small><a href="#prova" data-prova="8">Provalo sulla cornice</a></div></li></ul></div></section>
+<section class="pad" id="legno"><div class="wrap"><h2 data-split>Dal tronco al filo della cornice</h2>
+<div class="legno"><figure><div class="vid" data-video><video muted loop playsinline preload="none" poster="video/pialla.jpg" width="1280" height="720"><source src="video/pialla.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div><figcaption><h3>Profilatura</h3><p>La macchina scava la sagoma lungo tutta l’asta, sempre identica.</p></figcaption></figure><figure><div class="vid" data-video><video muted loop playsinline preload="none" poster="video/levigatura.jpg" width="1280" height="720"><source src="video/levigatura.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div><figcaption><h3>Levigatura</h3><p>La superficie si prepara a mano prima della finitura.</p></figcaption></figure><figure><div class="vid" data-video><video muted loop playsinline preload="none" poster="video/legno.jpg" width="1280" height="720"><source src="video/legno.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div><figcaption><h3>Selezione</h3><p>Legno stagionato, scelto per venatura e stabilità.</p></figcaption></figure></div></div></section>
+<section class="finite"><div class="wrap two even"><h2 data-split>Graffiate, dorate, antichizzate</h2><p style="align-self:end;max-width:46ch">Sono le nostre finiture fotografate da vicino. Dal vero cambiano con la luce: per questo il campione è gratuito.</p></div><div class="liste" aria-hidden="true"><div style="background-image:url(img/f-040_301.webp)" data-striscia></div><div style="background-image:url(img/f-1028_010.webp)" data-striscia></div><div style="background-image:url(img/f-343_120.webp)" data-striscia></div><div style="background-image:url(img/f-1216_001.webp)" data-striscia></div><div style="background-image:url(img/f-1103_880.webp)" data-striscia></div><div style="background-image:url(img/f-340_005.webp)" data-striscia></div><div style="background-image:url(img/f-1030_002.webp)" data-striscia></div></div></section>
+<section class="patti pad" id="condizioni"><div class="wrap"><h2 data-split>Come lavoriamo con corniciai e distributori</h2>
+<dl><div><dt>Campione gratuito</dt><dd>Lo chiedete dal sito con il preventivo. Confermiamo la richiesta di solito entro 24 ore.</dd></div><div><dt>Da 7 a 30 giorni</dt><dd>È il tempo per preparare l’ordine, più il trasporto. Dipende da profilo, finitura e quantità.</dd></div><div><dt>Nessun minimo</dt><dd>Vale per gli articoli a magazzino. Per le produzioni dedicate concordiamo insieme i metri e i colori.</dd></div></dl></div></section>
+<section class="pad" id="contatti"><div class="wrap two"><div><h2 data-split>Vi mandiamo il campione</h2><address>Lucas Moulding Srl<br>Via della Città 200, località Steccaia<br>50052 Certaldo (FI)<br><a href="tel:+390571665039">0571 665039</a><br><a href="mailto:lucas@lucasmoulding.it">lucas@lucasmoulding.it</a><br><a href="https://www.google.com/maps/search/?api=1&query=Lucas+Moulding+Certaldo" target="_blank" rel="noopener">Come arrivare</a></address><p style="margin-top:22px">Rispondiamo in italiano, tedesco e inglese.</p></div>
+<form data-mail="lucas@lucasmoulding.it" data-subject="Richiesta campione dal sito"><div class="field"><label for="nome">Nome e azienda</label><input id="nome" name="nome" type="text" required aria-describedby="nome-e" autocomplete='name'><span class="err" id="nome-e"></span></div><div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required aria-describedby="email-e" autocomplete='email'><span class="err" id="email-e"></span></div><div class="field"><label for="telefono">Telefono (facoltativo)</label><input id="telefono" name="telefono" type="tel" aria-describedby="telefono-e" autocomplete='tel'><span class="err" id="telefono-e"></span></div><div class="field"><label for="cornice">Cornice scelta</label><input id="cornice" name="cornice" type="text"></div><div class="field"><label for="messaggio">Indirizzo di spedizione e quantità prevista</label><textarea id="messaggio" name="messaggio" rows="5" required aria-describedby="messaggio-e" ></textarea><span class="err" id="messaggio-e"></span></div><button class="btn">Chiedi il campione</button><p role="status"></p></form></div></section>
+</main>
+<footer><div class="wrap"><span>Lucas Moulding Srl, P. IVA 00852140524</span><span>Via della Città 200, 50052 Certaldo (FI)</span></div></footer>
+<script>window.PROFILI=[{"nome": "Trento", "cod": "1028", "w": 43, "px": 79, "mis": "43 × 20", "base": 37.8, "bat": 67, "lab": 18.3, "top": [[1, 20.8], [2, 20.3], [3, 19.5], [4, 19.3], [5, 19.8], [6, 20.3], [7, 21.5], [8, 23.0], [9, 23.3], [10, 23.5], [11, 23.5], [12, 23.3], [13, 22.8], [14, 21.5], [15, 19.8], [16, 18.0], [17, 16.0], [18, 14.3], [19, 12.8], [20, 11.3], [21, 10.0], [22, 8.8], [23, 7.5], [24, 6.3], [25, 5.3], [26, 4.5], [27, 4.0], [28, 3.0], [29, 2.3], [30, 2.0], [31, 1.5], [32, 1.0], [33, 1.0], [34, 0.0], [35, 0.0], [36, 0.0], [37, 0.0], [38, 0.0], [39, 0.0], [40, 0.0], [41, 0.0], [42, 1.0], [43, 1.3], [44, 2.0], [45, 2.3], [46, 3.0], [47, 4.0], [48, 5.0], [49, 6.0], [50, 7.3], [51, 8.0], [52, 8.0], [53, 8.0], [54, 7.3], [55, 7.3], [56, 7.3], [57, 7.5], [58, 8.3], [59, 8.5], [60, 9.0], [61, 9.3], [62, 9.8], [63, 10.0], [64, 10.0], [65, 10.0], [66, 10.0], [67, 10.0], [68, 9.8], [69, 9.8], [70, 9.3], [71, 9.0], [72, 8.5], [73, 8.3], [74, 8.8], [75, 9.8], [76, 10.3], [77, 10.8], [78, 11.3], [79, 12.5]], "fin": [{"id": "1028_010", "cod": "010", "nome": "nero invecchiato", "lu": 0.3}, {"id": "1028_001", "cod": "001", "nome": "antracite", "lu": 0.3}]}, {"nome": "Napoli", "cod": "040", "w": 40, "px": 73, "mis": "40 × 20", "base": 36.8, "bat": 63, "lab": 11, "top": [[0.0, 9.0], [1.0, 5.3], [3.0, 3.3], [6.0, 2.5], [9.0, 2.0], [13.0, 1.5], [16.0, 1.2], [20.0, 1.0], [25.0, 0.4], [32.0, 0.0], [48.0, 0.0], [54.0, 0.6], [58.0, 1.3], [62.0, 2.3], [66.0, 3.3], [69.0, 4.5], [71.0, 5.0], [73.0, 8.3]], "fin": [{"id": "040_301", "cod": "301", "nome": "rosso graffiato", "lu": 0.12}, {"id": "040_302", "cod": "302", "nome": "blu graffiato", "lu": 0.12}, {"id": "040_501", "cod": "501", "nome": "oro metallizzato", "lu": 0.7}, {"id": "040_505", "cod": "505", "nome": "verde acqua metallizzato", "lu": 0.6}]}, {"nome": "Onda", "cod": "1208", "w": 72, "px": 130, "mis": "72 × 32", "base": 62, "bat": 115, "lab": 29.3, "top": [[0.0, 35.5], [3.0, 24.0], [9.0, 14.5], [15.0, 9.0], [21.0, 5.0], [29.0, 2.0], [37.0, 0.0], [48.0, 0.0], [54.0, 1.8], [60.0, 5.0], [72.0, 12.3], [82.0, 17.0], [93.0, 19.5], [96.0, 19.4], [103.0, 18.0], [110.0, 14.0], [116.0, 12.0], [119.0, 12.4], [124.0, 16.0], [129.0, 24.8]], "fin": [{"id": "1208_513", "cod": "513", "nome": "stagno antico", "lu": 0.8}, {"id": "1208_510", "cod": "510", "nome": "stagno", "lu": 0.8}]}, {"nome": "Maremma", "cod": "343", "w": 73.5, "px": 134, "mis": "73,5 × 25", "base": 44, "bat": 119, "lab": 9, "top": [[0.0, 38.0], [2.0, 34.5], [10.0, 26.3], [20.0, 19.5], [30.0, 14.3], [40.0, 10.0], [50.0, 7.0], [60.0, 4.5], [70.0, 3.0], [85.0, 1.3], [95.0, 1.0], [115.0, 1.0], [124.0, 2.0], [133.0, 4.5]], "fin": [{"id": "343_120", "cod": "120", "nome": "oro pellicola", "lu": 0.7}, {"id": "343_128", "cod": "128", "nome": "argento", "lu": 0.8}]}, {"nome": "Profilo 1030", "cod": "1030", "w": 63.5, "px": 116, "mis": "63,5 × 26", "base": 46.8, "bat": 99, "lab": 24.5, "top": [[0.0, 30.3], [5.0, 32.4], [13.0, 34.0], [19.0, 32.5], [27.0, 26.0], [36.0, 16.0], [45.0, 6.0], [51.0, 1.0], [54.0, 0.0], [59.0, 0.0], [64.0, 1.4], [71.0, 5.0], [77.0, 10.0], [80.0, 8.6], [82.0, 8.0], [85.0, 9.0], [90.0, 12.0], [95.0, 13.5], [101.0, 13.5], [106.0, 12.0], [109.0, 11.3], [112.0, 12.6], [116.0, 16.0]], "fin": [{"id": "1030_002", "cod": "002", "nome": "bordeaux invecchiato", "lu": 0.3}, {"id": "1030_004", "cod": "004", "nome": "blu invecchiato", "lu": 0.3}, {"id": "1030_010", "cod": "010", "nome": "nero invecchiato", "lu": 0.3}]}, {"nome": "Sirmione", "cod": "1216", "w": 62, "px": 113, "mis": "62 × 30", "base": 54, "bat": 83, "lab": 33, "top": [[0.0, 36.0], [3.0, 28.0], [10.0, 22.0], [17.0, 19.6], [28.0, 18.8], [40.0, 18.3], [50.0, 17.8], [58.0, 17.0], [73.0, 15.0], [85.0, 11.3], [97.0, 6.0], [105.0, 1.6], [108.0, 0.4], [111.0, 2.0], [113.0, 6.0]], "fin": [{"id": "1216_001", "cod": "001", "nome": "blu", "lu": 0.25}, {"id": "1216_004", "cod": "004", "nome": "giallo", "lu": 0.25}]}, {"nome": "Profilo 1103", "cod": "1103", "w": 58, "px": 105, "mis": "58 × 56", "base": 98.5, "bat": 88, "lab": 52, "top": [[0.0, 44.0], [2.0, 32.0], [5.0, 22.0], [9.0, 14.0], [13.0, 7.0], [18.0, 2.5], [22.0, 1.3], [29.0, 1.3], [32.0, 6.3], [36.0, 18.0], [40.0, 25.0], [44.0, 30.0], [52.0, 37.0], [58.0, 40.0], [64.0, 42.0], [72.0, 42.8], [80.0, 42.8], [88.0, 41.0], [95.0, 38.8], [101.0, 38.8], [105.0, 42.0]], "fin": [{"id": "1103_880", "cod": "880", "nome": "nero e oro antichizzato", "lu": 0.3}, {"id": "1103_890", "cod": "890", "nome": "nero e argento antichizzato", "lu": 0.3}]}, {"nome": "Milano", "cod": "340", "w": 40, "px": 73, "mis": "40 × 14", "base": 24.8, "bat": 63, "lab": 6.8, "piatto": 1, "top": [[0.0, 1.2], [0.4, 0.35], [1.2, 0.0], [20.0, 0.0], [40.0, 0.0], [60.0, 0.0], [71.8, 0.0], [72.6, 0.35], [73.0, 1.2]], "fin": [{"id": "340_005", "cod": "005", "nome": "radica di pioppo lucida", "lu": 1}]}, {"nome": "Ferrara", "cod": "045", "w": 23, "px": 41, "mis": "23 × 18", "base": 29.4, "bat": 31, "lab": 13, "top": [[0.0, 18.0], [2.0, 12.0], [5.0, 5.0], [9.0, 1.5], [12.0, 2.4], [15.0, 5.3], [18.5, 7.0], [22.0, 8.0], [26.0, 8.8], [31.0, 8.8], [35.0, 7.5], [37.0, 7.2], [39.0, 8.4], [41.0, 11.0]], "fin": [{"id": "045_201", "cod": "201", "nome": "blu e oro foglia invecchiato", "lu": 0.4}, {"id": "045_206", "cod": "206", "nome": "oro foglia", "lu": 0.5}]}]</script>
+<script>addEventListener('load',function(){if(!window.ScrollTrigger||matchMedia('(prefers-reduced-motion: reduce)').matches)return;document.querySelectorAll('[data-striscia]').forEach(function(e,i){gsap.fromTo(e,{xPercent:i%2?-6:6},{xPercent:i%2?6:-6,ease:'none',scrollTrigger:{trigger:e.parentNode,start:'top bottom',end:'bottom top',scrub:true}})})})</script>
+</body></html>
