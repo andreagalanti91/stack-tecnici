@@ -102,7 +102,7 @@ h3{font-stretch:112%;font-weight:650;letter-spacing:-.025em}
 .hero{position:relative;background:var(--blu);color:#fff}
 .palco{position:relative;overflow:hidden}
 .palco canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;visibility:hidden}.viva .palco canvas,.palco.viva canvas{opacity:1;visibility:visible}.gira{cursor:grab}.gira:active{cursor:grabbing}
-.passo{padding:40px var(--gut);max-width:760px}
+.passo{padding:40px var(--gut);max-width:760px}.hero:not(.viva) .passo:has(h1){padding-top:124px}
 .passo h1{font-size:clamp(44px,min(6.3vw,12.4svh),112px);line-height:.94}
 .passo h2{font-size:clamp(44px,min(6.3vw,12.4svh),112px);line-height:.94}
 .passo p{font-size:clamp(18px,1.35vw,22px);max-width:30em;margin-top:24px;line-height:1.45}
@@ -161,9 +161,14 @@ footer{background:var(--ink);color:#b4c0d4;padding:32px 0;font-size:15px}
 .mac .g{grid-template-columns:minmax(0,1fr)}.mac .fo{order:-1;position:relative;top:0}.mac .fo img{aspect-ratio:4/3}
 .pez figure:nth-child(n){grid-column:span 6}.pez figure:nth-child(1){grid-column:1/-1}.pez figure:nth-child(8){grid-column:1/-1}
 .film .vid{height:86svh}.scala{grid-template-columns:minmax(0,1fr)}.scala .palco{min-height:78svh;order:-1}.scala .tx{padding-top:0}.vere ul{grid-template-columns:repeat(2,minmax(0,1fr))}.sp .misura{gap:16px}}
+
+.moto{display:none;position:fixed;z-index:45;left:50%;bottom:22px;transform:translateX(-50%);align-items:center;gap:12px;min-height:54px;padding:0 26px;border:0;border-radius:27px;background:#fff;color:#111;box-shadow:0 0 0 2px #111;font-family:inherit;font-weight:600;font-size:17px;line-height:1;white-space:nowrap;cursor:pointer}.calmo .moto{display:inline-flex}
+/* sul telefono il testo sopra i video lascia posto al pulsante pausa */
+@media (max-width:960px){.film .tx p{padding-right:64px}}
 </style>
 </head>
-<body>
+<body><script>(function(){var h=document.documentElement,q='(prefers-reduced-motion: reduce)',mm=matchMedia.bind(window),si;h.classList.add('js');if(!mm(q).matches)return;try{si=sessionStorage.getItem('moto')}catch(e){}
+if(!si){h.classList.add('calmo');return}document.querySelectorAll('style').forEach(function(s){s.textContent=s.textContent.replace('(prefers-reduced-motion:reduce)','not all')});window.matchMedia=function(s){return s===q?mm('not all'):mm(s)}})()</script><button type="button" class="moto" onclick="try{sessionStorage.setItem('moto',1)}catch(e){}location.reload()"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg>Attiva le animazioni</button>
 <a class="skip" href="#main">Vai al contenuto</a>
 <header class="nav"><a class="logo" href="#main">B Più</a><nav aria-label="Principale"><a href="#spessori">Spessori</a><a href="#officina">Officina</a><a href="#pezzi">Pezzi</a><a href="#eclettica">Eclettica</a></nav><a class="btn" href="#contatti">Mandate il disegno</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#spessori">Spessori</a><a href="#officina">Officina</a><a href="#pezzi">Pezzi</a><a href="#eclettica">Eclettica</a><a href="#contatti">Mandate il disegno</a><a class="tel" href="tel:+390577936370">0577 936370</a></div>
 <main id="main">

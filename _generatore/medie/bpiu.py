@@ -3,6 +3,7 @@ Direzione: il blu del loro marchio a tutto campo e la lamiera vera sopra; caratt
 Momento forte: il laser taglia, il pezzo si stacca, si piega e diventa il vassoio forato che B Più produce. Poi si sceglie il metallo.
 Foto: sito attuale di B Più. Video Mixkit, licenza gratuita commerciale: 2244."""
 from comune import *
+import calmo
 CSS = OSSA + """
 :root{--bg:#e6eaef;--ink:#0d1a30;--soft:#46536a;--blu:#1c4a96;--focus:#ff8a1f;--err:#a3190f;--gut:clamp(20px,3.6vw,64px);--max:1560px;--font:"Mona Sans",system-ui,sans-serif}
 body{font-size:18px}
@@ -18,7 +19,7 @@ h3{font-stretch:112%;font-weight:650;letter-spacing:-.025em}
 .hero{position:relative;background:var(--blu);color:#fff}
 .palco{position:relative;overflow:hidden}
 .palco canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;visibility:hidden}.viva .palco canvas,.palco.viva canvas{opacity:1;visibility:visible}.gira{cursor:grab}.gira:active{cursor:grabbing}
-.passo{padding:40px var(--gut);max-width:760px}
+.passo{padding:40px var(--gut);max-width:760px}.hero:not(.viva) .passo:has(h1){padding-top:124px}
 .passo h1{font-size:clamp(44px,min(6.3vw,12.4svh),112px);line-height:.94}
 .passo h2{font-size:clamp(44px,min(6.3vw,12.4svh),112px);line-height:.94}
 .passo p{font-size:clamp(18px,1.35vw,22px);max-width:30em;margin-top:24px;line-height:1.45}
@@ -97,8 +98,8 @@ FAQ = [('Vi serve per forza un disegno?','No. Lavoriamo anche da un campione: ci
  ('Siete certificati?','Sì. Abbiamo la ISO 9001:2015 per la qualità e la EN 1090-1 per la carpenteria strutturale.'),
  ('Eclettica si adatta al mio soffitto?','La struttura si regola in altezza. Mandateci la misura da pavimento a pavimento e una foto del vano.')]
 html = head(title='B Più, taglio laser e piega lamiera a Poggibonsi', desc='Taglio laser in fibra, piega, punzonatura e saldatura di lamiera a Poggibonsi. Ferro, inox, alluminio, rame e ottone, dal disegno al pezzo finito. ISO 9001 ed EN 1090-1.', theme='#1c4a96', letter='B',
- fonts='family=Mona+Sans:wdth,wght@100..125,400..800', css=CSS, faq=FAQ, js=['../shared/js/three-scelto.min.js','../shared/js/palco.js','sito.js'],
- ld={'@type':'LocalBusiness','name':'B Più Srl','telephone':'+39 0577 936370','email':'info@bpiu.net','vatID':'02036570485','openingHours':['Mo-Fr 08:00-12:30','Mo-Fr 13:30-17:00'],'address':{'@type':'PostalAddress','streetAddress':'Via Arno 12','postalCode':'53036','addressLocality':'Poggibonsi','addressRegion':'SI','addressCountry':'IT'}}) + f"""<body>
+ fonts='family=Mona+Sans:wdth,wght@100..125,400..800', css=CSS + calmo.CSS, faq=FAQ, js=['../shared/js/three-scelto.min.js','../shared/js/palco.js','sito.js'],
+ ld={'@type':'LocalBusiness','name':'B Più Srl','telephone':'+39 0577 936370','email':'info@bpiu.net','vatID':'02036570485','openingHours':['Mo-Fr 08:00-12:30','Mo-Fr 13:30-17:00'],'address':{'@type':'PostalAddress','streetAddress':'Via Arno 12','postalCode':'53036','addressLocality':'Poggibonsi','addressRegion':'SI','addressCountry':'IT'}}) + f"""<body>{calmo.INIZIO}
 <a class="skip" href="#main">Vai al contenuto</a>
 {nav([('#spessori','Spessori'),('#officina','Officina'),('#pezzi','Pezzi'),('#eclettica','Eclettica')],'Mandate il disegno','0577 936370','B Più')}
 <main id="main">

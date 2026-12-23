@@ -86,7 +86,7 @@
       mp.uniforms.t.value = t; mp.uniforms.a.value = L(.2, .4, q); mp.uniforms.lim.value = X; mp.uniforms.q.value = P.h * P.r.getPixelRatio() * .013;
       var dist = mix(f ? 29 : 15.4, f ? 19 : 11.2, fuoco) * (f ? 1 : Math.max(1, 1.62 / P.cam.aspect)), e = mix(.16, .3, fuoco), mx = f ? mix(-.6, -1.2 + q * 2.6, fuoco) : mix(.1, -1.2 + q * 2.3, fuoco);
       P.cam.position.set(mx, Math.sin(e) * dist, Math.cos(e) * dist); P.cam.lookAt(mx, 0, 0);
-      P.sposta(f ? 0 : mix(.15, .08, fuoco), f ? mix(-.2, .1, L(.08, .24, q)) : mix(-.17, .13, L(.08, .24, q)));
+      P.sposta(f ? 0 : mix(.19, .08, fuoco), f ? mix(-.2, .1, L(.08, .24, q)) : mix(-.245, .13, L(.08, .24, q)));
     };
     P.pronto(); gsap.to(s, { entra: 1, duration: 2, ease: 'power3.out' });
     var passi = $('[data-passo]', hero), tl = gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom bottom', scrub: .5 } });

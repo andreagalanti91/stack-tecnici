@@ -132,9 +132,14 @@ footer{background:#0c2729;color:#b0c6c2;padding:32px 0;font-size:15px}
 .classe{gap:14px}.hero.viva .classe{flex-direction:column;align-items:flex-start;justify-content:flex-end;bottom:20px}.classe .n small{font-size:15px;margin-top:8px}.iso{width:100%}.iso button{flex:1;padding:0 6px}
 .fa .g{grid-template-columns:minmax(0,1fr)}.vie ol{grid-template-columns:repeat(2,minmax(0,1fr))}.vie li{min-height:190px;padding:18px}.vie li:nth-child(n){border-radius:0}.vie li:nth-child(1){border-radius:24px 0 0 0}.vie li:nth-child(2){border-radius:0 24px 0 0}.vie li:nth-child(3){border-radius:0 0 0 24px}.vie li:nth-child(4){border-radius:0 0 24px 0}
 .luoghi figure:nth-child(n){grid-column:span 6;aspect-ratio:4/3}.luoghi figure:nth-child(1){grid-column:1/-1}.vphp .g{grid-template-columns:minmax(0,1fr)}.prog ul{grid-template-columns:minmax(0,1fr)}.film .vid{height:80svh}.duo{grid-template-columns:minmax(0,1fr)}.duo .vid{height:56vw}.scelta button{padding:0 16px}}
+
+.moto{display:none;position:fixed;z-index:45;left:50%;bottom:22px;transform:translateX(-50%);align-items:center;gap:12px;min-height:54px;padding:0 26px;border:0;border-radius:27px;background:#fff;color:#111;box-shadow:0 0 0 2px #111;font-family:inherit;font-weight:600;font-size:17px;line-height:1;white-space:nowrap;cursor:pointer}.calmo .moto{display:inline-flex}
+/* sul telefono il testo sopra i video lascia posto al pulsante pausa */
+@media (max-width:960px){.film .tx p{padding-right:64px}}
 </style>
 </head>
-<body>
+<body><script>(function(){var h=document.documentElement,q='(prefers-reduced-motion: reduce)',mm=matchMedia.bind(window),si;h.classList.add('js');if(!mm(q).matches)return;try{si=sessionStorage.getItem('moto')}catch(e){}
+if(!si){h.classList.add('calmo');return}document.querySelectorAll('style').forEach(function(s){s.textContent=s.textContent.replace('(prefers-reduced-motion:reduce)','not all')});window.matchMedia=function(s){return s===q?mm('not all'):mm(s)}})()</script><button type="button" class="moto" onclick="try{sessionStorage.setItem('moto',1)}catch(e){}location.reload()"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg>Attiva le animazioni</button>
 <a class="skip" href="#main">Vai al contenuto</a>
 <header class="nav"><a class="logo" href="#main">Unitech</a><nav aria-label="Principale"><a href="#facciamo">Cosa facciamo</a><a href="#percorso">Percorso</a><a href="#estech">ESTech</a><a href="#progetti">Progetti</a></nav><a class="btn" href="#contatti">Parliamo del progetto</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#facciamo">Cosa facciamo</a><a href="#percorso">Percorso</a><a href="#estech">ESTech</a><a href="#progetti">Progetti</a><a href="#contatti">Parliamo del progetto</a><a class="tel" href="tel:+390577309312">0577 309312</a></div>
 <main id="main">

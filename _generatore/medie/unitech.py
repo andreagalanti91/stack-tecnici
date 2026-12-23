@@ -3,6 +3,7 @@ Direzione: la camera bianca. Porcellana, pavimento verde acqua, petrolio e il ro
 Momento forte: un metro cubo d'aria con un punto ogni mille particelle; scorrendo passa da ISO 8 a ISO 5 (limiti ISO 14644-1, particelle da 0,5 micron in su).
 Foto: sito attuale di Unitech. Video Mixkit, licenza gratuita commerciale: 4745, 4779, 4750, 4767."""
 from comune import *
+import calmo
 CSS = OSSA + """
 :root{--bg:#f1f5f4;--ink:#12373a;--soft:#46605f;--acqua:#c4d3cf;--rosso:#e5301f;--focus:#e5301f;--err:#b3190c;--gut:clamp(20px,3.4vw,60px);--max:1560px;--font:"Wix Madefor Display",system-ui,sans-serif}
 body{font-size:18px}
@@ -63,8 +64,8 @@ FAQ = [('Seguite anche solo una parte del lavoro?','Sì. Potete affidarci tutto,
  ('Che cos’è il VPHP?','È perossido di idrogeno vaporizzato. Decontamina stanze, isolatori, pass-box e filtri HEPA. I generatori li costruiamo noi, con il marchio ESTech.'),
  ('Lavorate anche all’estero?','Sì. Abbiamo lavorato in Algeria e in Svizzera, oltre che in Italia.')]
 html = head(title='Unitech, impianti farmaceutici e camere bianche chiavi in mano', desc='Unitech progetta, costruisce e valida impianti farmaceutici: camere bianche ISO 14644-1, HVAC, fluidi puri, BMS e SCADA, biodecontaminazione VPHP. Monteriggioni, Siena, dal 1996.', theme='#12373a', letter='U',
- fonts='family=Wix+Madefor+Display:wght@400..700', css=CSS, faq=FAQ, js=['../shared/js/three-scelto.min.js','../shared/js/palco.js','sito.js'],
- ld={'@type':'Organization','name':'Unitech Srl','telephone':'+39 0577 309312','email':'info@unitech-si.com','vatID':'00905370524','foundingDate':'1996','address':{'@type':'PostalAddress','streetAddress':'Via della Resistenza 67, Badesse','postalCode':'53035','addressLocality':'Monteriggioni','addressRegion':'SI','addressCountry':'IT'}}) + f"""<body>
+ fonts='family=Wix+Madefor+Display:wght@400..700', css=CSS + calmo.CSS, faq=FAQ, js=['../shared/js/three-scelto.min.js','../shared/js/palco.js','sito.js'],
+ ld={'@type':'Organization','name':'Unitech Srl','telephone':'+39 0577 309312','email':'info@unitech-si.com','vatID':'00905370524','foundingDate':'1996','address':{'@type':'PostalAddress','streetAddress':'Via della Resistenza 67, Badesse','postalCode':'53035','addressLocality':'Monteriggioni','addressRegion':'SI','addressCountry':'IT'}}) + f"""<body>{calmo.INIZIO}
 <a class="skip" href="#main">Vai al contenuto</a>
 {nav([('#facciamo','Cosa facciamo'),('#percorso','Percorso'),('#estech','ESTech'),('#progetti','Progetti')],'Parliamo del progetto','0577 309312','Unitech')}
 <main id="main">
