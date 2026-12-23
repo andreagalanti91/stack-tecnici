@@ -1,4 +1,4 @@
-"""Pezzi comuni ai siti semprucci, 2c-macchine e silla. Ogni sito ha il proprio CSS e la propria impaginazione."""
+"""Pezzi comuni ai siti delle aziende medio-grandi. Ogni sito ha il proprio CSS e la propria impaginazione."""
 import json, os
 from html import escape as h
 from urllib.parse import quote
@@ -60,11 +60,51 @@ dialog[open]{animation:dlg .24s cubic-bezier(.2,.8,.2,1)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 """
 
-def head(*, title, desc, theme, letter, fonts, css, ld, faq=None, lang='it', up='../', preload='', text=None, alt=''):
+# Ossatura comune ai siti più recenti: misure e comportamento, mai colori o caratteri
+OSSA = """
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;text-decoration:none;font-weight:600;transition:transform .16s cubic-bezier(.2,.8,.2,1),background-color .16s,color .16s}
+.btn:active{transform:scale(.97)}
+.nav{position:fixed;z-index:50;display:flex;align-items:center;gap:30px}
+.logo{text-decoration:none;margin-right:auto}
+.nav nav{display:flex;gap:28px}.nav nav a{text-decoration:none}
+.nav .btn{min-height:44px;padding:0 20px}
+.burger{width:44px;height:44px;place-items:center}
+@media (hover:hover) and (pointer:fine){.nav nav a:hover,footer a:hover,.logo:hover{text-decoration:underline;text-underline-offset:5px}}
+#menu{padding:110px var(--gut) 40px}
+#menu a{display:block;font-size:36px;text-decoration:none;padding:10px 0}
+#menu .tel{font-size:22px;margin-top:30px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(30px,6vw,110px)}
+.even{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pad{padding-block:clamp(80px,10vw,150px)}
+address{font-style:normal;line-height:1.9}address a{text-underline-offset:4px}
+form{display:grid;gap:12px}
+input:not([type=range]),textarea,select{width:100%;padding:13px 14px;min-height:50px;border-radius:0}
+form .btn{justify-self:start}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between}
+.vid{aspect-ratio:16/9}
+@media (max-width:960px){.nav nav,.nav .btn{display:none}.nav{gap:0}.two,.even{grid-template-columns:minmax(0,1fr)}}
+"""
+
+def nav(items, cta, tel, logo, lang_link=''):
+    """Barra e pannello di navigazione con le stesse voci."""
+    a = ''.join(f'<a href="{x}">{t}</a>' for x, t in items); n = ''.join(c for c in tel if c.isdigit())
+    return (f'<header class="nav"><a class="logo" href="#main">{logo}</a><nav aria-label="Principale">{a}{lang_link}</nav><a class="btn" href="#contatti">{cta}</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false">{ico("menu")}</button></header>'
+            f'<div id="menu">{a}{lang_link}<a href="#contatti">{cta}</a><a class="tel" href="tel:+39{n}">{tel}</a></div>')
+
+def form(mail, subject, ask, cta, extra=''):
+    return (f'<form data-mail="{mail}" data-subject="{subject}">{field("nome","Nome e azienda",req=True,extra="autocomplete=\'name\'")}{field("email","Email","email",True,"autocomplete=\'email\'")}'
+            f'{field("telefono","Telefono (facoltativo)","tel",extra="autocomplete=\'tel\'")}{extra}{field("messaggio",ask,"area",True)}<button class="btn">{cta}</button><p role="status"></p></form>')
+
+def img(src, w, hh, alt='', c='', eager=False):
+    return f'<img src="img/{src}" width="{w}" height="{hh}" alt="{h(alt)}"{f" class={chr(34)}{c}{chr(34)}" if c else ""}{" fetchpriority=high" if eager else " loading=lazy"}>'
+
+def head(*, title, desc, theme, letter, fonts, css, ld, faq=None, lang='it', up='../', preload='', text=None, alt='', js=()):
     icon = f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='8' fill='{theme}'/><text x='32' y='46' font-family='Arial,sans-serif' font-size='40' font-weight='700' fill='#fff' text-anchor='middle'>{letter}</text></svg>"
     lds = [dict({'@context': 'https://schema.org'}, **ld)]
     if faq: lds.append({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]})
+    extra = js
     js = ''.join(f'<script src="{up}shared/js/{f}" defer></script>\n' for f in ('gsap.min.js', 'ScrollTrigger.min.js', 'lenis.min.js', 'scena.js'))
+    js += ''.join(f'<script src="{f}" defer></script>\n' for f in extra)
     t = f'<script>window.SITE_TEXT={json.dumps(text, ensure_ascii=False)}</script>\n' if text else ''
     return f"""<!doctype html>
 <html lang="{lang}">
