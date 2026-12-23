@@ -18,6 +18,13 @@ Un sito per azienda, ognuno nella sua cartella. Pronto per GitHub Pages: carica 
 | semprucci/ | Semprucci Nello & Figlio Srl |
 | 2c-macchine/ | 2C Macchine Srl |
 | silla/ (italiano), silla/en/ (inglese) | Silla Macchine Edili e Stradali Srl |
+| triax/ | Triax Srl |
+| gori/ | Gori Srl Sistemi Elettrici |
+| cosmec/ | Cosmec Technology Srl |
+| tm/ | T.M. Srl Tecnologie Meccaniche |
+| ortimini/ | Ortimini Fonderia Srl |
+| torneria-toscana/ | Torneria Toscana Srl |
+| elettrotec/ | Elettro.Tec. Srl |
 
 `shared/` contiene video (Mixkit, solo clip con "Mixkit Stock Video Free License", valida per uso commerciale: la "Restricted License" è solo per uso personale, quindi va controllata la pagina di ogni clip) e foto stock (Unsplash) usati da più siti. Le foto in `<cartella>/img/` vengono dai siti attuali delle aziende.
 
@@ -42,3 +49,11 @@ Tre siti con impaginazione propria, generati da `_generatore/medie/<sito>.py` (i
 - Foto illustrative da Unsplash: la barra in apertura e i quattro metalli di Semprucci (la versione in ottone è una colorazione della stessa foto), il multistrato di 2C Macchine, il getto in cantiere di Silla. Video da Mixkit con licenza gratuita a uso commerciale: 2247, 771, 1457.
 - Icone Solar di 480 Design (CC BY 4.0).
 - Da confermare con le aziende prima della pubblicazione: i dati delle schede Silla (alcune sono del 2017) e la disponibilità delle macchine usate di 2C.
+
+## Triax, Gori, Cosmec, T.M., Ortimini, Torneria Toscana ed Elettro.Tec.
+Stesso sistema dei tre siti sopra: un generatore per sito in `_generatore/medie/` e il movimento specifico di ogni pagina in `<cartella>/sito.js`.
+
+- Foto e dati vengono dai siti attuali delle aziende, con i testi riscritti.
+- Foto illustrative da Unsplash: il tondino e l'armatura di Triax (`1745909247906-123b53b70e06`, `1768677903496-becc4be07258`), la sabbia di Ortimini (`1534593963832-01c3595183bd`). La scritta "Alluminio" di Ortimini è un'immagine creata per il sito.
+- Video da Mixkit con licenza gratuita a uso commerciale: Triax 4010, Gori 4319, Cosmec 39695, T.M. 2236, Ortimini 2861, Torneria Toscana 2238 e 2252, Elettro.Tec. 2244.
+- Da confermare con le aziende: la norma ISO 9001 di Ortimini (sul loro sito c'è un'edizione vecchia), la partita IVA di Cosmec (non è sul sito attuale), i dati tecnici delle macchine Triax e Cosmec.

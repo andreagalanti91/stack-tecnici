@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Torneria Toscana, tornitura da barra e fresatura a Poggibonsi</title>
+<meta name="description" content="Tornitura da barra fino a 70 mm e fresatura CNC in inox, alluminio, ottone, rame, bronzo e titanio. Su disegno o su campione, a Poggibonsi.">
+<meta property="og:title" content="Torneria Toscana, tornitura da barra e fresatura a Poggibonsi">
+<meta property="og:description" content="Tornitura da barra fino a 70 mm e fresatura CNC in inox, alluminio, ottone, rame, bronzo e titanio. Su disegno o su campione, a Poggibonsi.">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f7d548">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%278%27%20fill%3D%27%23f7d548%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Arial%2Csans-serif%27%20font-size%3D%2740%27%20font-weight%3D%27700%27%20fill%3D%27%23fff%27%20text-anchor%3D%27middle%27%3ET%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="preload" as="image" href="img/v-2238.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Torneria Toscana Srl", "telephone": "+39 0577 936740", "email": "torneriatoscana@torneriatoscana.it", "vatID": "00794500520", "address": {"@type": "PostalAddress", "streetAddress": "Via Umbria 10/12", "postalCode": "53036", "addressLocality": "Poggibonsi", "addressRegion": "SI", "addressCountry": "IT"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Possiamo mandarvi un campione invece del disegno?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Lavoriamo su disegno o su campione fornito dal cliente."}}, {"@type": "Question", "name": "Che metalli avete in magazzino?", "acceptedAnswer": {"@type": "Answer", "text": "Teniamo a magazzino acciaio inox, alluminio, ottone e acciaio al piombo. Rame, bronzo e titanio si ordinano per la commessa."}}, {"@type": "Question", "name": "Fate anche lavorazioni urgenti?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Il magazzino dei materiali serve proprio a partire subito con le commesse urgenti."}}, {"@type": "Question", "name": "Il pezzo esce finito?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. I torni hanno utensili motorizzati e contromandrino, e le rifiniture si fanno nella nostra officina senza passare da altre aziende."}}]}</script>
+<script src="../shared/js/gsap.min.js" defer></script>
+<script src="../shared/js/ScrollTrigger.min.js" defer></script>
+<script src="../shared/js/lenis.min.js" defer></script>
+<script src="../shared/js/scena.js" defer></script>
+<script src="sito.js" defer></script>
+<style>
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:90px}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-stopped{overflow:hidden}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+h1,h2,h3{text-wrap:balance;line-height:1.08}
+p{text-wrap:pretty}
+ul,ol{padding:0;list-style:none}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+[hidden]{display:none!important}
+section,footer{scroll-margin-top:84px}
+[tabindex="-1"]:focus{outline:none}
+.w{display:inline-block;will-change:transform}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.i{width:22px;height:22px;flex:none}
+.skip{position:absolute;left:12px;top:-80px;z-index:100;background:var(--ink);color:var(--bg);padding:12px 18px}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{width:min(100% - 2*var(--gut),var(--max));margin-inline:auto}
+.vid{position:relative;overflow:hidden}
+.vid video{width:100%;height:100%;object-fit:cover}
+.vid>button{position:absolute;right:20px;bottom:20px;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.55);color:#fff;z-index:2}
+.vid>button .play,.vid>button.paused .pause{display:none}.vid>button.paused .play{display:block}
+.field{display:grid;gap:6px}
+.err{color:var(--err);font-size:15px;min-height:1.4em}
+details summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:24px}
+details summary::-webkit-details-marker{display:none}
+details .i{transition:transform .25s cubic-bezier(.2,.8,.2,1)}details[open] .i{transform:rotate(180deg)}
+dialog{border:0;padding:0;margin:auto;color:inherit;max-width:none;max-height:none}
+dialog::backdrop{background:rgba(12,18,22,.6)}
+dialog[open]{animation:dlg .24s cubic-bezier(.2,.8,.2,1)}
+@keyframes dlg{from{opacity:0;transform:translateY(14px)}}
+#menu{position:fixed;inset:0;z-index:40;visibility:hidden;opacity:0;transition:opacity .22s ease-out,visibility 0s .22s;overflow:auto}
+#menu.open{visibility:visible;opacity:1;transition:opacity .22s ease-out}
+.burger{display:none}
+@media (max-width:960px){.burger{display:grid}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;text-decoration:none;font-weight:600;transition:transform .16s cubic-bezier(.2,.8,.2,1),background-color .16s,color .16s}
+.btn:active{transform:scale(.97)}
+.nav{position:fixed;z-index:50;display:flex;align-items:center;gap:30px}
+.logo{text-decoration:none;margin-right:auto}
+.nav nav{display:flex;gap:28px}.nav nav a{text-decoration:none}
+.nav .btn{min-height:44px;padding:0 20px}
+.burger{width:44px;height:44px;place-items:center}
+@media (hover:hover) and (pointer:fine){.nav nav a:hover,footer a:hover,.logo:hover{text-decoration:underline;text-underline-offset:5px}}
+#menu{padding:110px var(--gut) 40px}
+#menu a{display:block;font-size:36px;text-decoration:none;padding:10px 0}
+#menu .tel{font-size:22px;margin-top:30px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(30px,6vw,110px)}
+.even{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pad{padding-block:clamp(80px,10vw,150px)}
+address{font-style:normal;line-height:1.9}address a{text-underline-offset:4px}
+form{display:grid;gap:12px}
+input:not([type=range]),textarea,select{width:100%;padding:13px 14px;min-height:50px;border-radius:0}
+form .btn{justify-self:start}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between}
+.vid{aspect-ratio:16/9}
+@media (max-width:960px){.nav nav,.nav .btn{display:none}.nav{gap:0}.two,.even{grid-template-columns:minmax(0,1fr)}}
+
+:root{--bg:#f7f6f1;--yel:#f7d548;--ink:#17181a;--soft:#55565a;--dark:#17181a;--focus:#17181a;--err:#a3240f;--gut:clamp(18px,4.5vw,76px);--max:1400px;--font:"Barlow",system-ui,sans-serif;--cond:"Barlow Semi Condensed","Arial Narrow",sans-serif}
+body{font-size:18px}
+h1,h2,h3,.logo{font-family:var(--cond);font-weight:700;letter-spacing:-.025em}
+h2{font-size:clamp(40px,5.4vw,88px);line-height:.96}
+.btn{background:var(--ink);color:#fff;border-radius:0}
+@media (hover:hover) and (pointer:fine){.btn:hover{background:#3a3b3f}}
+.nav{top:0;left:0;right:0;padding:10px var(--gut);background:var(--yel)}
+.logo{font-size:27px}
+#menu{background:var(--yel)}#menu a{font-family:var(--cond);font-weight:700;font-size:42px}#menu .tel{font-family:var(--font);font-weight:500}
+.hero{position:relative;background:var(--yel);min-height:max(100svh,660px);overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr);align-items:center}
+.hero .wrap{position:relative;z-index:1;padding:96px 0 40px}
+h1{font-size:clamp(54px,min(8vw,14.5vh),148px);line-height:.86;letter-spacing:-.045em;max-width:6.6em}
+.hero p{font-size:clamp(18px,1.4vw,21px);max-width:32ch;margin:24px 0}
+.disco{position:absolute;right:-7vw;top:50%;width:min(58vw,112vh);aspect-ratio:1;margin-top:calc(min(58vw,112vh)*-.47);}
+.disco::after{content:'';position:absolute;inset:-2px;background:radial-gradient(circle closest-side,transparent 99.2%,var(--yel) 99.6%)}
+.disco video{width:100%;height:100%;object-fit:cover;transition:filter .3s ease-out}
+[data-metalli=inox] .disco video{filter:grayscale(1) brightness(1.02) contrast(1.08)}[data-metalli=alluminio] .disco video{filter:grayscale(1) brightness(1.24) contrast(.82)}
+[data-metalli=ottone] .disco video{filter:saturate(2.1) hue-rotate(6deg) brightness(1.02)}[data-metalli=rame] .disco video{filter:saturate(2.5) hue-rotate(-17deg) brightness(.86)}
+[data-metalli=bronzo] .disco video{filter:saturate(1.7) hue-rotate(-4deg) brightness(.68)}[data-metalli=titanio] .disco video{filter:grayscale(.82) brightness(.72) contrast(1.05)}[data-metalli=piombo] .disco video{filter:grayscale(1) brightness(.84) contrast(1.2)}
+.met{display:flex;flex-wrap:wrap;gap:6px;margin-top:clamp(26px,5vh,54px);max-width:520px}
+.met button{min-height:46px;padding:0 16px;border:2px solid var(--ink);font-weight:600;background:var(--yel);transition:background-color .16s,color .16s,transform .16s}
+.met button:active{transform:scale(.97)}.met [aria-pressed=true]{background:var(--ink);color:var(--yel)}
+.ferma{position:absolute;z-index:2;right:var(--gut);bottom:26px;min-height:46px;padding:0 18px;background:var(--ink);color:#fff;font-weight:600}
+.say{padding:clamp(90px,12vw,180px) 0}.say p{font-family:var(--cond);font-weight:600;font-size:clamp(30px,4.3vw,68px);line-height:1.06;letter-spacing:-.03em;max-width:19em}
+.film{position:relative;background:var(--dark);color:#fff}.film .vid{height:min(92vh,56.25vw);width:100%;aspect-ratio:auto}
+.film h2{position:absolute;left:var(--gut);bottom:clamp(20px,4vw,56px);max-width:8em;text-shadow:0 2px 30px rgba(0,0,0,.7);z-index:1;pointer-events:none}
+.pezzi{background:#000;color:#fff}
+.pezzi .g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(24px,3vw,50px) clamp(16px,2vw,34px);margin-top:clamp(30px,4vw,60px);align-items:center}
+.pezzi img{width:100%}.pezzi figure:nth-child(1){grid-column:1/6}.pezzi figure:nth-child(2){grid-column:7/12}.pezzi figure:nth-child(3){grid-column:2/6}.pezzi figure:nth-child(4){grid-column:7/13}
+.pezzi figcaption{padding-top:10px;color:#c9c9cb;max-width:40ch}
+.sett{font-family:var(--cond);font-weight:600;font-size:clamp(26px,3vw,46px);line-height:1.15;letter-spacing:-.02em;margin-top:clamp(50px,6vw,90px);max-width:26em;color:var(--yel)}
+.torni table{width:100%;border-collapse:collapse;margin-top:clamp(30px,4vw,60px)}
+.torni td{padding:clamp(14px,1.6vw,24px) 20px clamp(14px,1.6vw,24px) 0;border-top:3px solid var(--ink);vertical-align:baseline}.torni tr:last-child td{border-bottom:3px solid var(--ink)}
+.torni td:first-child{font-family:var(--cond);font-weight:700;font-size:clamp(44px,6.6vw,108px);letter-spacing:-.045em;line-height:.9;white-space:nowrap;width:30%}
+.torni td b{font-family:var(--cond);font-size:clamp(24px,2.2vw,34px);line-height:1.1}.torni td:last-child{color:var(--soft);max-width:44ch}
+.off{display:grid;grid-template-columns:1fr 1fr}.off img{width:100%;aspect-ratio:1;object-fit:cover}
+.prev{background:var(--yel)}
+.prev form{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:clamp(30px,4vw,56px)}
+.prev label{font-weight:600}.prev input,.prev select{background:#fff;border:2px solid var(--ink);font-size:20px;min-height:58px}
+.prev .es{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.6fr) auto;gap:20px 40px;align-items:center;margin-top:16px}
+.prev .es p{font-family:var(--cond);font-weight:600;font-size:clamp(26px,2.9vw,44px);line-height:1.1;letter-spacing:-.02em;max-width:24em}
+.lav .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px clamp(20px,4vw,60px);margin-top:clamp(30px,4vw,60px)}.lav h3{font-size:clamp(26px,2.3vw,36px);margin-bottom:8px;line-height:1.05}.lav p{color:var(--soft);max-width:38ch}
+.faq{background:#eae8df}.faq details{border-bottom:2px solid #c6c3b6}.faq summary{padding:20px 0}.faq h3{font-family:var(--font);font-weight:600;font-size:20px;line-height:1.3;letter-spacing:0}.faq details p{padding:0 40px 24px 0;color:var(--soft);max-width:60ch}
+.end{background:var(--dark);color:#fff;--focus:var(--yel)}.end .lead{margin:20px 0 34px;max-width:38ch;font-size:20px;color:#d6d6d8}.end form{--err:#ffb9a8}.end input,.end textarea{background:#2c2d31;border:1.5px solid #83848a}.end .btn{background:var(--yel);color:var(--ink)}
+@media (hover:hover){.end .btn:hover{background:#ffe57a}}
+footer{background:#000;color:#bdbdc0;padding:34px 0;font-size:15px}
+@media (max-width:960px){.hero{min-height:0;display:block}.hero .wrap{padding:86px 0 0}.disco{position:relative;right:auto;top:auto;margin:26px -14vw -34vw auto;width:104vw}h1{font-size:clamp(54px,16.5vw,110px)}.met{margin-top:22px}.ferma{bottom:16px;right:auto;left:var(--gut)}
+.film .vid{height:auto;aspect-ratio:4/3}.pezzi .g{grid-template-columns:minmax(0,1fr)}.pezzi figure:nth-child(n){grid-column:1}
+.torni td{display:block;border:0;padding:0 0 6px;width:auto!important}.torni tr{display:block;border-top:3px solid var(--ink);padding:16px 0}.torni tr:last-child td{border:0}.torni td:first-child{font-size:64px}
+.prev form{grid-template-columns:repeat(2,minmax(0,1fr))}.prev .es,.lav .g{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="nav"><a class="logo" href="#main">Torneria Toscana</a><nav aria-label="Principale"><a href="#pezzi">I pezzi</a><a href="#macchine">Le macchine</a><a href="#preventivo">Preventivo</a><a href="#domande">Domande</a></nav><a class="btn" href="#contatti">Mandateci un disegno</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#pezzi">I pezzi</a><a href="#macchine">Le macchine</a><a href="#preventivo">Preventivo</a><a href="#domande">Domande</a><a href="#contatti">Mandateci un disegno</a><a class="tel" href="tel:+390577936740">0577 936740</a></div>
+<main id="main">
+<section class="hero" data-metalli="ottone"><div class="wrap"><h1 data-intro>Torniamo il vostro metallo</h1><p>Tornitura da barra fino a 70 mm e fresatura CNC, su disegno o su campione. A Poggibonsi da oltre vent’anni.</p><a class="btn" href="#contatti">Mandateci un disegno</a><div class="met" role="group" aria-label="Metallo del pezzo"><button type="button" data-metallo="inox" aria-pressed="false">Acciaio inox</button><button type="button" data-metallo="alluminio" aria-pressed="false">Alluminio</button><button type="button" data-metallo="ottone" aria-pressed="true">Ottone</button><button type="button" data-metallo="rame" aria-pressed="false">Rame</button><button type="button" data-metallo="bronzo" aria-pressed="false">Bronzo</button><button type="button" data-metallo="titanio" aria-pressed="false">Titanio</button><button type="button" data-metallo="piombo" aria-pressed="false">Acciaio al piombo</button></div></div>
+<div class="disco"><video muted loop playsinline preload="metadata" poster="img/v-2238.jpg" width="960" height="960" aria-label="Un pezzo in metallo che gira sul tornio"><source src="video/2238.mp4" type="video/mp4"></video></div><button type="button" class="ferma" data-ferma hidden></button></section>
+<section class="say"><div class="wrap"><p data-bright>La barra entra da un lato e il pezzo esce finito dall’altro. Forature, fresature e riprese si fanno nella stessa macchina, senza spostarlo.</p></div></section>
+<section class="film"><div class="vid" data-video><video muted loop playsinline preload="none" poster="img/v-2252.jpg" width="1280" height="720"><source src="video/2252.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div><h2>Dalla barra al pezzo</h2></section>
+<section class="pezzi pad" id="pezzi"><div class="wrap"><h2 data-split>Fatti qui</h2><div class="g">
+<figure><img src="img/p2.jpg" width="400" height="300" alt="Boccole, ghiere e raccordi torniti in acciaio" loading=lazy><figcaption>Boccole, ghiere e raccordi in acciaio</figcaption></figure><figure><img src="img/p6.jpg" width="400" height="300" alt="Blocchetti in ottone fresati e forati" loading=lazy><figcaption>Blocchetti in ottone, fresati e forati</figcaption></figure>
+<figure><img src="img/p7.jpg" width="400" height="300" alt="Particolari fresati in alluminio e acciaio" loading=lazy><figcaption>Particolari fresati dal pieno</figcaption></figure><figure><img src="img/p1.jpg" width="400" height="300" alt="Pezzi in ottone, bronzo e acciaio di forme diverse" loading=lazy><figcaption>Minuterie in ottone, bronzo e acciaio</figcaption></figure></div>
+<p class="sett">Per idraulica, rubinetteria, illuminazione, oleodinamica, auto, elettromeccanica e arredamento.</p></div></section>
+<section class="torni pad" id="macchine"><div class="wrap"><h2 data-split>Il diametro decide la macchina</h2><table>
+<tr><td>20 mm</td><td><b>Gildemeister a fantina mobile</b></td><td>Per i pezzi piccoli, lunghi e sottili.</td></tr>
+<tr><td>68 mm</td><td><b>Biglia CNC</b></td><td>Torretta motorizzata e contromandrino: il pezzo si riprende dall’altro lato senza toglierlo.</td></tr>
+<tr><td>70 mm</td><td><b>Gildemeister</b></td><td>Il passaggio barra più grande che abbiamo.</td></tr>
+<tr><td>Fresatura</td><td><b>Due centri verticali Daewoo</b></td><td>Mynx 540 con tavola girevole, VC 400 con cambio pallet per le serie più numerose.</td></tr></table></div></section>
+<div class="off"><img src="img/officina-1.jpg" width="615" height="615" alt="I torni a controllo numerico nell’officina di Poggibonsi" loading=lazy><img src="img/officina-2.jpg" width="615" height="615" alt="La fila dei torni automatici" loading=lazy></div>
+<section class="prev pad" id="preventivo"><div class="wrap"><h2 data-split>Che pezzo vi serve?</h2><form data-preventivo><div class="field"><label for="p-tipo">Lavorazione</label><select id="p-tipo"><option value="tornito">Tornitura</option><option value="fresato">Fresatura</option></select></div><div class="field"><label for="p-mat">Materiale</label><select id="p-mat"><option>Ottone</option><option>Acciaio inox</option><option>Alluminio</option><option>Rame</option><option>Bronzo</option><option>Titanio</option><option>Acciaio al piombo</option></select></div><div class="field"><label for="p-dia">Diametro in mm</label><input id="p-dia" type="number" min="1" max="200" step="0.5" value="32" inputmode="decimal"></div><div class="field"><label for="p-qta">Quantità</label><input id="p-qta" type="number" min="1" step="1" value="500" inputmode="numeric"></div>
+<div class="es"><p data-esito role="status">Scegliete lavorazione, materiale, diametro e quantità.</p><a class="btn" href="#contatti">Chiedete il preventivo</a></div></form></div></section>
+<section class="lav pad"><div class="wrap"><h2 data-split>Perché i tempi si rispettano</h2><div class="g"><div><h3>Il materiale c’è già</h3><p>Inox, alluminio, ottone e acciaio al piombo sono a magazzino. Le urgenze partono subito.</p></div><div><h3>Le rifiniture restano qui</h3><p>Trapani, frese e filettatrici manuali completano il pezzo in officina, senza passaggi esterni.</p></div><div><h3>Il controllo si decide prima</h3><p>Per i pezzi complessi studiamo in anticipo gli strumenti di misura giusti.</p></div></div></div></section>
+<section class="faq pad" id="domande"><div class="wrap two"><h2>Prima di ordinare</h2><div><details><summary><h3>Possiamo mandarvi un campione invece del disegno?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Sì. Lavoriamo su disegno o su campione fornito dal cliente.</p></details><details><summary><h3>Che metalli avete in magazzino?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Teniamo a magazzino acciaio inox, alluminio, ottone e acciaio al piombo. Rame, bronzo e titanio si ordinano per la commessa.</p></details><details><summary><h3>Fate anche lavorazioni urgenti?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Sì. Il magazzino dei materiali serve proprio a partire subito con le commesse urgenti.</p></details><details><summary><h3>Il pezzo esce finito?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Sì. I torni hanno utensili motorizzati e contromandrino, e le rifiniture si fanno nella nostra officina senza passare da altre aziende.</p></details></div></div></section>
+<section class="end pad" id="contatti"><div class="wrap two even"><div><h2>Mandateci un disegno</h2><p class="lead">Scrivete due righe, il disegno lo allegate all’email che si apre alla fine. Se avete compilato il preventivo, la richiesta è già scritta.</p><address>Torneria Toscana Srl<br>Via Umbria 10/12, 53036 Poggibonsi (Siena)<br><a href="tel:+390577936740">0577 936740</a><br><a href="mailto:torneriatoscana@torneriatoscana.it">torneriatoscana@torneriatoscana.it</a><br>Ufficio tecnico: <a href="mailto:ufficiotecnico@torneriatoscana.it">ufficiotecnico@torneriatoscana.it</a><br><a href="https://www.google.com/maps/search/?api=1&amp;query=Via+Umbria+10+Poggibonsi" target="_blank" rel="noopener">Apri la mappa</a></address></div><form data-mail="ufficiotecnico@torneriatoscana.it" data-subject="Richiesta di preventivo dal sito"><div class="field"><label for="nome">Nome e azienda</label><input id="nome" name="nome" type="text" required aria-describedby="nome-e" autocomplete='name'><span class="err" id="nome-e"></span></div><div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required aria-describedby="email-e" autocomplete='email'><span class="err" id="email-e"></span></div><div class="field"><label for="telefono">Telefono (facoltativo)</label><input id="telefono" name="telefono" type="tel" aria-describedby="telefono-e" autocomplete='tel'><span class="err" id="telefono-e"></span></div><div class="field"><label for="messaggio">Che pezzo vi serve?</label><textarea id="messaggio" name="messaggio" rows="5" required aria-describedby="messaggio-e" ></textarea><span class="err" id="messaggio-e"></span></div><button class="btn">Mandateci un disegno</button><p role="status"></p></form></div></section>
+</main>
+<footer><div class="wrap"><span>Torneria Toscana Srl, P.IVA 00794500520</span><span>Foto di pezzi e officina: archivio Torneria Toscana. I video sono illustrativi.</span></div></footer>
+</body></html>
