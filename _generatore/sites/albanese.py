@@ -39,7 +39,7 @@ SITE=dict(
        lead='Docenti qualificati, direttamente nella tua azienda e senza costi aggiuntivi.',
        checks=['Lavoratori, preposti e dirigenti','Rappresentanti dei lavoratori (RLS)','Addetti antincendio','Attestato di frequenza']),
   dict(type='contact', h2='Mettiamoci in regola insieme.', p='Dicci che attività hai e quante persone ci lavorano: ti indichiamo cosa serve.',
-       video=V+'chianti-vineyards-8296.mp4', poster=S+'tuscany-hills-cypress.jpg',
+       video=V+'hills-sunrise-3128.mp4', poster=S+'hills-sunrise-3128.jpg',
        info=[('Studio','Via Caduti della Folgore 144, 53035 Monteriggioni (SI)'),('Cellulare','<a href="tel:+393280850318">328 0850318</a>'),('Email','<a href="mailto:info@studio-albanese.it">info@studio-albanese.it</a>')],
        options=['Sicurezza sul lavoro','Sicurezza nei cantieri','Prevenzione incendi','Acustica','Certificazione energetica','Formazione','Altro'],
        placeholder='Officina con 8 dipendenti a Monteriggioni, dobbiamo aggiornare il DVR…', submit='Chiedi una consulenza'),

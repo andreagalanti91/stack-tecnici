@@ -34,7 +34,7 @@ SITE=dict(
        items=[('Commerciale','Strategie di vendita, progettazione della rete commerciale, marketing e accesso a nuovi mercati internazionali.'),('Controllo di gestione','Misura delle performance, controllo dei costi, budget, contabilità industriale e business intelligence.'),('Strategia','Posizionamento, punti di forza e rischi, piano di sviluppo e piano finanziario di medio periodo.')]),
   dict(type='steps', id='storia', eyebrow='La nostra storia', items=[('1951','Nasce lo Studio Vanni, riferimento del territorio per l\'amministrazione del personale.'),('Gli anni della crescita','Le competenze si allargano agli aspetti legali, alle relazioni industriali e al costo del lavoro.'),('2003','Nasce Vanni & Associati, con professionisti che hanno diretto multinazionali e PMI.'),('2006','V.A. Consulting Srl diventa la struttura dedicata alla consulenza di direzione.')]),
   dict(type='contact', h2='Parliamo della tua azienda.', p='Raccontaci di cosa hai bisogno: ti mettiamo in contatto con la persona giusta dello studio.',
-       video=V+'tuscany-vineyards-landscape.mp4', poster=S+'tuscan-hills-dusk.jpg',
+       video=V+'hills-sunrise-3128.mp4', poster=S+'hills-sunrise-3128.jpg',
        info=[('Studio','Galleria Cav. O. Vittorio Veneto 23, 53036 Poggibonsi (SI)'),('Telefono','<a href="tel:+390577981533">0577 981533</a>'),('Email','<a href="mailto:info@vanniconsulenze.it">info@vanniconsulenze.it</a>')],
        options=['Paghe e amministrazione del personale','Risorse umane e selezione','Organizzazione aziendale','Strategia d\'impresa','Altro'],
        placeholder='Azienda con 15 dipendenti a Poggibonsi, cerchiamo uno studio per le paghe…', submit='Fissa un incontro'),

@@ -31,7 +31,7 @@ SITE=dict(
        items=['Separazioni e divorzi','Tribunale dei Minori','Successioni e divisioni','Proprietà e diritti reali','Locazioni e sfratti','Problemi condominiali','Tutele, curatele e amministrazioni di sostegno','Controversie di lavoro','Agenzia e mediazione','Responsabilità civile e medica','Sinistri stradali','Infortuni sul lavoro','Recupero crediti','Procedure concorsuali','Contratti commerciali','Diritto agrario','Diritto tributario','Diritto penale']),
   dict(type='steps', eyebrow='Come lavoriamo', items=[('Contatto','Ci chiami o ci scrivi e fissiamo un appuntamento.'),('Analisi','Esaminiamo i documenti e la situazione.'),('Consulenza','Ti spieghiamo le possibilità e i passi da fare.'),('Assistenza','Ti seguiamo nella trattativa o in giudizio.')]),
   dict(type='contact', h2='Raccontaci la tua situazione.', p='Bastano poche righe per iniziare. Ti ricontattiamo per fissare un appuntamento in studio.',
-       video=V+'sun-over-tuscan-vineyards.mp4', poster=S+'tuscan-hills-dusk.jpg',
+       video=V+'hills-sunrise-3128.mp4', poster=S+'hills-sunrise-3128.jpg',
        info=[('Studio','Viale Marconi 52, 53036 Poggibonsi (SI)'),('Telefono','<a href="tel:+390577936586">0577 936586</a>'),('Email','<a href="mailto:cristina@studiolegalebartalini.it">cristina@studiolegalebartalini.it</a>')],
        options=['Separazione o divorzio','Recupero crediti','Contratti','Successioni','Lavoro','Risarcimento danni','Altro'],
        placeholder='Vorrei un appuntamento per una consulenza su…', submit='Richiedi un appuntamento'),

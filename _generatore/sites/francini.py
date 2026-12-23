@@ -37,7 +37,7 @@ SITE=dict(
        items=['Progettazione architettonica','Interior design','Arredi su disegno','Direzione lavori','Capitolati d\'appalto','Computi metrici','Piani della sicurezza (PSC)','Permesso di costruire','Sanatorie','SCIA e CIL','Autorizzazione paesaggistica','Docfa e variazioni catastali','Rilievi topografici','Rilievo architettonico e fotografico','Indagini urbanistiche e catastali','Studi di fattibilità','Attestato di prestazione energetica (APE)','Consulenze immobiliari','Consulenze tecniche di parte']),
   dict(type='steps', id='metodo', eyebrow='Come lavoriamo', items=[('Ascolto e rilievo','Vediamo gli spazi e capiamo come vuoi viverli.'),('Progetto','Disegni, render e studio di fattibilità.'),('Pratiche','Permessi, catasto e sicurezza.'),('Cantiere','Direzione dei lavori fino alla consegna.')]),
   dict(type='contact', h2='Raccontaci la tua casa.', p='Una ristrutturazione, un casale da recuperare, un locale da ripensare: partiamo da qui.',
-       video=V+'sun-over-tuscan-vineyards.mp4', poster=I+'casale-ingresso.jpg',
+       video=V+'hills-sunrise-3128.mp4', poster=S+'hills-sunrise-3128.jpg',
        info=[('Studio','Viale Garibaldi 23, 53036 Poggibonsi (SI)'),('Telefono','<a href="tel:+390577936393">0577 936393</a>'),('Cellulare','<a href="tel:+393386246817">338 6246817</a>'),('Email','<a href="mailto:studio@franciniandrea.it">studio@franciniandrea.it</a>')],
        options=['Ristrutturazione','Interior design','Nuova costruzione','Casale o struttura ricettiva','Pratiche edilizie e catastali','Altro'],
        placeholder='Appartamento di 90 m² a Poggibonsi, vorremmo rifare zona giorno e bagno…', submit='Invia la richiesta'),

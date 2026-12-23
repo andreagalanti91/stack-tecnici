@@ -31,7 +31,7 @@ SITE=dict(
   dict(type='faq', id='domande', eyebrow='Domande frequenti', h2='Prima di iniziare.',
        items=[('Come prenoto un colloquio?','Puoi chiamare il 377 9775351, scrivere un\'email o usare il modulo qui sotto.'),('Dove si trova lo studio?','In Via Dante Alighieri 25 a Poggibonsi.'),('Quello che dico resta riservato?','Sì. Lo psicologo è tenuto al segreto professionale.'),('È un servizio per le emergenze?','No. Se tu o qualcuno vicino a te è in pericolo immediato, chiama il 112.')]),
   dict(type='contact', h2='Il primo passo è scrivere.', p='Bastano due righe, senza dover spiegare tutto. Ti rispondo per fissare un colloquio.',
-       video=V+'sun-over-tuscan-vineyards.mp4', poster=S+'tuscan-hills-dusk.jpg',
+       video=V+'forest-morning-3006.mp4', poster=S+'forest-morning-3006.jpg',
        info=[('Studio','Via Dante Alighieri 25, 53036 Poggibonsi (SI)'),('Telefono','<a href="tel:+393779775351">377 9775351</a>'),('Email','<a href="mailto:monicagz@hotmail.it">monicagz@hotmail.it</a>')],
        options=['Prenotare un colloquio','Chiedere informazioni','Sostegno alla genitorialità','Altro'],
        placeholder='Vorrei fissare un primo colloquio…', submit='Invia il messaggio'),
