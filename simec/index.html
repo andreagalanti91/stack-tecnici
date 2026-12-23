@@ -72,6 +72,8 @@ dialog[open]{animation:dlg .24s cubic-bezier(.2,.8,.2,1)}
 .nav .btn{min-height:44px;padding:0 20px}
 .burger{width:44px;height:44px;place-items:center}
 @media (hover:hover) and (pointer:fine){.nav nav a:hover,footer a:hover,.logo:hover{text-decoration:underline;text-underline-offset:5px}}
+.nav.aperta{--sulmenu:1;background:none!important;box-shadow:none!important}
+.nav.aperta .logo{color:inherit}
 #menu{padding:110px var(--gut) 40px}
 #menu a{display:block;font-size:36px;text-decoration:none;padding:10px 0}
 #menu .tel{font-size:22px;margin-top:30px}
@@ -91,9 +93,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-bet
 .vid.pieno video{position:absolute;inset:0}
 .btn{white-space:nowrap}
 @media (prefers-reduced-motion:reduce){.lento *{animation:none!important}}
-.moto{display:none;align-items:center;gap:9px;min-height:44px;padding:0 14px;border:1px solid currentColor;border-radius:99px;background:none;color:inherit;font:inherit;font-size:15px;line-height:1;white-space:nowrap;cursor:pointer}
-.calmo .moto{display:inline-flex}.nav.aperta .moto{display:none}
-@media (max-width:1240px){.moto{width:44px;padding:0;justify-content:center;flex:none}.moto span{display:none}}
 
 :root{--font:'Wix Madefor Text',system-ui,sans-serif;--ink:#17120E;--bg:#fff;--focus:#17120E;--gut:clamp(20px,4vw,64px);--max:1400px;--err:#A81E08;--ara:#F4691E;--out:cubic-bezier(.23,1,.32,1);
 --righe:repeating-linear-gradient(#17120E 0 9px,transparent 9px 13px)}
@@ -184,11 +183,11 @@ footer{padding:30px 0;background:#17120E;color:#E8E0DA;font-size:15px}
 .clienti,.ieri .g{grid-template-columns:minmax(0,1fr)}
 }
 </style>
+<script src="../shared/js/moto.js" data-3d></script>
 </head>
-<body><script>(function(){var h=document.documentElement,q='(prefers-reduced-motion: reduce)',mm=matchMedia.bind(window),si;if(!mm(q).matches)return;try{si=sessionStorage.getItem('moto')}catch(e){}
-if(!si){h.classList.add('calmo');return}document.querySelectorAll('style').forEach(function(s){s.textContent=s.textContent.replace(/\(prefers-reduced-motion: ?reduce\)/g,'not all')});window.matchMedia=function(s){return mm(s===q?'not all':s)}})()</script>
+<body>
 <a class="skip" href="#main">Vai al contenuto</a>
-<header class="nav"><a class="logo" href="#main"><svg viewBox="0 0 150 32" role="img" aria-label="Simec"><defs><pattern id="st" width="8" height="5.4" patternUnits="userSpaceOnUse"><rect width="8" height="5.4" fill="#F4691E"/><rect width="8" height="1.5" fill="#17120E"/></pattern></defs><text x="0" y="29" font-family="Big Shoulders,Arial Narrow,sans-serif" font-weight="900" font-size="41" letter-spacing="1" fill="url(#st)">SIMEC</text></svg></a><button type="button" class="moto" aria-label="Attiva le animazioni" onclick="try{sessionStorage.setItem('moto',1)}catch(e){}scrollTo(0,0);location.reload()"><svg width="13" height="13" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg><span>Attiva le animazioni</span></button><nav aria-label="Principale"><a href="#opere">Grandi opere</a><a href="#reparti">Reparti</a><a href="#magazzino">Magazzino</a><a href="#lavori">Lavori</a></nav><a class="btn" href="#contatti">Chiama o scrivi</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#opere">Grandi opere</a><a href="#reparti">Reparti</a><a href="#magazzino">Magazzino</a><a href="#lavori">Lavori</a><a href="#contatti">Chiama o scrivi</a><a class="tel" href="tel:+390577905042">0577 905042</a></div>
+<header class="nav"><a class="logo" href="#main"><svg viewBox="0 0 150 32" role="img" aria-label="Simec"><defs><pattern id="st" width="8" height="5.4" patternUnits="userSpaceOnUse"><rect width="8" height="5.4" fill="#F4691E"/><rect width="8" height="1.5" fill="#17120E"/></pattern></defs><text x="0" y="29" font-family="Big Shoulders,Arial Narrow,sans-serif" font-weight="900" font-size="41" letter-spacing="1" fill="url(#st)">SIMEC</text></svg></a><nav aria-label="Principale"><a href="#opere">Grandi opere</a><a href="#reparti">Reparti</a><a href="#magazzino">Magazzino</a><a href="#lavori">Lavori</a></nav><a class="btn" href="#contatti">Chiama o scrivi</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#opere">Grandi opere</a><a href="#reparti">Reparti</a><a href="#magazzino">Magazzino</a><a href="#lavori">Lavori</a><a href="#contatti">Chiama o scrivi</a><a class="tel" href="tel:+390577905042">0577 905042</a></div>
 <main id="main">
 <section class="valvola"><div class="campo"><canvas aria-hidden="true"></canvas>
 <div class="testa"><h1><span>Da Colle </span><span>alle grandi </span><span>dighe</span></h1><div class="comando"><p>Impianti elettrici, automazione e oleodinamica. Dal 1981 facciamo funzionare officine, vetrerie, acquedotti e centrali.</p><label for="apertura">Aprite la valvola <span class="num" data-num>70%</span></label><input type="range" id="apertura" min="0" max="100" value="70"></div></div>

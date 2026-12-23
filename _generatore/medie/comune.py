@@ -126,6 +126,7 @@ def head(*, title, desc, theme, letter, fonts, css, ld, faq=None, lang='it', up=
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?{fonts}&display=swap">
 {preload}{''.join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False) + '</script>' + chr(10) for x in lds)}{t}{js}<style>{BASE}{css}</style>
+<script src="{up}shared/js/moto.js" data-3d></script>
 </head>
 """
 

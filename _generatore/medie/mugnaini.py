@@ -2,8 +2,8 @@
 Direzione: bianco e verde campo, il rosso solo per le macchine come sul loro marchio, titoli larghi e bassi.
 Momento forte: un campo di stoppie in 3D dove il trattore segue il puntatore, ara e lascia crescere il seminato."""
 from comune import *
-import moto
-CSS = OSSA + moto.CSS + """
+from fermo import JS
+CSS = OSSA + """
 :root{--rosso:#cf101a;--bosco:#123a22;--prato:#dff0cf;--bg:#fff;--ink:#0d2616;--soft:#45584b;--focus:#0d2616;--err:#a3190f;--gut:clamp(20px,3.6vw,56px);--max:1480px;--font:"Bricolage Grotesque",system-ui,sans-serif}
 body{font-size:18px}h1,h2,h3{font-weight:700;letter-spacing:-.028em;font-stretch:88%}
 h2{font-size:clamp(38px,5.4vw,92px);line-height:.94}
@@ -50,7 +50,7 @@ footer{background:var(--bosco);color:#b9cfbd;padding:30px 0;font-size:16px}
 .mezzi,.modelli{display:none}.mezzi.tel,.tel{display:block}.mezzi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px;border:0;padding:0}.mezzi .no{display:none}.mezzi .si{transform:none}.mezzi img{width:100%;margin:0}.mezzi b{text-align:left;font-size:27px}.mezzi small{display:block;font-size:15px;line-height:1.4;margin-top:6px;color:#dcebdc}.terre button{flex:1 1 44%;padding:0 12px}.pan{min-height:6.6em}
 .stag .tx{grid-template-columns:minmax(0,1fr);gap:18px}.stag h3{font-size:19vw}.tab button{font-size:15px}.marche img{height:42px}
 .nolo .cassa,.chi,.offi .due{grid-template-columns:minmax(0,1fr)}.nolo .cassa img{height:170px}.conto{grid-template-columns:minmax(0,1fr)}.conto output{text-align:left}.conto .btn{justify-self:start}.offi .due figure{height:60vw;margin-top:0}.offi .due{margin-top:36px}.grande>div>img{min-height:52vh}.chi a{padding-bottom:26px}}
-@media (min-width:961px){.mezzi small{display:none}.moto{top:calc(100svh - 72px)}}
+@media (min-width:961px){.mezzi small{display:none}}
 """
 def vid(i, w=1280, hh=720): return video(f'video/{i}.mp4', f'img/v-{i}.jpg', w, hh)
 MEZZI = [('tx','TX4','vigna ripido','TX4.55, TX4.60, TX4.65, TX4.70'),('x4f','X4 F','vigna','Da X4.80 a X4.120, versioni V, N, F e XL'),('x4','X4','vigna ripido','X4.060, X4.070, X4.080'),('x5','X5','fieno','X5.100, X5.115, X5.120'),('x6','X6','fieno','X6.35, X6.45, X6.55'),('x7-4','X7','fieno campo','X7.417, X7.418, X7.617, X7.618'),('x7','X7','campo','X7.620, X7.621, X7.623, X7.624'),('x8','X8','campo','X8.660, X8.670, X8.680')]
@@ -72,7 +72,7 @@ html = head(title='Mugnaini Agricoltura, trattori e macchine agricole a Poggibon
  fonts='family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800', css=CSS, faq=FAQ, js=['../shared/js/three-siti.min.js','../shared/js/scene3d.js','sito.js'],
  ld={'@type':'AutoDealer','name':'Mugnaini Agricoltura Srl','telephone':'+39 0577 936418','email':'info@mugnainiagricoltura.com','vatID':'01170280521','foundingDate':'1975','address':{'@type':'PostalAddress','streetAddress':'Via Pisana 163','postalCode':'53036','addressLocality':'Poggibonsi','addressRegion':'SI','addressCountry':'IT'}}) + f"""<body>
 <a class="skip" href="#main">Vai al contenuto</a>
-{moto.HTML}
+{JS}
 {nav([('#trattori','Trattori'),('#stagioni','Attrezzature'),('#noleggio','Noleggio'),('#assistenza','Assistenza')],'Chiedete un prezzo','0577 936418','<img src="img/emme.png" width="152" height="114" alt=""><span>Mugnaini<br>Agricoltura</span>')}
 <main id="main">
 <section class="hero"><div class="testa"><h1><span>Voi conoscete la terra.</span> <span>Noi le macchine.</span></h1><div><p>Trattori McCormick e Valpadana, attrezzature, ricambi e officina. A&nbsp;Poggibonsi dal 1975.</p><a class="btn" href="#trattori">Trovate il vostro trattore</a></div></div>

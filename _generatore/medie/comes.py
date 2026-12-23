@@ -3,7 +3,7 @@ Direzione: la pagina è lo scambiatore. Arancio caldo in apertura, blu freddo do
 Momento forte: il mantello si apre e si vedono fascio tubiero, diaframmi e i due fluidi. Poi colonna, reattore, serbatoio e impianto in 3D, e il cerchio da 4 metri in scala.
 Foto: sito attuale di CO.ME.S. Video Mixkit, licenza gratuita commerciale: 4380, 4359, 2252."""
 from comune import *
-import calmo
+from fermo import JS
 CSS = OSSA + """
 :root{--bg:#fff;--ink:#14181d;--soft:#4b545d;--caldo:#d9420e;--freddo:#1546d6;--chiaro:#e4e9ed;--focus:#14181d;--err:#b3190c;--gut:clamp(20px,3.4vw,60px);--max:1560px;--font:"Hanken Grotesk",system-ui,sans-serif;--tit:"Anybody",system-ui,sans-serif}
 body{font-size:18px}
@@ -65,8 +65,10 @@ FAQ = [('Fate anche il calcolo, o solo la costruzione?','Tutti e due. Curiamo il
 opt = ''.join(f'<option>{x}</option>' for x in ['Scambiatore di calore','Reattore','Colonna di processo','Serbatoio','Impianto preassemblato','Altro'])
 extra = f'<div class="field"><label for="tipo">Cosa vi serve</label><select id="tipo" name="tipo">{opt}</select></div><div class="coppia">{field("fluidi","Fluidi e portate (facoltativo)")}{field("condizioni","Temperature e pressioni (facoltativo)")}</div>'
 html = head(title='CO.ME.S., scambiatori, reattori e serbatoi in acciaio a Poggibonsi', desc='Caldareria a Poggibonsi dal 1976. Scambiatori a fascio tubiero, reattori, colonne, serbatoi e impianti preassemblati su progetto. PED, EN 13445, VSR. Fino a 4 metri di diametro.', theme='#d9420e', letter='C',
- fonts='family=Anybody:wght@600..800&family=Hanken+Grotesk:wght@400..700', css=CSS + calmo.CSS, faq=FAQ, js=['../shared/js/three-scelto.min.js','../shared/js/palco.js','sito.js'],
- ld={'@type':'LocalBusiness','name':'CO.ME.S. Srl','telephone':'+39 0577 979595','email':'comes@comescaldareria.it','vatID':'00176650521','foundingDate':'1976','address':{'@type':'PostalAddress','streetAddress':'Via dei Gelsi 17/27, Pian dei Peschi','postalCode':'53036','addressLocality':'Poggibonsi','addressRegion':'SI','addressCountry':'IT'}}) + f"""<body>{calmo.INIZIO}
+ fonts='family=Anybody:wght@600..800&family=Hanken+Grotesk:wght@400..700', css=CSS + """/* sul telefono il testo sopra i video lascia posto al pulsante pausa */
+@media (max-width:960px){.film .tx p{padding-right:64px}}
+""", faq=FAQ, js=['../shared/js/three-scelto.min.js','../shared/js/palco.js','sito.js'],
+ ld={'@type':'LocalBusiness','name':'CO.ME.S. Srl','telephone':'+39 0577 979595','email':'comes@comescaldareria.it','vatID':'00176650521','foundingDate':'1976','address':{'@type':'PostalAddress','streetAddress':'Via dei Gelsi 17/27, Pian dei Peschi','postalCode':'53036','addressLocality':'Poggibonsi','addressRegion':'SI','addressCountry':'IT'}}) + f"""<body>{JS}
 <a class="skip" href="#main">Vai al contenuto</a>
 {nav([('#costruiamo','Cosa costruiamo'),('#misure','Misure'),('#qualita','Qualità'),('#storia','Storia')],'Chiedete un’offerta','0577 979595','CO.ME.S.')}
 <main id="main">

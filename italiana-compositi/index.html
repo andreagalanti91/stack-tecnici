@@ -72,6 +72,8 @@ dialog[open]{animation:dlg .24s cubic-bezier(.2,.8,.2,1)}
 .nav .btn{min-height:44px;padding:0 20px}
 .burger{width:44px;height:44px;place-items:center}
 @media (hover:hover) and (pointer:fine){.nav nav a:hover,footer a:hover,.logo:hover{text-decoration:underline;text-underline-offset:5px}}
+.nav.aperta{--sulmenu:1;background:none!important;box-shadow:none!important}
+.nav.aperta .logo{color:inherit}
 #menu{padding:110px var(--gut) 40px}
 #menu a{display:block;font-size:36px;text-decoration:none;padding:10px 0}
 #menu .tel{font-size:22px;margin-top:30px}
@@ -91,9 +93,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-bet
 .vid.pieno video{position:absolute;inset:0}
 .btn{white-space:nowrap}
 @media (prefers-reduced-motion:reduce){.lento *{animation:none!important}}
-.moto{display:none;align-items:center;gap:9px;min-height:44px;padding:0 14px;border:1px solid currentColor;border-radius:99px;background:none;color:inherit;font:inherit;font-size:15px;line-height:1;white-space:nowrap;cursor:pointer}
-.calmo .moto{display:inline-flex}.nav.aperta .moto{display:none}
-@media (max-width:1240px){.moto{width:44px;padding:0;justify-content:center;flex:none}.moto span{display:none}}
 
 :root{--font:'Mona Sans',system-ui,sans-serif;--ink:#14181C;--bg:#EDF0F2;--focus:#D7232B;--gut:clamp(20px,4vw,64px);--max:1440px;--err:#B3151D;--rosso:#D7232B;--out:cubic-bezier(.23,1,.32,1)}
 h1,h2,h3,.logo{font-stretch:125%;letter-spacing:-.035em}
@@ -159,13 +158,12 @@ footer{padding:30px 0;background:#14181C;color:#C9D0D5;font-size:15.5px;border-t
 .lavoro>*{grid-column:1/-1!important}
 .corsa h2{font-size:14vw}
 }
-@media (max-width:1140px){.calmo .nav nav a:first-child{display:none}}
 </style>
+<script src="../shared/js/moto.js" data-3d></script>
 </head>
-<body><script>(function(){var h=document.documentElement,q='(prefers-reduced-motion: reduce)',mm=matchMedia.bind(window),si;if(!mm(q).matches)return;try{si=sessionStorage.getItem('moto')}catch(e){}
-if(!si){h.classList.add('calmo');return}document.querySelectorAll('style').forEach(function(s){s.textContent=s.textContent.replace(/\(prefers-reduced-motion: ?reduce\)/g,'not all')});window.matchMedia=function(s){return mm(s===q?'not all':s)}})()</script>
+<body>
 <a class="skip" href="#main">Vai al contenuto</a>
-<header class="nav"><a class="logo" href="#main"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#D7232B"/><g fill="none" stroke="#fff" stroke-width="3.4"><path d="M8 20a7 7 0 1 1 14 0 7 7 0 1 1-14 0M26.500 12v16"/></g><path d="M31 12h3v16h-3z" fill="#fff" opacity=".55"/></svg><span>Officine<br>Italiana Compositi</span></a><button type="button" class="moto" aria-label="Attiva le animazioni" onclick="try{sessionStorage.setItem('moto',1)}catch(e){}scrollTo(0,0);location.reload()"><svg width="13" height="13" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg><span>Attiva le animazioni</span></button><nav aria-label="Principale"><a href="#processo">Come nasce un pezzo</a><a href="#autoclavi">Autoclavi</a><a href="#programmi">Programmi</a><a href="#progetto">Progettazione</a></nav><a class="btn" href="#contatti">Parliamo del pezzo</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#processo">Come nasce un pezzo</a><a href="#autoclavi">Autoclavi</a><a href="#programmi">Programmi</a><a href="#progetto">Progettazione</a><a href="#contatti">Parliamo del pezzo</a><a class="tel" href="tel:+390558071663">055 8071663</a></div>
+<header class="nav"><a class="logo" href="#main"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#D7232B"/><g fill="none" stroke="#fff" stroke-width="3.4"><path d="M8 20a7 7 0 1 1 14 0 7 7 0 1 1-14 0M26.500 12v16"/></g><path d="M31 12h3v16h-3z" fill="#fff" opacity=".55"/></svg><span>Officine<br>Italiana Compositi</span></a><nav aria-label="Principale"><a href="#processo">Come nasce un pezzo</a><a href="#autoclavi">Autoclavi</a><a href="#programmi">Programmi</a><a href="#progetto">Progettazione</a></nav><a class="btn" href="#contatti">Parliamo del pezzo</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#processo">Come nasce un pezzo</a><a href="#autoclavi">Autoclavi</a><a href="#programmi">Programmi</a><a href="#progetto">Progettazione</a><a href="#contatti">Parliamo del pezzo</a><a class="tel" href="tel:+390558071663">055 8071663</a></div>
 <main id="main">
 <section class="percorso" id="processo"><div class="quadro" aria-hidden="true"><canvas></canvas></div>
 <div class="passi">
