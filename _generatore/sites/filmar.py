@@ -1,6 +1,6 @@
 V='video/'; I='img/'
 SITE=dict(
- slug='officina-filmar', schema='AutoRepair', name='Fil.Mar', legal_name='Fil.Mar Snc', title='Fil.Mar · Centro revisioni auto e moto a Poggibonsi',
+ slug='officina-filmar', schema_type='AutoRepair', name='Fil.Mar', legal_name='Fil.Mar Snc', title='Fil.Mar · Centro revisioni auto e moto a Poggibonsi',
  description='Centro revisioni Fil.Mar a Poggibonsi: revisione e pre-revisione di auto, moto, quad, minicar e furgoni fino a 35 quintali. Prenota per telefono o WhatsApp.',
  phone='0577 996292', email='filmar1@libero.it', whatsapp='393923330056', street='Via Umbria 5, Loc. Fosci', city='Poggibonsi', cap='53036', address='Via Umbria 5, Loc. Fosci, 53036 Poggibonsi (SI)', piva='01169340526',
  wordmark=('FIL.','MAR'), tagline='Centro revisioni auto e moto',

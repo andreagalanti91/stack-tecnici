@@ -1,6 +1,6 @@
 V='video/'; I='img/'
 SITE=dict(
- slug='funsport', schema='SportsOrganization', name='Fun Sport', legal_name='OlimpiaColle SSD Srl', title='Fun Sport · Piscina, triathlon e calcio a 5 in Valdelsa',
+ slug='funsport', schema_type='SportsOrganization', name='Fun Sport', legal_name='OlimpiaColle SSD Srl', title='Fun Sport · Piscina, triathlon e calcio a 5 in Valdelsa',
  description='Fun Sport, il progetto di OlimpiaColle SSD: piscina comunale di Casole d’Elsa, squadra di triathlon, Triathlon della Valdelsa, calcio a 5 femminile e campi estivi.',
  phone='370 3683741', email='funsportweb@gmail.com', street='Via Provinciale snc', city='Casole d’Elsa', cap='53031', address='Via Provinciale snc, 53031 Casole d’Elsa (SI)', piva='01234240529',
  wordmark=('FUN',' SPORT'), tagline='OlimpiaColle SSD',

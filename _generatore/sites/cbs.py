@@ -1,6 +1,6 @@
 I='img/'
 SITE=dict(
- slug='cbs', schema='Store', name='C.B.S.', legal_name='C.B.S. Srl', title='C.B.S. · Riduttori, motori e cuscinetti a Poggibonsi',
+ slug='cbs', schema_type='Store', name='C.B.S.', legal_name='C.B.S. Srl', title='C.B.S. · Riduttori, motori e cuscinetti a Poggibonsi',
  description='C.B.S. Srl, Poggibonsi: articoli tecnici industriali dai primi anni ’80. Riduttori SITI assemblati in sede, motori elettrici, cuscinetti e trasmissioni pronti a magazzino.',
  phone='0577 938153', email=None, street='Via Lame 4/a', city='Poggibonsi', cap='53036', address='Via Lame 4/a, 53036 Poggibonsi (SI)', piva='00500260526', area='Italia ed Europa',
  wordmark=('C.B.S.',''), tagline='Articoli tecnici industriali',

@@ -1,6 +1,6 @@
 I='img/'
 SITE=dict(
- slug='edizioni-il-leccio', schema='Organization', name='Edizioni Il Leccio', legal_name='Edizioni Il Leccio', title='Edizioni Il Leccio · Libri su Siena, il Palio e il territorio',
+ slug='edizioni-il-leccio', schema_type='Organization', name='Edizioni Il Leccio', legal_name='Edizioni Il Leccio', title='Edizioni Il Leccio · Libri su Siena, il Palio e il territorio',
  description='Edizioni Il Leccio, dal 1981 libri sul Palio, storia locale, narrativa e poesia. Oltre 250 titoli in catalogo, nati a Monteriggioni, alle porte di Siena.',
  phone='0577 309357', email=None, street='Via della Resistenza 117, Badesse', city='Monteriggioni', cap='53035', address='Via della Resistenza 117, Badesse, 53035 Monteriggioni (SI)',
  wordmark=('Il Leccio',''), tagline='Edizioni · Siena',

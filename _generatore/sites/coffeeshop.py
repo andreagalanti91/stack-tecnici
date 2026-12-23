@@ -1,6 +1,6 @@
 I='img/'
 SITE=dict(
- slug='coffee-shop', schema='Store', name='Coffee Shop', legal_name='Coffee Shop Snc', title='Coffee Shop · Distributori automatici e caffè a Poggibonsi',
+ slug='coffee-shop', schema_type='Store', name='Coffee Shop', legal_name='Coffee Shop Snc', title='Coffee Shop · Distributori automatici e caffè a Poggibonsi',
  description='Coffee Shop, Poggibonsi: distributori automatici per aziende e uffici, macchine da caffè in comodato gratuito, cialde, capsule, tè e Franciacorta nel negozio di Largo Campidoglio.',
  phone='0577 932172', email='info@coffeeshopsnc.it', whatsapp='393358450119', street='Largo Campidoglio 16', city='Poggibonsi', cap='53036', address='Largo Campidoglio 16, 53036 Poggibonsi (SI)', piva='00926420522',
  wordmark=('Coffee',' Shop'), tagline='Caffè e distributori automatici',

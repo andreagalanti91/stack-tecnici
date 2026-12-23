@@ -1,6 +1,6 @@
 I='img/'
 SITE=dict(
- slug='alfa-elettronica', schema='LocalBusiness', name='Alfa Elettronica', legal_name='Alfa Elettronica Srl', title='Alfa Elettronica · Elettronica per l’automazione a Colle di Val d’Elsa',
+ slug='alfa-elettronica', schema_type='LocalBusiness', name='Alfa Elettronica', legal_name='Alfa Elettronica Srl', title='Alfa Elettronica · Elettronica per l’automazione a Colle di Val d’Elsa',
  description='Alfa Elettronica, Colle di Val d’Elsa: progettazione, costruzione, installazione e riparazione di sistemi elettronici di comando e quadri elettrici per l’automazione industriale.',
  phone='0577 922685', email=None, street='Località Selvamaggio', city='Colle di Val d’Elsa', cap='53034', address='Località Selvamaggio, 53034 Colle di Val d’Elsa (SI)',
  wordmark=('ALFA',' ELETTRONICA'), tagline='Elettronica per l’automazione',

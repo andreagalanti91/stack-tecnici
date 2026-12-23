@@ -1,6 +1,6 @@
 I='img/'
 SITE=dict(
- slug='soundy', schema='LocalBusiness', name='Centro Musicale Soundy', legal_name='Centro Musicale Soundy', title='Soundy · Sale prova, studio e scuola di musica a Monteriggioni',
+ slug='soundy', schema_type='LocalBusiness', name='Centro Musicale Soundy', legal_name='Centro Musicale Soundy', title='Soundy · Sale prova, studio e scuola di musica a Monteriggioni',
  description='Centro Musicale Soundy a Badesse di Monteriggioni: sale prova insonorizzate da 10 € l’ora, studio di registrazione, scuola di musica e salone eventi, a un minuto dalla Siena-Firenze.',
  phone='0577 309046', email='info@soundy.it', street='Via Pietro Nenni 29/5, Badesse', city='Monteriggioni', cap='53035', address='Via Pietro Nenni 29/5, Badesse, 53035 Monteriggioni (SI)',
  wordmark=('SOUNDY',''), tagline='Centro musicale',

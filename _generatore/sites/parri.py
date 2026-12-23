@@ -1,6 +1,6 @@
 V='video/'; I='img/'
 SITE=dict(
- slug='tipografia-parri', schema='LocalBusiness', name='Tipografia Parri', legal_name='Tipografia Parri', title='Tipografia Parri · Stampa a Colle di Val d’Elsa dal 1956',
+ slug='tipografia-parri', schema_type='LocalBusiness', name='Tipografia Parri', legal_name='Tipografia Parri', title='Tipografia Parri · Stampa a Colle di Val d’Elsa dal 1956',
  description='Tipografia Parri, a Colle di Val d’Elsa dal 1956: stampa a caldo e a secco, stampa digitale, biglietti da visita, partecipazioni, brochure, calendari e copisteria.',
  phone='0577 920270', email='tipografiaparri@inwind.it', street='Via Fontibuona 4/b', city='Colle di Val d’Elsa', cap='53034', address='Via Fontibuona 4/b, 53034 Colle di Val d’Elsa (SI)', piva='00062390521',
  wordmark=('TIPOGRAFIA',' PARRI'), tagline='Stampiamo dal 1956',

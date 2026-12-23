@@ -1,6 +1,6 @@
 I='img/'
 SITE=dict(
- slug='tropical-acquario', schema='PetStore', name='Tropical Acquario', legal_name='Tropical Acquario Srl', title='Tropical Acquario · Animali, acquari e agraria a Poggibonsi',
+ slug='tropical-acquario', schema_type='PetStore', name='Tropical Acquario', legal_name='Tropical Acquario Srl', title='Tropical Acquario · Animali, acquari e agraria a Poggibonsi',
  description='Dal 1994 a Poggibonsi: acquari e pesci tropicali, mangimi e accessori per cani e gatti, piccoli animali, agraria, cereali e articoli per la caccia al colombaccio.',
  phone='0577 981288', email='tropicalacquario@valdelsa.net', street='Via Sangallo 124', city='Poggibonsi', cap='53036', address='Via Sangallo 124, 53036 Poggibonsi (SI)', piva='00854970522',
  wordmark=('TROPICAL',' ACQUARIO'), tagline='Animali · Acquari · Agraria · Caccia',
