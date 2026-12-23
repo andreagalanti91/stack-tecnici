@@ -2,7 +2,8 @@
 Direzione: il rosso e il nero del marchio LCM a tutto campo, lamiera lucida sopra; titoli in un carattere che si allarga e si stringe come il foglio.
 Momento forte: il foglio in 3D viene tagliato dal laser, perde lo sfrido e si piega; l'angolo lo decide chi guarda."""
 from comune import *
-CSS = OSSA + """
+import moto
+CSS = OSSA + moto.CSS + """
 :root{--rosso:#f23a17;--bg:#eceeef;--ink:#15120f;--soft:#4f4b47;--focus:#0a56c9;--err:#a3190f;--gut:clamp(20px,4vw,64px);--max:1480px;--font:"Albert Sans",system-ui,sans-serif}
 h1,h2,h3,.logo,.num{font-family:"Anybody",var(--font);font-weight:800;letter-spacing:-.02em}
 h2{font-size:clamp(36px,5vw,84px);line-height:.98;font-variation-settings:'wdth' 92}
@@ -77,6 +78,7 @@ html = head(title='LCM Lamiere, lavorazione lamiera a San Gimignano', desc='Tagl
  fonts='family=Albert+Sans:wght@400;600;700&family=Anybody:wdth,wght@50..150,600..900', css=CSS, faq=FAQ, js=['../shared/js/three-siti.min.js','../shared/js/scene3d.js','sito.js'],
  ld={'@type':'Organization','name':'LCM Lamiere Srl','telephone':'+39 0577 989234','email':'info@lcmlamiere.it','vatID':'01150950523','foundingDate':'1978','address':{'@type':'PostalAddress','streetAddress':'Località Cusona 42','postalCode':'53037','addressLocality':'San Gimignano','addressRegion':'SI','addressCountry':'IT'}}) + f"""<body>
 <a class="skip" href="#main">Vai al contenuto</a>
+{moto.HTML}
 {nav([('#reparti','Reparti'),('#tubo','Tubo'),('#saldatura','Saldatura'),('#azienda','Azienda')],'Mandate il disegno','0577 989234',logo)}
 <main id="main">
 <section class="hero"><img class="ferma" src="img/tubo6.jpg" width="1600" height="1060" alt="Un foro svasato tagliato al laser"><canvas data-lamiera aria-hidden="true"></canvas>

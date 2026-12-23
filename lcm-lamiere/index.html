@@ -88,6 +88,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-bet
 .vid{aspect-ratio:16/9}
 @media (max-width:960px){.nav nav,.nav .btn{display:none}.nav{gap:0}.two,.even{grid-template-columns:minmax(0,1fr)}}
 
+.moto{display:none;position:absolute;z-index:20;right:var(--gut);top:96px;align-items:center;gap:10px;min-height:48px;padding:0 20px;border-radius:24px;background:#fff;color:#101517;font-weight:600;font-size:16px;box-shadow:0 2px 14px #0000002e}.calmo .moto{display:inline-flex}
+@media (max-width:960px){.moto{z-index:51;top:14px;right:calc(var(--gut) + 52px);width:44px;min-height:44px;padding:0;justify-content:center}.moto span{display:none}html:has([data-menu][aria-expanded=true]) .moto{display:none}}
+
 :root{--rosso:#f23a17;--bg:#eceeef;--ink:#15120f;--soft:#4f4b47;--focus:#0a56c9;--err:#a3190f;--gut:clamp(20px,4vw,64px);--max:1480px;--font:"Albert Sans",system-ui,sans-serif}
 h1,h2,h3,.logo,.num{font-family:"Anybody",var(--font);font-weight:800;letter-spacing:-.02em}
 h2{font-size:clamp(36px,5vw,84px);line-height:.98;font-variation-settings:'wdth' 92}
@@ -146,6 +149,8 @@ h1{font-size:clamp(50px,14.6vw,120px)}h1 span{transform-origin:0 50%}.banco{grid
 </head>
 <body>
 <a class="skip" href="#main">Vai al contenuto</a>
+<script>(function(){var h=document.documentElement,q='(prefers-reduced-motion: reduce)',mm=matchMedia.bind(window),si;h.classList.add('js');if(!mm(q).matches)return;try{si=sessionStorage.getItem('moto')}catch(e){}
+if(!si){h.classList.add('calmo');return}document.querySelectorAll('style').forEach(function(s){s.textContent=s.textContent.replace('(prefers-reduced-motion:reduce)','not all')});window.matchMedia=function(s){return s===q?mm('not all'):mm(s)}})()</script><button type="button" class="moto" aria-label="Attiva le animazioni" onclick="try{sessionStorage.setItem('moto',1)}catch(e){}location.reload()"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg><span>Attiva le animazioni</span></button>
 <header class="nav"><a class="logo" href="#main"><svg viewBox="12 615 155 240" aria-hidden="true"><path d="M12 617H34V838H166V855H12ZM52 615H167V660H150V633H72V803H150V773H167V820H52ZM87 662H103L118.5 696 134 662H150V772H133V708L118.5 738 104 708V772H87Z"/></svg><span>Lavorazioni<br>Costruzioni<br>Meccaniche</span><span class="sr">LCM Lamiere</span></a><nav aria-label="Principale"><a href="#reparti">Reparti</a><a href="#tubo">Tubo</a><a href="#saldatura">Saldatura</a><a href="#azienda">Azienda</a></nav><a class="btn" href="#contatti">Mandate il disegno</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#reparti">Reparti</a><a href="#tubo">Tubo</a><a href="#saldatura">Saldatura</a><a href="#azienda">Azienda</a><a href="#contatti">Mandate il disegno</a><a class="tel" href="tel:+390577989234">0577 989234</a></div>
 <main id="main">
 <section class="hero"><img class="ferma" src="img/tubo6.jpg" width="1600" height="1060" alt="Un foro svasato tagliato al laser"><canvas data-lamiera aria-hidden="true"></canvas>

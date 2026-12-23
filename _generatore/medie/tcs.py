@@ -2,7 +2,8 @@
 Direzione: buio d'officina e acciaio tornito, arancio del marchio solo dove si agisce; sezioni chiare come il foglio di collaudo.
 Momento forte: un tornio verticale in 3D che si guida con il puntatore; più sotto, un calcolatore dice quali macchine prendono il pezzo."""
 from comune import *
-CSS = OSSA + """
+import moto
+CSS = OSSA + moto.CSS + """
 :root{--bg:#edf1f2;--ink:#0d1518;--soft:#4a585e;--arancio:#e0561d;--focus:#1668d8;--err:#a3190f;--notte:#0b1215;--gut:clamp(20px,4vw,64px);--max:1440px;--font:"Mona Sans",system-ui,sans-serif}
 h1,h2,h3{font-weight:600;font-stretch:115%;letter-spacing:-.04em}
 h2{font-size:clamp(34px,4.7vw,78px);line-height:1}
@@ -68,6 +69,7 @@ html = head(title='T.C.S. S.p.A., officina meccanica di precisione', desc='Torni
  fonts='family=Mona+Sans:wdth,wght@75..125,400..700', css=CSS, faq=FAQ, js=['../shared/js/three-siti.min.js','../shared/js/scene3d.js','sito.js'],
  ld={'@type':'Organization','name':'T.C.S. S.p.A.','telephone':'+39 055 8071250','email':'info@officinetcs.it','vatID':'02134570486','foundingDate':'1976','address':{'@type':'PostalAddress','streetAddress':'Via Leonardo da Vinci 100','postalCode':'50028','addressLocality':'Barberino Tavarnelle','addressRegion':'FI','addressCountry':'IT'}}) + f"""<body>
 <a class="skip" href="#main">Vai al contenuto</a>
+{moto.HTML}
 {nav([('#macchine','Macchine'),('#collaudo','Collaudo'),('#montaggio','Montaggio'),('#azienda','Azienda')],'Mandate un disegno','055 8071250','<img src="img/logo.png" width="198" height="113" alt="T.C.S. officina meccanica, 1976-2026">')}
 <main id="main">
 <section class="hero"><img class="ferma" src="img/dischi.jpg" width="2000" height="1000" alt="Dischi di acciaio torniti da T.C.S."><canvas data-tornio aria-hidden="true"></canvas>

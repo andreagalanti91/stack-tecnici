@@ -72,7 +72,7 @@
       function giu(e) { if (e.type === 'pointerdown' && e.button) return; c.premo = true; c.chiede = true; c.auto = 6; } function su() { c.premo = false; }
       colpo.addEventListener('pointerdown', giu); colpo.addEventListener('click', function (e) { if (!e.detail) { c.chiede = true; c.auto = 6; } }); tela.addEventListener('pointerdown', giu); ['pointerup', 'pointercancel', 'blur'].forEach(function (n) { addEventListener(n, su); }); colpo.addEventListener('contextmenu', function (e) { e.preventDefault(); });
       addEventListener('pointermove', function (e) { c.mx = e.clientX / innerWidth - .5; c.my = e.clientY / innerHeight - .5; }, { passive: true });
-      if (c.reduce) { colpo.addEventListener('click', function () { c.n++; conta.textContent = c.n; }); }
+      if (c.reduce) { colpo.addEventListener('click', function () { c.n++; conta.textContent = c.n; conta.nextSibling.textContent = c.n === 1 ? 'colpo' : 'colpi'; }); }
     },
     inquadra: function (c) {
       var a = c.cam.aspect, z = c.stretto ? 25 : M.max(22, 36.5 / a); c.base = c.stretto ? [6.5, 9.5, z, 2.5, .55] : [2.2, 6.8, z, -1.05 + M.max(0, 1.6 - a) * 1.5, 1.0];
@@ -82,7 +82,7 @@
       if (c.reduce) { c.maz.position.y = y0; }
       else if (c.fase === 'pausa') { if (c.chiede || c.premo || c.auto <= 0) { c.chiede = false; c.fase = 'giu'; c.att = 0; if (c.auto <= 0) c.auto = 2.3; } }
       else if (c.fase === 'giu') { var q = M.min(1, c.att / .17); c.maz.position.y = y0 * (1 - q * q); for (i = 0; i < c.seg.length; i++) { var g = c.seg[i]; if (g.i >= 0 && g.i <= 2) g.d.material.userData.s.value = g.i + ss(.6, 1, q); }
-        if (q === 1) { c.fase = 'fermo'; c.att = 0; c.scossa = 1; c.n++; conta.textContent = c.n; titolo.classList.remove('colpo'); void titolo.offsetWidth; titolo.classList.add('colpo'); if (navigator.vibrate && c.premo) try { navigator.vibrate(18); } catch (e) {} } }
+        if (q === 1) { c.fase = 'fermo'; c.att = 0; c.scossa = 1; c.n++; conta.textContent = c.n; conta.nextSibling.textContent = c.n === 1 ? 'colpo' : 'colpi'; titolo.classList.remove('colpo'); void titolo.offsetWidth; titolo.classList.add('colpo'); if (navigator.vibrate && c.premo) try { navigator.vibrate(18); } catch (e) {} } }
       else if (c.fase === 'fermo') { if (c.att > .07) { c.fase = 'su'; c.att = 0; } }
       else if (c.fase === 'su') { q = M.min(1, c.att / .34); c.maz.position.y = y0 * (1 - M.pow(1 - q, 3)); if (c.att > .16) { c.av = M.min(1, (c.att - .16) / .34); }
         if (c.av > .02 && !c.preso) { c.preso = true; for (i = 0; i < c.seg.length; i++) if (c.seg[i].i === 2) { c.seg[i].d.visible = false; } var p = c.pila[c.np % c.pila.length]; if (c.np && c.np % MAX === 0) c.pila.forEach(function (x) { if (x !== p) { x.via = 1; } }); p.t = 0; p.via = 0; p.m.visible = true; p.k = c.np % MAX; c.np++; }

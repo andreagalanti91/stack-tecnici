@@ -2,7 +2,8 @@
 Direzione: officina chiara e pulita, un solo colore vivo che è quello scelto da chi guarda e tinge tutta la pagina.
 Momento forte: i pezzi appesi al trasportatore si verniciano con il puntatore, poi il forno fonde la polvere."""
 from comune import *
-CSS = OSSA + """
+import moto
+CSS = OSSA + moto.CSS + """
 @property --tinta{syntax:'<color>';inherits:true;initial-value:#e2580f}
 :root{--tinta:#e2580f;--bg:color-mix(in oklab,var(--tinta) 4%,#f1f4f6);--chiaro:color-mix(in oklab,var(--tinta) 7%,#e3e8eb);--notte:color-mix(in oklab,var(--tinta) 6%,#101316);--ink:#14171a;--soft:#4b5258;--focus:#0a56c9;--err:#a3190f;--gut:clamp(20px,4vw,64px);--max:1440px;--font:"Rethink Sans",system-ui,sans-serif;transition:--tinta .9s cubic-bezier(.23,1,.32,1)}
 h1,h2,h3{font-weight:700;letter-spacing:-.045em}
@@ -98,6 +99,7 @@ html = head(title='CMC Verniciature Industriali, Monteriggioni', desc='Verniciat
  fonts='family=Rethink+Sans:wght@400..800', css=CSS, faq=FAQ, js=['../shared/js/three-siti.min.js','../shared/js/scene3d.js','sito.js'],
  ld={'@type':'Organization','name':'CMC Srl','telephone':'+39 0577 306124','email':'info@cmcgroup.it','vatID':'01016350520','address':{'@type':'PostalAddress','streetAddress':'Strada dei Laghi 52','postalCode':'53035','addressLocality':'Monteriggioni','addressRegion':'SI','addressCountry':'IT'}}) + f"""<body>
 <a class="skip" href="#main">Vai al contenuto</a>
+{moto.HTML}
 {nav([('#polveri','Polveri'),('#fuori-misura','Fuori misura'),('#liquido','Liquido'),('#azienda','Azienda')],'Chiedete un preventivo','0577 306124','<img src="img/logo.jpg" width="216" height="81" alt="CMC Verniciatura Industriale">')}
 <main id="main">
 <section class="hero"><img class="ferma" src="img/strisce.jpg" width="997" height="800" alt="Lamiere appese alla catena di verniciatura CMC"><canvas data-pezzi aria-hidden="true"></canvas>

@@ -88,6 +88,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-bet
 .vid{aspect-ratio:16/9}
 @media (max-width:960px){.nav nav,.nav .btn{display:none}.nav{gap:0}.two,.even{grid-template-columns:minmax(0,1fr)}}
 
+.moto{display:none;position:absolute;z-index:20;right:var(--gut);top:96px;align-items:center;gap:10px;min-height:48px;padding:0 20px;border-radius:24px;background:#fff;color:#101517;font-weight:600;font-size:16px;box-shadow:0 2px 14px #0000002e}.calmo .moto{display:inline-flex}
+@media (max-width:960px){.moto{z-index:51;top:14px;right:calc(var(--gut) + 52px);width:44px;min-height:44px;padding:0;justify-content:center}.moto span{display:none}html:has([data-menu][aria-expanded=true]) .moto{display:none}}
+
 :root{--cielo:#3fb0ee;--bg:#fff;--ink:#05202f;--soft:#3f5a69;--notte:#07293f;--velo:#e3f1fa;--focus:#05202f;--err:#a3190f;--gut:clamp(20px,4vw,64px);--max:1440px;--font:"Figtree",system-ui,sans-serif}
 h1,h2,h3{font-family:"Unbounded",var(--font);font-weight:700;letter-spacing:-.045em}
 h2{font-size:clamp(30px,4.3vw,72px);line-height:1.04}
@@ -138,6 +141,8 @@ footer{background:var(--notte);color:#b6cad6;padding:30px 0;font-size:15px}
 </head>
 <body>
 <a class="skip" href="#main">Vai al contenuto</a>
+<script>(function(){var h=document.documentElement,q='(prefers-reduced-motion: reduce)',mm=matchMedia.bind(window),si;h.classList.add('js');if(!mm(q).matches)return;try{si=sessionStorage.getItem('moto')}catch(e){}
+if(!si){h.classList.add('calmo');return}document.querySelectorAll('style').forEach(function(s){s.textContent=s.textContent.replace('(prefers-reduced-motion:reduce)','not all')});window.matchMedia=function(s){return s===q?mm('not all'):mm(s)}})()</script><button type="button" class="moto" aria-label="Attiva le animazioni" onclick="try{sessionStorage.setItem('moto',1)}catch(e){}location.reload()"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg><span>Attiva le animazioni</span></button>
 <header class="nav"><a class="logo" href="#main"><img class="a" src="img/campana.png" width="292" height="360" alt=""><img class="b" src="img/campana-blu.png" width="292" height="360" alt=""><span>Lombardini<br>Ferruccio</span></a><nav aria-label="Principale"><a href="#stampi">Stampi</a><a href="#pezzi">Pezzi</a><a href="#presse">Presse</a><a href="#storia">Storia</a></nav><a class="btn" href="#contatti">Chiedete un preventivo</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#stampi">Stampi</a><a href="#pezzi">Pezzi</a><a href="#presse">Presse</a><a href="#storia">Storia</a><a href="#contatti">Chiedete un preventivo</a><a class="tel" href="tel:+390577980239">0577 980239</a></div>
 <main id="main">
 <section class="hero"><img class="ferma" src="img/pressa.jpg" width="2000" height="1500" alt="Una pressa di Lombardini Ferruccio con il robot di carico"><canvas data-pressa aria-hidden="true"></canvas>

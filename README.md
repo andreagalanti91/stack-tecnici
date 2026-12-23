@@ -35,6 +35,13 @@ Home page per aziende tra 1 e 10 milioni di fatturato: `gvm/`, `lucas-moulding/`
 - Video Mixkit con licenza gratuita a uso commerciale: GVM 4069, 1280, 2186, 2716, 570; Lucas 5197, 772, 39690, 776, 39696; Compositi 39917, 65, 2230; Pettini 39690, 3463, 1960, 2252; Simec 43603, 2250, 4319.
 - Da confermare con le aziende: i listini PDF di GVM (sono del 2010-2014), il minimo d'ordine e le finiture di Lucas Moulding, i partner di Officine Italiana Compositi, gli abbinamenti lavorazione/filtro di Pettini, i dati delle opere di Simec. Il filmato della diga in apertura di Simec è illustrativo e lo dice in pagina.
 
+## LCM, Mugnaini Agricoltura, CMC, T.C.S. e Lombardini Ferruccio
+Solo la home: `lcm-lamiere/`, `mugnaini-agricoltura/`, `cmc-verniciature/`, `tcs-officina/`, `lombardini-ferruccio/`. Un generatore per sito in `_generatore/medie/` (`lcm.py`, `mugnaini.py`, `cmc.py`, `tcs.py`, `lombardini.py`) e la scena 3D in `<cartella>/sito.js`. `shared/js/three-siti.min.js` è three.js 0.188 (licenza MIT) ridotto ai pezzi usati, `shared/js/scene3d.js` prepara luci, misure e animazioni di pagina. `moto.py` aggiunge il pulsante "Attiva le animazioni" per chi ha "riduci movimento".
+
+- Foto, testi e dati vengono dai siti attuali delle aziende, con i testi riscritti.
+- Video da Mixkit con licenza gratuita a uso commerciale: CMC 51810, 51823, 51801; LCM 3463, 2244, 2247; T.C.S. 2236, 2252, 2238, 2241; Lombardini 2233, 3463; Mugnaini 827, 2851, 3006, 4070, 4881. Il filmato YouTube di CMC è il loro e si carica solo se richiesto.
+- Da confermare con le aziende: i prezzi di noleggio di Mugnaini (listino del 2019) e la garanzia di cinque anni sull'X7.618, i materiali e gli spessori di LCM, le misure delle macchine T.C.S.
+
 ## Prima di mandarli online davvero
 - Ogni pagina ha `noindex`: Google non la indicizza finché è una proposta. Toglilo quando il cliente firma e il sito va sul suo dominio.
 - Il modulo contatti apre l'email del visitatore (mailto). Se vuoi che invii davvero, collega Formspree o simili.
