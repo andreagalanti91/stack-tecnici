@@ -25,6 +25,16 @@ Un sito per azienda, ognuno nella sua cartella. Pronto per GitHub Pages: carica 
 | ortimini/ | Ortimini Fonderia Srl |
 | torneria-toscana/ | Torneria Toscana Srl |
 | elettrotec/ | Elettro.Tec. Srl |
+| granital-siena/ | Granital Siena Srl |
+| arredomec/ | Arredomec Srl |
+| manganelli-ascensori/ | Manganelli Ascensori Srl |
+| galigani-filtri/ | Galigani Filtri Srl |
+| officine-palazzoni/ | Officine Palazzoni Srl |
+| maep/ | Maep Srl |
+| colorificio-san-gimignano/ | Colorificio San Gimignano Srl |
+| medea/ | Medea Srl |
+| vetrotecnica-valpesana/ | Vetrotecnica Valpesana Srl |
+| diemig/ | Diemig Tecnomeccanica Srl |
 
 `shared/` contiene video (Mixkit, solo clip con "Mixkit Stock Video Free License", valida per uso commerciale: la "Restricted License" è solo per uso personale, quindi va controllata la pagina di ogni clip) e foto stock (Unsplash) usati da più siti. Le foto in `<cartella>/img/` vengono dai siti attuali delle aziende.
 
@@ -72,6 +82,14 @@ Stesso sistema dei tre siti sopra: un generatore per sito in `_generatore/medie/
 - Foto illustrative da Unsplash: il tondino e l'armatura di Triax (`1745909247906-123b53b70e06`, `1768677903496-becc4be07258`). L'apertura di Ortimini è disegnata in WebGL a partire dalle foto dei loro tre getti (`img/pezzi.webp`) e dalle loro sagome (`img/forma.png`).
 - Video da Mixkit con licenza gratuita a uso commerciale: Triax 4010, Gori 4319, Cosmec 39695, T.M. 2236, Ortimini 2861, Torneria Toscana 2238 e 2252, Elettro.Tec. 2244.
 - Da confermare con le aziende: la norma ISO 9001 di Ortimini (sul loro sito c'è un'edizione vecchia), la partita IVA di Cosmec (non è sul sito attuale), i dati tecnici delle macchine Triax e Cosmec.
+
+## Granital Siena, Arredomec, Manganelli, Galigani, Palazzoni, Maep, Colorificio San Gimignano, Medea, Vetrotecnica Valpesana e Diemig
+Stesso sistema: un generatore per sito in `_generatore/medie/` e l'apertura interattiva in `<cartella>/sito.js`. Le parti WebGL in comune (matrici, compilazione, forme) sono in `shared/js/tre.js`.
+
+- Ogni apertura è una scena 3D disegnata dal vivo. Senza WebGL2, senza JavaScript o con "riduci movimento" al suo posto ci sono una foto o una versione ferma, e il pulsante di contatto c'è sempre.
+- Le foto vengono dai siti attuali delle aziende. Nel Colorificio la foto che il visitatore sceglie dal proprio dispositivo resta nel browser: non viene inviata.
+- Video da Mixkit con licenza gratuita a uso commerciale: Granital 1709, Arredomec 2251, Manganelli 4208, Galigani 3891, Palazzoni 2234, Maep 2248, Colorificio 2296, Medea 2448, Vetrotecnica 2007, Diemig 2241.
+- Da confermare con le aziende: misure e modelli delle macchine (Palazzoni, Diemig, Galigani), che vengono dai loro siti attuali.
 
 ## Roofy, Unibloc, L.G.M., Casa della Cornice ed Ecos
 Solo la home, con lo stesso sistema: un generatore per sito in `_generatore/medie/` (`cornice.py` scrive `casa-della-cornice/`) e la scena 3D in `<cartella>/sito.js`. `_generatore/medie/fermo.py` contiene l'immagine che sostituisce la scena senza WebGL, senza JavaScript o con "riduci movimento". In quest'ultimo caso un pulsante permette di accendere le animazioni per quella visita.

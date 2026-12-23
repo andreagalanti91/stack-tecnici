@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Galigani Filtri, filtripressa dal 1958 a Monteriggioni</title>
+<meta name="description" content="Progettiamo e costruiamo filtripressa per fanghi, olio, chimica e alimentare. Oltre 3000 installazioni nei cinque continenti. Prove di filtrazione sul vostro campione.">
+<meta property="og:title" content="Galigani Filtri, filtripressa dal 1958 a Monteriggioni">
+<meta property="og:description" content="Progettiamo e costruiamo filtripressa per fanghi, olio, chimica e alimentare. Oltre 3000 installazioni nei cinque continenti. Prove di filtrazione sul vostro campione.">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#000">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%278%27%20fill%3D%27%23000%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Arial%2Csans-serif%27%20font-size%3D%2740%27%20font-weight%3D%27700%27%20fill%3D%27%23fff%27%20text-anchor%3D%27middle%27%3EG%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Special+Gothic:wght@400;600&family=Special+Gothic+Expanded+One&display=swap">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Galigani Filtri Srl", "foundingDate": "1958", "telephone": "+39 0577 305004", "email": "info@galiganifiltri.com", "vatID": "01081270520", "address": {"@type": "PostalAddress", "streetAddress": "Strada Provinciale Colligiana 50", "postalCode": "53035", "addressLocality": "Monteriggioni", "addressRegion": "SI", "addressCountry": "IT"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Come faccio a sapere quale filtro mi serve?", "acceptedAnswer": {"@type": "Answer", "text": "Mandateci un campione. Nel nostro laboratorio facciamo una prova di filtrazione e da lì ricaviamo misura, numero di piastre e pressione."}}, {"@type": "Question", "name": "Quanto secco si ottiene?", "acceptedAnswer": {"@type": "Answer", "text": "Con i fanghi degli impianti chimico-fisici e biologici, all’uscita della pressa il secco è almeno del 30%."}}, {"@type": "Question", "name": "Lavorate con prodotti alimentari?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Le parti a contatto possono essere in acciaio inox AISI 304 o AISI 316. Filtriamo olio dal 1958."}}, {"@type": "Question", "name": "Le macchine si possono seguire a distanza?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. I PLC si collegano agli altri sistemi dello stabilimento e permettono la teleassistenza."}}, {"@type": "Question", "name": "Costruite anche per ambienti ATEX?", "acceptedAnswer": {"@type": "Answer", "text": "Sì, su richiesta. E possiamo usare materiali speciali come polipropilene, PVC o titanio."}}]}</script>
+<script src="../shared/js/gsap.min.js" defer></script>
+<script src="../shared/js/ScrollTrigger.min.js" defer></script>
+<script src="../shared/js/lenis.min.js" defer></script>
+<script src="../shared/js/scena.js" defer></script>
+<script src="../shared/js/tre.js" defer></script>
+<script src="sito.js" defer></script>
+<style>
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:90px}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-stopped{overflow:hidden}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+h1,h2,h3{text-wrap:balance;line-height:1.08}
+p{text-wrap:pretty}
+ul,ol{padding:0;list-style:none}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+[hidden]{display:none!important}
+section,footer{scroll-margin-top:84px}
+[tabindex="-1"]:focus{outline:none}
+.w{display:inline-block;will-change:transform}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.i{width:22px;height:22px;flex:none}
+.skip{position:absolute;left:12px;top:-80px;z-index:100;background:var(--ink);color:var(--bg);padding:12px 18px}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{width:min(100% - 2*var(--gut),var(--max));margin-inline:auto}
+.vid{position:relative;overflow:hidden}
+.vid video{width:100%;height:100%;object-fit:cover}
+.vid>button{position:absolute;right:20px;bottom:20px;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.55);color:#fff;z-index:2}
+.vid>button .play,.vid>button.paused .pause{display:none}.vid>button.paused .play{display:block}
+.field{display:grid;gap:6px}
+.err{color:var(--err);font-size:15px;min-height:1.4em}
+details summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:24px}
+details summary::-webkit-details-marker{display:none}
+details .i{transition:transform .25s cubic-bezier(.2,.8,.2,1)}details[open] .i{transform:rotate(180deg)}
+dialog{border:0;padding:0;margin:auto;color:inherit;max-width:none;max-height:none}
+dialog::backdrop{background:rgba(12,18,22,.6)}
+dialog[open]{animation:dlg .24s cubic-bezier(.2,.8,.2,1)}
+@keyframes dlg{from{opacity:0;transform:translateY(14px)}}
+#menu{position:fixed;inset:0;z-index:40;visibility:hidden;opacity:0;transition:opacity .22s ease-out,visibility 0s .22s;overflow:auto}
+#menu.open{visibility:visible;opacity:1;transition:opacity .22s ease-out}
+.burger{display:none}
+@media (max-width:960px){.burger{display:grid}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;text-decoration:none;font-weight:600;transition:transform .16s cubic-bezier(.2,.8,.2,1),background-color .16s,color .16s}
+.btn:active{transform:scale(.97)}
+.nav{position:fixed;z-index:50;display:flex;align-items:center;gap:30px}
+.logo{text-decoration:none;margin-right:auto}
+.nav nav{display:flex;gap:28px}.nav nav a{text-decoration:none}
+.nav .btn{min-height:44px;padding:0 20px}
+.burger{width:44px;height:44px;place-items:center}
+@media (hover:hover) and (pointer:fine){.nav nav a:hover,footer a:hover,.logo:hover{text-decoration:underline;text-underline-offset:5px}}
+.nav.aperta{--sulmenu:1;background:none!important;box-shadow:none!important}
+.nav.aperta .logo{color:inherit}
+#menu{padding:110px var(--gut) 40px}
+#menu a{display:block;font-size:36px;text-decoration:none;padding:10px 0}
+#menu .tel{font-size:22px;margin-top:30px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(30px,6vw,110px)}
+.even{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pad{padding-block:clamp(80px,10vw,150px)}
+address{font-style:normal;line-height:1.9}address a{text-underline-offset:4px}
+form{display:grid;gap:12px}
+input:not([type=range]),textarea,select{width:100%;padding:13px 14px;min-height:50px;border-radius:0}
+form .btn{justify-self:start}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between}
+.vid{aspect-ratio:16/9}
+@media (max-width:960px){.nav nav,.nav .btn{display:none}.nav{gap:0}.two,.even{grid-template-columns:minmax(0,1fr)}}
+
+:root{--bg:#fff;--ink:#000;--soft:#4d4d4d;--giallo:#ffdf00;--acqua:#d6eef8;--focus:#0060d1;--err:#a31204;--gut:clamp(20px,4.4vw,72px);--max:1460px;--font:"Special Gothic",system-ui,sans-serif;--largo:"Special Gothic Expanded One","Special Gothic",sans-serif}
+h1,h2,.logo,.largo{font-family:var(--largo);font-weight:400;letter-spacing:-.03em}
+h3{font-weight:600;letter-spacing:-.015em}
+h2{font-size:clamp(34px,4.8vw,80px);line-height:.98}
+.btn{background:var(--giallo);color:#000;border-radius:0}
+@media (hover:hover) and (pointer:fine){.btn:hover{background:#fff06a}.su .btn:hover,main .btn:hover{background:#000;color:#fff}}
+.nav{top:0;left:0;right:0;padding:16px var(--gut);background:rgba(255,255,255,.985)}
+.logo{font-size:22px}
+#menu{background:var(--giallo)}
+.hero{position:relative;--x:56%}
+.scena{position:relative;overflow:hidden;background:linear-gradient(90deg,#6b4a0c var(--x),#000 var(--x),#000 calc(var(--x) + 6px),var(--acqua) 0);min-height:640px;height:100svh}
+.scena canvas{display:none;position:absolute;inset:0;width:100%;height:100%}
+.strato{position:absolute;inset:0;padding:clamp(120px,20vh,210px) var(--gut) 0;pointer-events:none}.strato a{pointer-events:auto}
+.torbido{color:#fff;clip-path:inset(0 calc(100% - var(--x)) 0 0)}.limpido{color:#000;clip-path:inset(0 0 0 var(--x))}
+h1,.finto{font-family:var(--largo);font-size:clamp(38px,min(8.1vw,14.5vh),150px);line-height:.94;letter-spacing:-.045em}
+h1 span,.finto span{display:block}
+.sotto{position:absolute;z-index:3;left:var(--gut);right:var(--gut);bottom:clamp(24px,6vh,64px);display:flex;gap:20px 40px;align-items:center;flex-wrap:wrap}
+.sotto p{background:#fff;padding:14px 18px;font-size:clamp(17px,1.35vw,20px);max-width:36ch;line-height:1.4}
+.pomo{display:none;position:absolute;z-index:4;left:var(--x);top:58%;width:74px;height:74px;margin:-37px;border-radius:50%;background:var(--giallo);border:4px solid #000;cursor:ew-resize;touch-action:none;place-items:center;grid-auto-flow:column}
+.pronto .pomo{display:grid}.pomo .i:first-child{transform:rotate(90deg);margin-right:-6px}.pomo .i:last-child{transform:rotate(-90deg);margin-left:-6px}
+.vivo{height:220vh}.vivo .scena{position:sticky;top:0;background:#6b4a0c}.vivo canvas{display:block}
+.conto .two{align-items:center}.conto .lead{font-size:clamp(19px,1.5vw,23px);line-height:1.45;max-width:34em;margin-top:22px;color:var(--soft)}
+.leve{display:grid;gap:26px;margin-top:40px;max-width:520px}.leve label{display:flex;justify-content:space-between;gap:20px;font-size:19px;margin-bottom:8px}.leve output{font-weight:600}
+input[type=range]{width:100%;height:44px;accent-color:#000;background:none}
+.quadri{position:relative;aspect-ratio:1;background:var(--acqua);width:100%}
+.quadri i{position:absolute;inset:0;background:var(--giallo);transform-origin:0 100%;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.quadri p{position:absolute;right:22px;top:20px;text-align:right;font-size:18px}.quadri p+p{right:auto;top:auto;left:22px;bottom:20px;text-align:left}.quadri b{display:block;font-family:var(--largo);font-weight:400;font-size:clamp(26px,3.5vw,58px);letter-spacing:-.035em;line-height:1}
+.gamma{background:var(--giallo)}.gamma .banco{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:20px clamp(30px,5vw,90px);margin-top:clamp(30px,4vw,60px)}
+.gamma button{display:block;width:100%;text-align:left;font-family:var(--largo);font-size:clamp(25px,2.9vw,48px);letter-spacing:-.035em;line-height:1;padding:9px 0;min-height:48px;opacity:.42;transition:opacity .16s,transform .22s cubic-bezier(.2,.8,.2,1)}
+.gamma button[aria-pressed=true]{opacity:1;transform:translateX(16px)}@media (hover:hover) and (pointer:fine){.gamma button:hover{opacity:1}}
+.pann{display:grid;background:#fff;align-self:start;position:sticky;top:100px}.pann>div{grid-area:1/1;visibility:hidden;opacity:0;transition:opacity .2s ease-out;padding:clamp(20px,2.6vw,40px);display:grid;grid-template-rows:1fr auto}.pann>.on{visibility:visible;opacity:1}
+.pann img{width:100%;height:clamp(220px,31vw,480px);object-fit:contain}.pann h3{font-size:24px;margin:16px 0 6px}.pann p{color:var(--soft);max-width:46ch}
+.sett ul{columns:3;column-gap:clamp(24px,4vw,70px);margin-top:clamp(30px,4vw,60px)}.sett li{break-inside:avoid;padding:14px 0;border-top:3px solid #000;font-size:20px;margin-bottom:10px}
+.imp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:#fff}.imp img{width:100%;height:clamp(280px,36vw,600px);object-fit:cover}
+.lab{background:var(--acqua)}.lab .two{align-items:center}.lab img{width:100%;aspect-ratio:1;object-fit:cover}.lab ol{margin-top:34px;counter-reset:p}.lab li{padding:18px 0;border-top:3px solid #000;font-size:clamp(19px,1.5vw,23px);line-height:1.4}.lab li b{font-weight:600}
+.storia .g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(12px,1.8vw,28px);margin-top:clamp(34px,5vw,80px);align-items:end}.storia img{width:100%}
+.storia figure:nth-child(1){grid-column:1/8}.storia figure:nth-child(2){grid-column:8/13}.storia figcaption{padding-top:12px;color:var(--soft);max-width:44ch}
+.storia .lead{font-size:clamp(20px,1.7vw,25px);line-height:1.42;max-width:32em}
+.mondo{background:#000;color:#fff}.mondo .largo{font-size:clamp(70px,17vw,330px);line-height:.85;letter-spacing:-.06em;color:var(--giallo)}.mondo p:last-child{font-size:clamp(20px,1.8vw,27px);max-width:36em;margin-top:28px;line-height:1.4}
+.film .vid{height:min(86vh,56.25vw);aspect-ratio:auto}
+.faq details{border-bottom:3px solid #000}.faq summary{padding:22px 0}.faq h3{font-size:22px;line-height:1.25}.faq details p{padding:0 40px 24px 0;color:var(--soft);max-width:58ch}
+.end{background:var(--giallo)}.end .lead{margin:22px 0 34px;font-size:20px;max-width:36ch}.end .btn{background:#000;color:#fff}
+@media (hover:hover) and (pointer:fine){main .end .btn:hover{background:#fff;color:#000}}
+.end input,.end textarea{background:#fff;border:3px solid #000}
+footer{background:#000;color:#cfcfcf;padding:34px 0;font-size:15px}
+@media (max-width:960px){h1,.finto{font-size:clamp(38px,11.3vw,84px)}.strato{padding-top:110px}.sotto p{font-size:16px;padding:12px 14px}.pomo{top:52%;width:62px;height:62px;margin:-31px}.gamma .banco{grid-template-columns:minmax(0,1fr)}.pann{order:-1;top:76px;z-index:2}.pann>div{padding:14px}.pann img{height:46vw}.gamma button{font-size:27px;padding:6px 0;min-height:46px}
+.sett ul{columns:1}.imp{grid-template-columns:minmax(0,1fr)}.storia figure:nth-child(n){grid-column:1/-1}.film .vid{height:auto;aspect-ratio:16/10}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="nav"><a class="logo" href="#main">Galigani Filtri</a><nav aria-label="Principale"><a href="#fanghi">Fanghi</a><a href="#macchine">Macchine</a><a href="#settori">Settori</a><a href="#laboratorio">Laboratorio</a><a href="#storia">Storia</a></nav><a class="btn" href="#contatti">Mandateci un campione</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#fanghi">Fanghi</a><a href="#macchine">Macchine</a><a href="#settori">Settori</a><a href="#laboratorio">Laboratorio</a><a href="#storia">Storia</a><a href="#contatti">Mandateci un campione</a><a class="tel" href="tel:+390577305004">0577 305004</a></div>
+<main id="main">
+<section class="hero" data-filtro><div class="scena"><canvas aria-hidden="true"></canvas>
+<div class="strato torbido"><h1><span>Entra torbido.</span><span>Esce limpido.</span></h1></div><div class="strato limpido" aria-hidden="true"><p class="finto"><span>Entra torbido.</span><span>Esce limpido.</span></p></div>
+<div class="pomo" data-pomo role="slider" tabindex="0" aria-label="Spostate il filtro" aria-valuemin="0" aria-valuemax="100" aria-valuenow="44"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></div>
+<div class="sotto"><a class="btn" href="#contatti">Mandateci un campione</a><p>Costruiamo filtripressa dal 1958. Provate: trascinate il filtro.</p></div></div></section>
+<section class="conto pad" id="fanghi"><div class="wrap two even"><div><h2 data-split>Smettete di trasportare acqua</h2><p class="lead">Il fango liquido è quasi tutto acqua: di solito il secco è il 5 o 6%. Dopo la pressa è almeno il 30%, e in discarica va solo quello.</p><div class="leve"><div><label for="kg">Fango prodotto al giorno <output for="kg" data-o-kg>1.000 kg</output></label><input id="kg" type="range" data-kg min="100" max="10000" step="100" value="1000"></div><div><label for="secco">Secco di partenza <output for="secco" data-o-secco>6%</output></label><input id="secco" type="range" data-secco min="2" max="12" step="0.5" value="6"></div></div></div>
+<div class="quadri" aria-live="polite"><i data-quadro style="transform:scale(.447)"></i><p><b data-acqua>800 litri</b>di acqua restano qui</p><p><b data-r>200 kg</b>da smaltire</p></div></div></section>
+<section class="gamma pad" id="macchine"><div class="wrap"><h2 data-split>Le macchine</h2><div class="banco" data-picker="click"><div role="group" aria-label="Scegliete una macchina"><button type="button" data-pick="quickdry" aria-pressed="true">Quickdry</button><button type="button" data-pick="simultaneous" aria-pressed="false">Simultaneous</button><button type="button" data-pick="matchless" aria-pressed="false">Matchless</button><button type="button" data-pick="clearness" aria-pressed="false">Clearness</button><button type="button" data-pick="wintersei" aria-pressed="false">Wintersei</button><button type="button" data-pick="hotfilter" aria-pressed="false">Hotfilter</button><button type="button" data-pick="paperpress" aria-pressed="false">Paperpress</button></div><div class="pann"><div data-panel="quickdry" class=on><img src="img/quickdry.jpg" width="1500" height="950" alt="Filtropressa Quickdry" loading=lazy><div><h3>Filtropressa semiautomatico</h3><p>La macchina di partenza per i fanghi: pressa da sola, un operatore scarica. Piastre da 320 a 1000 mm.</p></div></div><div data-panel="simultaneous"><img src="img/simultaneous.jpg" width="1500" height="750" alt="Filtropressa Simultaneous" loading=lazy><div><h3>Automatico, apertura simultanea</h3><p>Tutte le piastre si aprono insieme e lo scarico dura pochi istanti. Per chi fa molti cicli al giorno.</p></div></div><div data-panel="matchless"><img src="img/matchless.jpg" width="1500" height="901" alt="Filtropressa Matchless" loading=lazy><div><h3>Automatico, piastra per piastra</h3><p>Le piastre si aprono una alla volta. Il pannello cade ordinato, la macchina lavora da sola.</p></div></div><div data-panel="clearness"><img src="img/clearness.jpg" width="1500" height="704" alt="Filtropressa Clearness" loading=lazy><div><h3>Brillantatura dell’olio</h3><p>Filtrazione su cartone per olio di oliva vergine, extravergine e di semi. Parti a contatto in acciaio inox.</p></div></div><div data-panel="wintersei"><img src="img/wintersei.jpg" width="1500" height="901" alt="Filtropressa Wintersei" loading=lazy><div><h3>Winterizzazione dell’olio</h3><p>Toglie cere e stearine dagli oli raffinati senza solventi, solo con le tele. Ciclo programmabile.</p></div></div><div data-panel="hotfilter"><img src="img/hotfilter.jpg" width="1500" height="1031" alt="Filtropressa Hotfilter" loading=lazy><div><h3>Alta temperatura</h3><p>Per la decolorazione dell’olio e per tutto quello che va filtrato a caldo.</p></div></div><div data-panel="paperpress"><img src="img/paperpress.jpg" width="1500" height="964" alt="Filtropressa Paperpress" loading=lazy><div><h3>Recupero dell’olio</h3><p>Pressa i cartoni usati nella filtrazione e recupera l’olio ancora fresco. I cartoni escono asciutti.</p></div></div></div></div></div></section>
+<div class="imp"><img src="img/impianto1.jpg" width="1440" height="1080" alt="Filtropressa installato su una struttura sopraelevata con cassoni" loading=lazy><img src="img/impianto2.jpg" width="1195" height="1080" alt="Struttura gialla con filtropressa e cassone scarrabile" loading=lazy><img src="img/impianto3.jpg" width="1440" height="1080" alt="Impianto di filtrazione per olio con serbatoi in acciaio" loading=lazy></div>
+<section class="sett pad" id="settori"><div class="wrap"><h2 data-split>Che cosa filtriamo</h2><ul><li>Trattamento dei fanghi</li><li>Vibrofinitura</li><li>Galvanica e ossidazione anodica</li><li>Olio di oliva</li><li>Olio di semi</li><li>Raffinerie di olio</li><li>Industria chimica</li><li>Prodotti alimentari</li><li>Colori e vernici</li><li>Ossidi di titanio e di ferro</li><li>Cloruro ferrico e prodotti acidi</li><li>Allumina e silicati</li></ul></div></section>
+<section class="lab pad" id="laboratorio"><div class="wrap two even"><div><h2 data-split>Prima si prova, poi si costruisce</h2><ol><li><b>Ci mandate un campione</b> del vostro fango, olio o prodotto.</li><li><b>Lo filtriamo in laboratorio</b> e misuriamo tempi, pressione e secco.</li><li><b>Dimensioniamo la macchina</b>: piastre da 200×200 a 1500×1500 mm, fino a 20 bar.</li></ol></div><img src="img/acqua.jpg" width="969" height="1080" alt="Acqua limpida che esce da un filtropressa" loading=lazy></div></section>
+<section class="film"><div class="vid" data-video><video muted loop playsinline preload="none" poster="img/v-3891.jpg" width="1280" height="720"><source src="video/3891.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div></section>
+<section class="storia pad" id="storia"><div class="wrap"><div class="two"><h2 data-split>Dal 1958, partendo dall’olio</h2><p class="lead">Abbiamo cominciato con le raffinerie e gli oleifici. Negli anni Sessanta sono arrivate la galvanica, la vibrofinitura e l’ossidazione anodica: solo in questi settori le installazioni sono più di mille.</p></div><div class="g"><figure><img src="img/1958.jpg" width="1500" height="995" alt="Il primo filtro Diatom, del 1958" loading=lazy><figcaption>Un filtro Diatom del 1958</figcaption></figure><figure><img src="img/epoca.jpg" width="1200" height="895" alt="Un filtropressa d’epoca con volanti a mano" loading=lazy><figcaption>Quando le piastre si stringevano a mano</figcaption></figure></div></div></section>
+<section class="mondo pad"><div class="wrap"><p class="largo">3000</p><p>Sono le installazioni nel mondo, e sono di più: siamo in cinque continenti. Tutte progettate e costruite a Monteriggioni, con sistema di qualità certificato ISO 9001 da TÜV SÜD.</p></div></section>
+<section class="faq pad"><div class="wrap two"><h2>Domande frequenti</h2><div><details><summary><h3>Come faccio a sapere quale filtro mi serve?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Mandateci un campione. Nel nostro laboratorio facciamo una prova di filtrazione e da lì ricaviamo misura, numero di piastre e pressione.</p></details><details><summary><h3>Quanto secco si ottiene?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Con i fanghi degli impianti chimico-fisici e biologici, all’uscita della pressa il secco è almeno del 30%.</p></details><details><summary><h3>Lavorate con prodotti alimentari?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Sì. Le parti a contatto possono essere in acciaio inox AISI 304 o AISI 316. Filtriamo olio dal 1958.</p></details><details><summary><h3>Le macchine si possono seguire a distanza?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Sì. I PLC si collegano agli altri sistemi dello stabilimento e permettono la teleassistenza.</p></details><details><summary><h3>Costruite anche per ambienti ATEX?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Sì, su richiesta. E possiamo usare materiali speciali come polipropilene, PVC o titanio.</p></details></div></div></section>
+<section class="end pad" id="contatti"><div class="wrap two even"><div><h2>Mandateci un campione</h2><p class="lead">Scriveteci che cosa dovete filtrare e in che quantità. Vi diciamo come spedirlo e quanto ci serve.</p><address>Galigani Filtri Srl<br>Strada Provinciale Colligiana 50<br>53035 Monteriggioni (Siena)<br><a href="tel:+390577305004">0577 305004</a><br><a href="mailto:info@galiganifiltri.com">info@galiganifiltri.com</a><br><a href="https://www.google.com/maps/search/?api=1&amp;query=Galigani+Filtri+Monteriggioni" target="_blank" rel="noopener">Apri la mappa</a></address></div><form data-mail="info@galiganifiltri.com" data-subject="Prova di filtrazione, richiesta dal sito"><div class="field"><label for="nome">Nome e azienda</label><input id="nome" name="nome" type="text" required aria-describedby="nome-e" autocomplete='name'><span class="err" id="nome-e"></span></div><div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required aria-describedby="email-e" autocomplete='email'><span class="err" id="email-e"></span></div><div class="field"><label for="telefono">Telefono (facoltativo)</label><input id="telefono" name="telefono" type="tel" aria-describedby="telefono-e" autocomplete='tel'><span class="err" id="telefono-e"></span></div><div class="field"><label for="messaggio">Che cosa dovete filtrare, e quanto?</label><textarea id="messaggio" name="messaggio" rows="5" required aria-describedby="messaggio-e" ></textarea><span class="err" id="messaggio-e"></span></div><button class="btn">Mandateci un campione</button><p role="status"></p></form></div></section>
+</main>
+<footer><div class="wrap"><span>Galigani Filtri Srl, P.IVA 01081270520</span><span>Foto delle macchine: archivio Galigani Filtri. Il video è illustrativo.</span></div></footer>
+</body></html>
