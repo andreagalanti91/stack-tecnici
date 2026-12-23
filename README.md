@@ -111,7 +111,8 @@ Siti istituzionali completi, con una cartella per pagina: `2b-ortofrutta/` (9 pa
 - Foto e dati vengono dai siti attuali (www.2bsrl.org, 2bsrl.com, www.cavtrasporti.it), con i testi riscritti. Le foto dei prodotti 2B sono immagini d'archivio già presenti sul loro sito: prima della consegna l'azienda deve confermare di averne la licenza.
 - Video da Pexels, licenza gratuita anche a uso commerciale. Non mostrano le due aziende. 2B: 10179855, 8675102, 8633311, 36730014, 28511337, 7655575, 4252301. C.A.V.: 12785235, 6685042, 35881634, 7614403, 7205517, 7183495.
 - Mappa d'Italia: forme delle regioni da @svg-maps/italy, licenza CC BY 4.0, citata nella pagina privacy.
-- I moduli preparano un'email nel programma di posta del visitatore: non inviano e non salvano niente.
+- I moduli preparano un'email nel programma di posta del visitatore e offrono il testo da copiare: non inviano niente. Nella richiesta di 2B prodotti e quantità restano nel browser di chi scrive.
+- `BASE_WEB` in `pezzi_2b_cav.py` è l'indirizzo dell'immagine che appare quando si condivide un link: va cambiato quando il sito passa sul dominio del cliente.
 - Da confermare con 2B: alcuni mesi del catalogo (verza a maggio, carducci a giugno e luglio), gli orari, le certificazioni (il sito attuale dice "prodotti certificati" senza indicarne nessuna).
 - Da confermare con C.A.V.: 60 mezzi e 50 associati sono i numeri del loro sito, La Nazione nel 2022 parlava di 40 mezzi pesanti e 55 persone. La foto del bilico è piccola e va rifatta. I nomi e i cellulari degli autotrasportatori di zona, pubblici sul sito attuale, qui non sono riportati.
 
