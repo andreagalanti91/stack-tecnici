@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Simec, impianti elettrici, automazione e oleodinamica | Colle di Val d’Elsa</title>
+<meta name="description" content="Forniture elettriche, impianti, quadri, automazione, oleodinamica e riavvolgimento motori. Da Colle di Val d’Elsa alle dighe di Algeria ed Etiopia, dal 1981.">
+<meta property="og:title" content="Simec, impianti elettrici, automazione e oleodinamica | Colle di Val d’Elsa">
+<meta property="og:description" content="Forniture elettriche, impianti, quadri, automazione, oleodinamica e riavvolgimento motori. Da Colle di Val d’Elsa alle dighe di Algeria ed Etiopia, dal 1981.">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F4691E">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%278%27%20fill%3D%27%23F4691E%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Arial%2Csans-serif%27%20font-size%3D%2740%27%20font-weight%3D%27700%27%20fill%3D%27%23fff%27%20text-anchor%3D%27middle%27%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@800;900&family=Wix+Madefor+Text:wght@400;600&display=swap">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Simec Srl", "foundingDate": "1981", "telephone": "+39 0577 905042", "email": "info@simec-srl.it", "vatID": "IT00523800522", "address": {"@type": "PostalAddress", "streetAddress": "Loc. Sant’Antonio-Belvedere, ingresso 2", "postalCode": "53034", "addressLocality": "Colle di Val d’Elsa", "addressRegion": "SI", "addressCountry": "IT"}}</script>
+<script src="../shared/js/gsap.min.js" defer></script>
+<script src="../shared/js/ScrollTrigger.min.js" defer></script>
+<script src="../shared/js/lenis.min.js" defer></script>
+<script src="../shared/js/scena.js" defer></script>
+<script src="../shared/js/tre.js" defer></script>
+<script src="sito.js" defer></script>
+<style>
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:90px}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-stopped{overflow:hidden}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+h1,h2,h3{text-wrap:balance;line-height:1.08}
+p{text-wrap:pretty}
+ul,ol{padding:0;list-style:none}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+[hidden]{display:none!important}
+section,footer{scroll-margin-top:84px}
+[tabindex="-1"]:focus{outline:none}
+.w{display:inline-block;will-change:transform}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.i{width:22px;height:22px;flex:none}
+.skip{position:absolute;left:12px;top:-80px;z-index:100;background:var(--ink);color:var(--bg);padding:12px 18px}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{width:min(100% - 2*var(--gut),var(--max));margin-inline:auto}
+.vid{position:relative;overflow:hidden}
+.vid video{width:100%;height:100%;object-fit:cover}
+.vid>button{position:absolute;right:20px;bottom:20px;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.55);color:#fff;z-index:2}
+.vid>button .play,.vid>button.paused .pause{display:none}.vid>button.paused .play{display:block}
+.field{display:grid;gap:6px}
+.err{color:var(--err);font-size:15px;min-height:1.4em}
+details summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:24px}
+details summary::-webkit-details-marker{display:none}
+details .i{transition:transform .25s cubic-bezier(.2,.8,.2,1)}details[open] .i{transform:rotate(180deg)}
+dialog{border:0;padding:0;margin:auto;color:inherit;max-width:none;max-height:none}
+dialog::backdrop{background:rgba(12,18,22,.6)}
+dialog[open]{animation:dlg .24s cubic-bezier(.2,.8,.2,1)}
+@keyframes dlg{from{opacity:0;transform:translateY(14px)}}
+#menu{position:fixed;inset:0;z-index:40;visibility:hidden;opacity:0;transition:opacity .22s ease-out,visibility 0s .22s;overflow:auto}
+#menu.open{visibility:visible;opacity:1;transition:opacity .22s ease-out}
+.burger{display:none}
+@media (max-width:960px){.burger{display:grid}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;text-decoration:none;font-weight:600;transition:transform .16s cubic-bezier(.2,.8,.2,1),background-color .16s,color .16s}
+.btn:active{transform:scale(.97)}
+.nav{position:fixed;z-index:50;display:flex;align-items:center;gap:30px}
+.logo{text-decoration:none;margin-right:auto}
+.nav nav{display:flex;gap:28px}.nav nav a{text-decoration:none}
+.nav .btn{min-height:44px;padding:0 20px}
+.burger{width:44px;height:44px;place-items:center}
+@media (hover:hover) and (pointer:fine){.nav nav a:hover,footer a:hover,.logo:hover{text-decoration:underline;text-underline-offset:5px}}
+#menu{padding:110px var(--gut) 40px}
+#menu a{display:block;font-size:36px;text-decoration:none;padding:10px 0}
+#menu .tel{font-size:22px;margin-top:30px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(30px,6vw,110px)}
+.even{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pad{padding-block:clamp(80px,10vw,150px)}
+address{font-style:normal;line-height:1.9}address a{text-underline-offset:4px}
+form{display:grid;gap:12px}
+input:not([type=range]),textarea,select{width:100%;padding:13px 14px;min-height:50px;border-radius:0}
+form .btn{justify-self:start}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between}
+.vid{aspect-ratio:16/9}
+@media (max-width:960px){.nav nav,.nav .btn{display:none}.nav{gap:0}.two,.even{grid-template-columns:minmax(0,1fr)}}
+
+.nav.aperta{--sulmenu:1;background:none!important;box-shadow:none!important}
+.vid.pieno{aspect-ratio:auto;position:absolute;inset:0}
+.vid.pieno video{position:absolute;inset:0}
+.btn{white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.lento *{animation:none!important}}
+
+:root{--font:'Wix Madefor Text',system-ui,sans-serif;--ink:#17120E;--bg:#fff;--focus:#17120E;--gut:clamp(20px,4vw,64px);--max:1400px;--err:#A81E08;--ara:#F4691E;--out:cubic-bezier(.23,1,.32,1);
+--righe:repeating-linear-gradient(#17120E 0 9px,transparent 9px 13px)}
+body{font-size:16.5px}
+h1,h2,h3,.num{font-family:'Big Shoulders',sans-serif;letter-spacing:-.012em}
+h1{font-size:clamp(64px,10vw,180px);font-weight:900;line-height:.82}
+h2{font-size:clamp(48px,7.4vw,128px);font-weight:900;line-height:.86}
+h3{font-size:clamp(28px,2.7vw,44px);font-weight:800;line-height:1}
+.btn{background:var(--ink);color:#fff;border-radius:0}
+@media (hover:hover) and (pointer:fine){.btn:hover{background:#4A3B30}}
+.nav{top:0;left:0;right:0;height:72px;padding:0 var(--gut);background:rgba(255,255,255,.97)}
+.logo svg{height:32px;width:auto;display:block}
+#menu{background:#fff}#menu a{font-family:'Big Shoulders';font-weight:900;font-size:46px;line-height:1.05}
+.valvola{position:relative;height:290vh;background:var(--ara)}
+.campo{position:sticky;top:0;height:100svh;min-height:600px;overflow:hidden}
+.campo canvas{position:absolute;inset:0;width:100%;height:100%}
+.testa{position:absolute;inset:0;padding:clamp(98px,14vh,140px) var(--gut) 34px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.testa h1{pointer-events:none}.testa h1 span{display:block;white-space:nowrap}
+.comando{width:min(430px,100%)}
+.comando p{margin-bottom:22px;max-width:38ch;font-size:18px}
+.comando label{display:flex;justify-content:space-between;align-items:baseline;font-weight:600}
+.comando .num{font-size:52px;font-weight:900;line-height:.9;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:46px;accent-color:#17120E}
+.dentro{position:absolute;left:var(--gut);right:var(--gut);bottom:46px;color:#fff;opacity:0;pointer-events:none;display:flex;justify-content:space-between;align-items:flex-end;gap:30px;text-shadow:0 2px 26px rgba(0,0,0,.5)}
+.dentro h2{max-width:12ch}
+.dentro small{font-size:15px;white-space:nowrap}
+.ferma{position:absolute;right:var(--gut);top:92px;min-height:44px;padding:0 16px;background:rgba(255,255,255,.92);z-index:2;font-size:15px}
+.fermo.valvola{height:auto}.fermo .dentro,.fermo .ferma,.fermo .campo canvas{display:none}
+.opera{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:30px 24px;align-items:start}
+.opera+.opera{margin-top:clamp(90px,11vw,180px)}
+.opera .foto{grid-column:1/7}.opera .dice{grid-column:8/13;align-self:center}
+.opera.dx .foto{grid-column:7/13;order:2}.opera.dx .dice{grid-column:1/6}
+.opera img{width:100%;height:auto}.opera .foto .vid{margin-top:16px}
+.opera p{margin-top:26px;max-width:50ch}
+.opera dl{grid-column:1/-1;order:3;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:26px}
+.opera dt{font-family:'Big Shoulders';font-weight:900;font-size:clamp(50px,6.6vw,112px);line-height:.86;letter-spacing:-.02em}
+.opera dt span{font-size:.42em}
+.opera dd{margin:10px 0 0;max-width:24ch}
+.striscia{display:block;height:54px;background:repeating-linear-gradient(var(--ara) 0 8px,transparent 8px 13px)}
+.reparti{background:#17120E;color:#fff;padding-bottom:0}
+.reparti .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-bottom:60px}
+.reparti .wrap p{max-width:36ch}
+.reparto{border-top:9px solid #17120E;background:var(--ara);color:#17120E}
+.reparto>button{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;padding:0 var(--gut);min-height:clamp(74px,8.4vw,128px);font-family:'Big Shoulders';font-weight:900;font-size:clamp(38px,6vw,96px);line-height:.9;letter-spacing:-.012em;transition:background-color .2s,color .2s}
+.reparto>button::after{content:'';flex:none;width:clamp(26px,3vw,44px);height:clamp(26px,3vw,44px);background:linear-gradient(currentColor,currentColor) center/100% 6px no-repeat,linear-gradient(currentColor,currentColor) center/6px 100% no-repeat;transition:transform .3s var(--out)}
+.reparto>button[aria-expanded=true]::after{transform:rotate(45deg)}
+@media (hover:hover) and (pointer:fine){.reparto>button:hover{background:#fff}}
+.apre{display:grid;grid-template-rows:0fr;transition:grid-template-rows .42s var(--out)}
+.reparto>button[aria-expanded=true]+.apre{grid-template-rows:1fr}
+.apre>div{overflow:hidden;min-height:0}
+.apre .int{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr);gap:24px;padding:10px var(--gut) 50px;align-items:start}
+.apre .int p{font-size:19px;max-width:40ch}.apre .int p+p{margin-top:14px;font-size:16.5px}
+.apre .int img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.mag{background:var(--ara)}
+.mag .g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:end}
+.mag .venti{grid-column:1/9;font-size:clamp(130px,21.5vw,380px);font-weight:900;line-height:.74;letter-spacing:-.045em}
+.mag .p{grid-column:9/13;font-size:19px}
+.mag figure:nth-of-type(1){grid-column:1/8;margin-top:50px}.mag figure:nth-of-type(2){grid-column:8/13}
+.mag img{width:100%;height:auto}
+.mag ul{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:14px clamp(24px,4vw,64px);margin-top:44px;font-family:'Big Shoulders';font-weight:800;font-size:clamp(28px,3vw,46px);line-height:1}
+.lavori{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:60px 24px;margin-top:70px}
+.lavori article{grid-column:span 2}.lavori article:nth-child(1){grid-column:span 4}
+.lavori .vid,.lavori .im{aspect-ratio:auto;height:clamp(240px,24vw,360px);overflow:hidden}
+.lavori .im img{width:100%;height:100%;object-fit:cover}
+.lavori h3{margin:18px 0 8px}.lavori p{max-width:44ch}
+.clienti{margin-top:90px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:30px clamp(30px,6vw,100px)}
+.clienti p{font-size:clamp(20px,1.9vw,27px);line-height:1.5}
+.ieri{background:#EDEBE8}
+.ieri .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:64px}
+.ieri img{width:100%;aspect-ratio:3/2;object-fit:cover}.ieri p{margin-top:16px;max-width:46ch}
+.ieri .num{font-size:clamp(60px,7vw,110px);font-weight:900;line-height:.86;margin-top:22px}
+.uffici{margin-top:34px;display:grid;gap:0}
+.uffici div{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:6px 0;min-height:44px;align-items:center}
+.uffici dd{margin:0}.uffici a{text-underline-offset:4px}
+address{margin-top:26px}
+input:not([type=range]),textarea,select{border:2px solid #17120E;background:#fff}
+label{font-weight:600}
+footer{padding:30px 0;background:#17120E;color:#E8E0DA;font-size:15px}
+@media (max-width:960px){
+.nav{height:64px}
+.testa{padding-top:86px;padding-bottom:24px}.testa h1{font-size:17.4vw}.testa h1 span{display:inline;white-space:normal}
+.comando{background:var(--ara);margin-inline:calc(-1*var(--gut));padding:16px var(--gut) 0;width:auto}.comando p{margin-bottom:12px;font-size:17px}
+.dentro{flex-direction:column;align-items:flex-start;bottom:28px}.ferma{top:auto;bottom:232px;right:auto;left:50%;transform:translateX(-50%);white-space:nowrap}
+.opera .foto,.opera .dice{grid-column:1/-1!important;order:0!important}.opera dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+.apre .int{grid-template-columns:minmax(0,1fr)}
+.mag .venti{grid-column:1/-1;font-size:34vw}.mag .p,.mag figure:nth-of-type(n){grid-column:1/-1;margin-top:0}
+.lavori article:nth-child(n){grid-column:1/-1}.lavori .vid,.lavori .im{height:62vw}
+.clienti,.ieri .g{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="nav"><a class="logo" href="#main"><svg viewBox="0 0 150 32" role="img" aria-label="Simec"><defs><pattern id="st" width="8" height="5.4" patternUnits="userSpaceOnUse"><rect width="8" height="5.4" fill="#F4691E"/><rect width="8" height="1.5" fill="#17120E"/></pattern></defs><text x="0" y="29" font-family="Big Shoulders,Arial Narrow,sans-serif" font-weight="900" font-size="41" letter-spacing="1" fill="url(#st)">SIMEC</text></svg></a><nav aria-label="Principale"><a href="#opere">Grandi opere</a><a href="#reparti">Reparti</a><a href="#magazzino">Magazzino</a><a href="#lavori">Lavori</a></nav><a class="btn" href="#contatti">Chiama o scrivi</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#opere">Grandi opere</a><a href="#reparti">Reparti</a><a href="#magazzino">Magazzino</a><a href="#lavori">Lavori</a><a href="#contatti">Chiama o scrivi</a><a class="tel" href="tel:+390577905042">0577 905042</a></div>
+<main id="main">
+<section class="valvola"><div class="campo"><canvas aria-hidden="true"></canvas>
+<div class="testa"><h1><span>Da Colle </span><span>alle grandi </span><span>dighe</span></h1><div class="comando"><p>Impianti elettrici, automazione e oleodinamica. Dal 1981 facciamo funzionare officine, vetrerie, acquedotti e centrali.</p><label for="apertura">Aprite la valvola <span class="num" data-num>70%</span></label><input type="range" id="apertura" min="0" max="100" value="70"></div></div>
+<div class="dentro"><h2>Dove passa l’acqua, spesso ci siamo noi</h2><small>Filmato illustrativo</small></div>
+<button type="button" class="ferma" data-ferma>Ferma il video</button></div></section>
+<section class="pad" id="opere"><div class="wrap">
+<div class="opera"><div class="foto"><img src="img/diga.webp" width="596" height="430" alt="La diga di Beni Haroun in Algeria" loading="lazy"></div><div class="dice"><h2 data-split>Beni Haroun, Algeria</h2><p>Per la stazione di pompaggio della diga abbiamo realizzato il comando delle valvole e la supervisione su fibra ottica. Il bacino serve quattro milioni di persone.</p></div>
+<dl><div><dt>2<span> da 90 MW</span></dt><dd>Pompe centrifughe verticali della stazione</dd></div><div><dt>11,5<span> m³/s</span></dt><dd>Portata sollevata</dd></div><div><dt>2.200<span> mm</span></dt><dd>Diametro massimo delle condotte</dd></div><div><dt>4<span> milioni</span></dt><dd>Persone servite dal bacino</dd></div></dl></div>
+<div class="opera dx"><div class="foto"><img src="img/beles.webp" width="596" height="445" alt="Valvola di scarico di emergenza dell’impianto di Beles" loading="lazy"><img style="margin-top:16px" src="img/valvola.webp" width="597" height="445" alt="Montaggio delle valvole in cantiere" loading="lazy"></div><div class="dice"><h2 data-split>Beles, Etiopia</h2><p>Valvole di scarico di emergenza per la centrale idroelettrica, con la loro centralina oleodinamica costruita da noi. La centralina comprende anche una mini turbina Pelton a venti pale.</p></div>
+<dl><div><dt>460<span> MW</span></dt><dd>Potenza della centrale</dd></div><div><dt>1.500<span> mm</span></dt><dd>Diametro delle valvole</dd></div><div><dt>2<span> × 11 kW</span></dt><dd>Motori della centralina</dd></div><div><dt>550<span> litri</span></dt><dd>Olio nella centralina</dd></div></dl></div>
+</div></section>
+<section class="reparti pad" id="reparti" style="padding-bottom:0"><div class="wrap"><h2 data-split>Cinque reparti, una telefonata</h2><p>Dal cavo al software, seguiamo il lavoro in casa. Aprite il reparto che vi serve.</p></div><div class="reparto"><button type="button" aria-expanded="true">Forniture</button><div class="apre"><div><div class="int"><div><p>Materiale elettrico, motori, pompe, utensili e ricambi, al banco o consegnati.</p><p>Trattiamo tra gli altri Caprari, Calpeda, Lowara, DAB, ABB, Dewalt e Hitachi.</p></div><img src="img/negozio.webp" width="596" height="395" alt="Il punto vendita" loading="lazy"><img src="img/cavi.webp" width="596" height="445" alt="Bobine di cavo in magazzino" loading="lazy"></div></div></div></div><div class="reparto"><button type="button" aria-expanded="false">Impianti elettrici</button><div class="apre"><div><div class="int"><div><p>Bassa e media tensione, cabine di trasformazione, quadri, fotovoltaico e videosorveglianza.</p><p>Progettiamo e cabliamo i quadri nel nostro reparto.</p></div><img src="img/quadro.webp" width="597" height="445" alt="Quadro elettrico cablato" loading="lazy"><img src="img/solare.webp" width="597" height="445" alt="Impianto fotovoltaico su un capannone" loading="lazy"></div></div></div></div><div class="reparto"><button type="button" aria-expanded="false">Automazione</button><div class="apre"><div><div class="int"><div><p>Software per PLC, supervisione e macchine a controllo numerico.</p><p>Lavoriamo con Siemens, ABB, Allen Bradley, GE Fanuc e Crouzet, su macchine nuove o da rimodernare.</p></div><img src="img/vetro.webp" width="596" height="445" alt="Macchina per il vetro" loading="lazy"><img src="img/stampi.webp" width="596" height="395" alt="Linea di colata per stampi" loading="lazy"></div></div></div></div><div class="reparto"><button type="button" aria-expanded="false">Pneumatica e oleodinamica</button><div class="apre"><div><div class="int"><div><p>Centraline, cilindri, valvole e tubi flessibili raccordati su misura.</p><p>La centralina delle valvole in Etiopia è nata in questo reparto.</p></div><img src="img/tubi.webp" width="596" height="395" alt="Reparto tubi oleodinamici" loading="lazy"><img src="img/centrale.webp" width="597" height="445" alt="Centralina oleodinamica costruita da Simec" loading="lazy"></div></div></div></div><div class="reparto"><button type="button" aria-expanded="false">Riparazioni</button><div class="apre"><div><div class="int"><div><p>Riavvolgiamo motori elettrici e ripariamo pompe, utensili e macchine.</p><p>Se la produzione è ferma chiamate l’officina: <a href="tel:+390577905042">0577 905042</a>.</p></div><img src="img/motore.webp" width="596" height="445" alt="Riparazione di un motore in officina" loading="lazy"><img src="img/aeg.webp" width="596" height="445" alt="Grande motore elettrico rimesso a nuovo" loading="lazy"></div></div></div></div></section>
+<section class="mag pad" id="magazzino" style="border-top:9px solid #17120E"><div class="wrap g"><p class="venti num">20.000</p><p class="p">Articoli codificati in magazzino. Motori elettrici fino a 75 kW pronti da ritirare e 250 m² di esposizione, a cento metri dall’uscita Colle Sud della Firenze-Siena.</p>
+<figure><img src="img/magazzino.webp" width="597" height="395" alt="Gli scaffali del magazzino Simec" loading="lazy"></figure><figure><img src="img/aerea.webp" width="596" height="395" alt="La sede Simec vista dall’alto" loading="lazy"></figure>
+<ul><li>Caprari</li><li>Calpeda</li><li>Lowara</li><li>DAB</li><li>ABB</li><li>Dewalt</li><li>Hitachi</li></ul></div></section>
+<section class="pad" id="lavori"><div class="wrap"><h2 data-split>Lavori che si incontrano in Toscana</h2>
+<div class="lavori"><article><div class="vid" data-video><video muted loop playsinline preload="none" poster="video/macchina.jpg" width="1280" height="720"><source src="video/macchina.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div><h3>6.000 capsule l’ora</h3><p>Automazione di una capsulatrice per bottiglie.</p></article>
+<article><div class="im"><img src="img/fontebranda.webp" width="597" height="394" alt="Le scale mobili di Fontebranda a Siena" loading="lazy"></div><h3>Scale mobili di Fontebranda</h3><p>Siena, 2005. Impianto elettrico, telecamere e luci a LED lungo sei rampe.</p></article>
+<article><div class="im"><img src="img/colata.webp" width="257" height="395" alt="Colata di ghisa in fonderia" loading="lazy"></div><h3>Fonderie Valdelsane</h3><p>Linea di colata per la ghisa degli stampi da vetro.</p></article>
+<article><div class="im"><img src="img/vetro.webp" width="596" height="445" alt="Macchina per la satinatura del vetro" loading="lazy"></div><h3>5.600 bottiglie l’ora</h3><p>Automazione della satinatura del vetro.</p></article>
+<article><div class="vid" data-video><video muted loop playsinline preload="none" poster="video/impianto.jpg" width="1280" height="720"><source src="video/impianto.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div><h3>Industria e servizi</h3><p>Impianti e manutenzione per aziende chimiche, alimentari e dell’acqua.</p></article></div>
+<div class="clienti"><h3>Hanno lavorato con noi</h3><p>ASA, Acquedotto del Fiora, Altair Chemical, Amadori, Ferroli, Fonderie Valdelsane, GSK, JSW Steel, Knauf, Locatelli Saline di Volterra, RCR, Revet, Sammontana, SEA, Siena Ambiente, Siram, Trigano.</p></div></div></section>
+<div class="striscia" aria-hidden="true"></div>
+<section class="ieri pad"><div class="wrap"><h2 data-split>Prima di Simec c’erano Masti e Raspollini</h2><div class="g"><figure><img src="img/1970.webp" width="597" height="395" alt="Foto di gruppo davanti a un quadro elettrico, anni Settanta" loading="lazy"><p class="num">1981</p><p>Dall’officina Masti & Raspollini nasce Simec, Società Impianti Elettromeccanica Colle Val d’Elsa.</p></figure><figure><img src="img/sede.webp" width="597" height="395" alt="La sede Simec al tramonto" loading="lazy"><p class="num">2000</p><p>Ci trasferiamo a Belvedere, in 1.800 m² tra uffici, officine, magazzino e negozio.</p></figure></div></div></section>
+<section class="pad" id="contatti"><div class="wrap two"><div><h2 data-split>Parlate con il reparto giusto</h2><address>Simec Srl<br>Località Sant’Antonio-Belvedere, ingresso 2<br>53034 Colle di Val d’Elsa (SI)<br><a href="tel:+390577905042">0577 905042</a> e <a href="tel:+390577905047">0577 905047</a><br><a href="mailto:info@simec-srl.it">info@simec-srl.it</a><br><a href="https://www.google.com/maps/search/?api=1&query=Simec+Belvedere+Colle+di+Val+d%27Elsa" target="_blank" rel="noopener">Come arrivare</a></address><dl class="uffici"><div><dt>Ufficio tecnico</dt><dd><a href="mailto:alessandro.masti@simec-srl.it">alessandro.masti@simec-srl.it</a></dd></div><div><dt>Quadri elettrici</dt><dd><a href="mailto:quadri@simec-srl.it">quadri@simec-srl.it</a></dd></div><div><dt>Oleodinamica</dt><dd><a href="mailto:oleodinamica@simec-srl.it">oleodinamica@simec-srl.it</a></dd></div><div><dt>Officina</dt><dd><a href="mailto:officina@simec-srl.it">officina@simec-srl.it</a></dd></div><div><dt>Magazzino</dt><dd><a href="mailto:magazzino@simec-srl.it">magazzino@simec-srl.it</a></dd></div><div><dt>Acquisti</dt><dd><a href="mailto:acquisti@simec-srl.it">acquisti@simec-srl.it</a></dd></div></dl></div>
+<form data-mail="info@simec-srl.it" data-subject="Richiesta dal sito"><div class="field"><label for="nome">Nome e azienda</label><input id="nome" name="nome" type="text" required aria-describedby="nome-e" autocomplete='name'><span class="err" id="nome-e"></span></div><div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required aria-describedby="email-e" autocomplete='email'><span class="err" id="email-e"></span></div><div class="field"><label for="telefono">Telefono (facoltativo)</label><input id="telefono" name="telefono" type="tel" aria-describedby="telefono-e" autocomplete='tel'><span class="err" id="telefono-e"></span></div><div class="field"><label for="messaggio">Di che cosa avete bisogno</label><textarea id="messaggio" name="messaggio" rows="5" required aria-describedby="messaggio-e" ></textarea><span class="err" id="messaggio-e"></span></div><button class="btn">Invia la richiesta</button><p role="status"></p></form></div></section>
+</main>
+<footer><div class="wrap"><span>Simec Srl, P. IVA 00523800522</span><span>amministrazione@simec-srl.it</span></div></footer>
+</body></html>
