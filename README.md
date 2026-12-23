@@ -28,6 +28,13 @@ Un sito per azienda, ognuno nella sua cartella. Pronto per GitHub Pages: carica 
 
 `shared/` contiene video (Mixkit, solo clip con "Mixkit Stock Video Free License", valida per uso commerciale: la "Restricted License" è solo per uso personale, quindi va controllata la pagina di ogni clip) e foto stock (Unsplash) usati da più siti. Le foto in `<cartella>/img/` vengono dai siti attuali delle aziende.
 
+## GVM, Lucas Moulding, Officine Italiana Compositi, Pettini e Simec
+Home page per aziende tra 1 e 10 milioni di fatturato: `gvm/`, `lucas-moulding/`, `italiana-compositi/`, `pettini/`, `simec/`. Un generatore per sito in `_generatore/grandi/`, il movimento di ogni pagina in `<cartella>/sito.js`. `shared/js/tre.js` contiene gli attrezzi WebGL comuni.
+
+- Foto, testi e dati vengono dai siti attuali. Per Lucas Moulding le sezioni dei nove profili sono ricalcate dai disegni del loro catalogo e le finiture dalle foto dei campioni.
+- Video Mixkit con licenza gratuita a uso commerciale: GVM 4069, 1280, 2186, 2716, 570; Lucas 5197, 772, 39690, 776, 39696; Compositi 39917, 65, 2230; Pettini 39690, 3463, 1960, 2252; Simec 43603, 2250, 4319.
+- Da confermare con le aziende: i listini PDF di GVM (sono del 2010-2014), il minimo d'ordine e le finiture di Lucas Moulding, i partner di Officine Italiana Compositi, gli abbinamenti lavorazione/filtro di Pettini, i dati delle opere di Simec. Il filmato della diga in apertura di Simec è illustrativo e lo dice in pagina.
+
 ## Prima di mandarli online davvero
 - Ogni pagina ha `noindex`: Google non la indicizza finché è una proposta. Toglilo quando il cliente firma e il sito va sul suo dominio.
 - Il modulo contatti apre l'email del visitatore (mailto). Se vuoi che invii davvero, collega Formspree o simili.
