@@ -21,7 +21,7 @@ SITE=dict(
               dict(tag='Condizionamento',h3='Multisplit, canalizzato, a incasso',p='Anche ad acqua, per case, negozi e uffici.',img=I+'03.jpg'),
               dict(tag='Acqua e gas',h3='Idrico-sanitari, gas, gronde',p='Impianti e tubazioni gas, canali di gronda, addolcitori e filtri.',img=S+'yellow-gas-pipe.jpg'),
               dict(tag='Sicurezza',h3='Impianti antincendio',p='Progettazione e manutenzione di impianti antincendio.',img=I+'08.jpg')]),
-  dict(type='band', id='risparmio', eyebrow='Risparmio energetico', h2='Meno acqua, meno gas, più comfort.', video=V+'solar-panel-surface-32520.mp4', poster=I+'10.jpg',
+  dict(type='band', id='risparmio', eyebrow='Risparmio energetico', h2='Meno acqua, meno gas, più comfort.', video=V+'tap-water-sink.mp4', poster=I+'10.jpg',
        p='Con apparecchi specifici analizziamo e dimensioniamo impianti per il risparmio energetico, anche nel solare, e applichiamo la domotica dove serve.',
        cards=[('Solare','Pannelli per acqua calda e riscaldamento.'),('Pompe di calore','Per riscaldamento e acqua calda sanitaria.'),('Pellet e legna','Stufe, caldaie e camini.')]),
   dict(type='split', eyebrow='Recupero acque piovane', h2="L'acqua piovana, riusata.", img=S+'lawn-sprinklers.jpg', alt='Irrigatori in un prato',
@@ -32,7 +32,7 @@ SITE=dict(
   dict(type='gallery', eyebrow='Impianti', h2='Il nostro lavoro.',
        items=[(I+'12.jpg','Solare termico su tetto in coppi'),(I+'11.jpg','Caldaia a pellet con accumulo'),(I+'09.jpg','Centrale termica'),(I+'01.jpg','Valvole termostatiche'),(I+'07.jpg','Pellet e legna'),(I+'02.jpg','Progettazione con fotovoltaico')]),
   dict(type='contact', h2='Passa in sede o chiamaci.', p='Per ogni esigenza telefona, scrivi una email o usa il modulo: ti rispondiamo noi.',
-       video=V+'sun-over-tuscan-vineyards.mp4', poster=S+'siena-rooftops.jpg',
+       video=V+'hills-sunrise-3128.mp4', poster=S+'hills-sunrise-3128.jpg',
        info=[('Sede','Via Algero Rosi 16/22, 53100 Siena'),('Telefono','<a href="tel:+390577288212">0577 288212</a>'),('Email','<a href="mailto:info@menutermoidraulica.it">info@menutermoidraulica.it</a>')],
        options=['Riscaldamento','Condizionamento','Idrico-sanitario o gas','Antincendio','Solare o pompa di calore','Pellet','Assistenza Fujitsu o Remeha','Altro'], placeholder='Ufficio in centro, climatizzatore da sostituire…', submit='Invia la richiesta'),
  ])

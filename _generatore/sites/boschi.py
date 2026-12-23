@@ -23,7 +23,7 @@ SITE=dict(
               dict(tag='Idrosanitari',h3='Bagni e rubinetterie',p='Rifacimento bagni con le tubazioni, sostituzione di cassette di scarico e piccole riparazioni.',img=I+'10.jpg'),
               dict(tag='Climatizzazione',h3='Climatizzatori e pompe di calore',p='Installazione e riparazione di condizionatori, raffrescamento a pavimento con deumidificazione.',img=I+'07.jpg'),
               dict(tag='Impianti idrici',h3='Acqua calda e fredda',p='Contatori, controllo della pressione, produzione di acqua calda sanitaria, per casa e industria.',img=S+'kitchen-faucet.jpg')]),
-  dict(type='band', id='pronto', eyebrow='Servizio di pronto intervento', h2='Una perdita? Arriviamo noi.', video=V+'plumber-checking-installations.mp4', poster=S+'plumber-under-sink-1.jpg',
+  dict(type='band', id='pronto', eyebrow='Servizio di pronto intervento', h2='Una perdita? Arriviamo noi.', video=V+'dripping-tap-1523.mp4', poster=S+'dripping-tap-1523.jpg',
        p='Per guasti e perdite chiama il cellulare: interveniamo rapidamente a Poggibonsi e dintorni.'),
   dict(type='gallery', id='prodotti', eyebrow='In esposizione', h2='Prodotti che installiamo.',
        items=[(I+'11.jpg','Stufa a pellet'),(I+'12.jpg','Stufa a pellet per la zona giorno'),(I+'06.jpg','Lavabo da appoggio e vasca con piedini'),(I+'09.jpg','Lavabo in acciaio'),(I+'13.jpg','Miscelatore monocomando'),(I+'08.jpg','Rubinetterie')]),

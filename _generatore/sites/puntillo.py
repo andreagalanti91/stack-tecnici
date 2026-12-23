@@ -22,7 +22,7 @@ SITE=dict(
   dict(type='split', id='manutenzione', eyebrow='Manutenzione', h2='Impianti controllati, niente sorprese.', img=S+'pipe-wrenches.jpg', alt='Chiavi da idraulico',
        lead='Seguiamo gli impianti dei nostri clienti anche dopo l’installazione, con controlli e interventi programmati.',
        checks=['Controlli periodici degli impianti termici','Riparazione di perdite e guasti','Sostituzione di componenti usurati']),
-  dict(type='band', eyebrow='Al lavoro', h2='Dalla Valdelsa, per la Valdelsa.', video=V+'tuscany-vineyards-landscape.mp4', poster=S+'tuscan-farmhouse.jpg',
+  dict(type='band', eyebrow='Al lavoro', h2='Dalla Valdelsa, per la Valdelsa.', video=V+'hills-sunrise-3128.mp4', poster=S+'hills-sunrise-3128.jpg',
        p="Lavoriamo a Colle di Val d'Elsa e nei comuni vicini, per privati e aziende."),
   dict(type='reviews', id='recensioni', eyebrow='Su Google', score='4,4', p='Media di 13 recensioni su Google Maps.'),
   dict(type='contact', h2='Vieni a trovarci a San Marziale.', p='Chiamaci per un sopralluogo o un preventivo.', poster=S+'tuscan-farmhouse.jpg',
