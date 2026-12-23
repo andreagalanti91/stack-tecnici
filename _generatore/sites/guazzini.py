@@ -12,9 +12,9 @@ SITE=dict(
  sections=[
   dict(type='hero_split', eyebrow='Psicologa e psicoterapeuta · Poggibonsi', h1='Uno spazio per <em>ascoltarti</em>.',
        sub='A volte da soli non basta. In studio trovi un luogo riservato dove dare un nome a ciò che senti e ritrovare le tue risorse.',
-       ctas=[('Prenota un colloquio','#contatti'),('Come posso aiutarti','#ambiti')], poster=S+'armchair-plant.jpg', alt='Poltrona e pianta in una stanza luminosa'),
+       ctas=[('Prenota un colloquio','#contatti'),('Come posso aiutarti','#ambiti')], poster=S+'forest-path.jpg', alt='Sentiero nel bosco illuminato dal sole'),
   dict(type='statement', id='approccio', eyebrow='Il mio approccio', h2='Conoscere, possedere, trasformare sé stessi. <span>È il percorso della Psicosintesi.</span>',
-       img=S+'forest-path.jpg', alt='Sentiero nel bosco illuminato dal sole',
+       img=S+'armchair-window.jpg', alt='Poltrona in pelle accanto a una finestra',
        paras=['<strong>Credo che comprendere a fondo le proprie emozioni sia essenziale per stare bene.</strong>',
               'Lavoro sull\'integrazione tra corpo e mente e utilizzo tecniche dedicate all\'elaborazione del trauma e alla crescita personale.',
               'Ogni percorso è diverso: si costruisce insieme, con i tempi di ciascuno.'],
