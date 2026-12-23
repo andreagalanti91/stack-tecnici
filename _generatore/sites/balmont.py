@@ -1,6 +1,6 @@
 V='../shared/video/'; S='../shared/stock/'; I='img/'
 SITE=dict(
- slug='balmont', schema='LocalBusiness', area='Italia', name='Balmont', legal_name='Balmont', title='Balmont · Stampi e stampaggio materie plastiche a Poggibonsi',
+ slug='balmont', schema_type='LocalBusiness', area='Italia', name='Balmont', legal_name='Balmont', title='Balmont · Stampi e stampaggio materie plastiche a Poggibonsi',
  description='Balmont, Poggibonsi (Siena): dal 1968 progettazione, prototipi in 3D, costruzione stampi e stampaggio a iniezione di materie plastiche, anche conto terzi.',
  phone='0577 938257', email='info@balmont.it', street='Via Lombardia 14/B', city='Poggibonsi', cap='53036', address='Via Lombardia 14/B, 53036 Poggibonsi (SI)', piva='00707010526',
  logo=I+'logo.png', wordmark=('Balmont',''), tagline='Stampi e stampaggio materie plastiche',

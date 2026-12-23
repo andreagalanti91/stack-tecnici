@@ -1,6 +1,6 @@
 V='../shared/video/'; S='../shared/stock/'; I='img/'
 SITE=dict(
- slug='omv-stampi', schema='LocalBusiness', area='Italia ed Europa', name='O.M.V.', legal_name='O.M.V. S.n.c.', title="O.M.V. · Stampi per l'industria del vetro a Colle di Val d'Elsa",
+ slug='omv-stampi', schema_type='LocalBusiness', area='Italia ed Europa', name='O.M.V.', legal_name='O.M.V. S.n.c.', title="O.M.V. · Stampi per l'industria del vetro a Colle di Val d'Elsa",
  description="O.M.V., Colle di Val d'Elsa (Siena): progettazione, costruzione e ricondizionamento di stampi per vetro cavo, imbottigliamento, vetro tecnico e artistico. Dal 1953.",
  phone='0577 930158', email='info@omvmoulds.com', street='Loc. Belvedere, ingresso 2', city="Colle di Val d'Elsa", cap='53034', address="Loc. Belvedere, ingresso 2, 53034 Colle di Val d'Elsa (SI)", piva='00046350526',
  wordmark=('O.M.V.',' stampi'), tagline="Stampi per l'industria del vetro",

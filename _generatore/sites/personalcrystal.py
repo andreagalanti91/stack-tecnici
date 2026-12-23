@@ -1,6 +1,6 @@
 V='../shared/video/'; S='../shared/stock/'; I='img/'
 SITE=dict(
- slug='personal-crystal', schema='LocalBusiness', area='Italia ed estero', name='Engagé · Personal Crystal', legal_name='Engagé S.r.l.', title="Engagé Personal Crystal · Etichette artistiche e calici incisi",
+ slug='personal-crystal', schema_type='LocalBusiness', area='Italia ed estero', name='Engagé · Personal Crystal', legal_name='Engagé S.r.l.', title="Engagé Personal Crystal · Etichette artistiche e calici incisi",
  description="Engagé, Colle di Val d'Elsa: etichette artistiche scolpite e dipinte sulla bottiglia, calici e decanter personalizzati con incisione laser e a sabbia per cantine, enoteche e ristoranti.",
  phone='0577 909065', email='info@personalcrystal.it', street='Strada Comunale San Marziale 22A', city="Colle di Val d'Elsa", cap='53034', address="Strada Comunale San Marziale 22A, 53034 Colle di Val d'Elsa (SI)", piva='01080330523',
  wordmark=('Engagé',''), tagline='Personal Crystal',

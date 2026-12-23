@@ -1,6 +1,6 @@
 V='../shared/video/'; S='../shared/stock/'; I='img/'
 SITE=dict(
- slug='forme-sul-cristallo', schema='LocalBusiness', area='Italia ed estero', name='Forme sul Cristallo', legal_name='Moleria Franco Cucini di Riccardo Cucini', title="Forme sul Cristallo · Moleria Franco Cucini, Colle di Val d'Elsa",
+ slug='forme-sul-cristallo', schema_type='LocalBusiness', area='Italia ed estero', name='Forme sul Cristallo', legal_name='Moleria Franco Cucini di Riccardo Cucini', title="Forme sul Cristallo · Moleria Franco Cucini, Colle di Val d'Elsa",
  description="Moleria Franco Cucini, Colle di Val d'Elsa: cristallo e vetro incisi e molati a mano. Vasi, calici, servizi, pezzi unici personalizzati, restauro e riparazione.",
  phone='0577 931890', email='info@formesulcristallo.it', street='Zona ind. Belvedere, ingr. 5 n. 36 int. 8', city="Colle di Val d'Elsa", cap='53034', address="Zona ind. Belvedere, ingr. 5 n. 36 int. 8, 53034 Colle di Val d'Elsa (SI)", piva='01374090528',
  wordmark=('Forme',' sul Cristallo'), tagline='Moleria Franco Cucini',

@@ -1,6 +1,6 @@
 V='../shared/video/'; S='../shared/stock/'; I='img/'
 SITE=dict(
- slug='me-ve', schema='LocalBusiness', area='Italia ed Europa', name='Me.Ve. Meccanica Vetraria', legal_name='Me.Ve. Meccanica Vetraria', title='Me.Ve. Meccanica Vetraria · Stampi per vetro e cristalli per arte funeraria',
+ slug='me-ve', schema_type='LocalBusiness', area='Italia ed Europa', name='Me.Ve. Meccanica Vetraria', legal_name='Me.Ve. Meccanica Vetraria', title='Me.Ve. Meccanica Vetraria · Stampi per vetro e cristalli per arte funeraria',
  description="Me.Ve., Colle di Val d'Elsa: dal 1972 stampi per vetrerie e cristallerie, lavorazioni meccaniche e cristalli per lampade votive, portafoto e arte funeraria.",
  phone='0577 920197', email='info@me-ve.com', street='Via Gramsci 101B', city="Colle di Val d'Elsa", cap='53034', address="Via Gramsci 101B, 53034 Colle di Val d'Elsa (SI)", piva='00096780523',
  wordmark=('ME.VE.',' meccanica vetraria'), tagline="Colle di Val d'Elsa, dal 1972",

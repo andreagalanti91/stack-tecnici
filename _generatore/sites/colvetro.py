@@ -1,6 +1,6 @@
 V='../shared/video/'; S='../shared/stock/'; I='img/'
 SITE=dict(
- slug='colvetro', schema='LocalBusiness', area='Italia ed Europa', name='Colvetro', legal_name='Colvetro S.r.l.', title="Colvetro · Decorazione del vetro a Colle di Val d'Elsa",
+ slug='colvetro', schema_type='LocalBusiness', area='Italia ed Europa', name='Colvetro', legal_name='Colvetro S.r.l.', title="Colvetro · Decorazione del vetro a Colle di Val d'Elsa",
  description="Colvetro, Colle di Val d'Elsa: serigrafia, sabbiatura, satinatura, incisione, tampografia e decorazione su vetro, con laboratorio grafico interno.",
  phone='0577 1793074', email='info@colvetro.com', street='Z.I. Belvedere, ingresso 5', city="Colle di Val d'Elsa", cap='53034', address="Z.I. Belvedere, ingresso 5, 53034 Colle di Val d'Elsa (SI)", piva='01214730523',
  wordmark=('col','vetro'), tagline="L'arte di colorare il vetro",

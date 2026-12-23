@@ -1,6 +1,6 @@
 V='../shared/video/'; S='../shared/stock/'; I='img/'
 SITE=dict(
- slug='mezzetti', schema='Store', area='Italia', name='Cristallerie Mezzetti', legal_name='Cristallerie Mezzetti', title="Cristallerie Mezzetti · Calici e cristalleria a Colle di Val d'Elsa",
+ slug='mezzetti', schema_type='Store', area='Italia', name='Cristallerie Mezzetti', legal_name='Cristallerie Mezzetti', title="Cristallerie Mezzetti · Calici e cristalleria a Colle di Val d'Elsa",
  description="Cristallerie Mezzetti, Colle di Val d'Elsa: dal 1981 calici, bicchieri e decanter dei migliori marchi e a marchio Mezzetti, per casa, ristoranti e bar. Personalizzazioni con logo.",
  phone='0577 920395', email='cristalleriemezzetti@gmail.com', whatsapp='393338399699', street="Loc. Pian dell'Olmino 82", city="Colle di Val d'Elsa", cap='53034', address="Loc. Pian dell'Olmino 82, 53034 Colle di Val d'Elsa (SI)", piva='01444170524',
  wordmark=('Mezzetti',' cristallerie'), tagline="Dal 1981 a Colle di Val d'Elsa",

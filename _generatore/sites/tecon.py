@@ -1,6 +1,6 @@
 V='../shared/video/'; S='../shared/stock/'; I='img/'
 SITE=dict(
- slug='tecon', schema='LocalBusiness', area='Italia ed estero', name='Tecon', legal_name='Tecon S.r.l.', title='Tecon · Lame per scarnitrici made in Italy',
+ slug='tecon', schema_type='LocalBusiness', area='Italia ed estero', name='Tecon', legal_name='Tecon S.r.l.', title='Tecon · Lame per scarnitrici made in Italy',
  description="Tecon, Colle di Val d'Elsa: dal 1998 lame per scarnitrici e spaccapelle, mole, rulli, piedini e scarnitrici per calzatura, pelletteria e arredamento.",
  phone='0577 978036', email='tecon@tecon.it', street='Via di Scarna 20, Z.I. Belvedere, ingresso 5', city="Colle di Val d'Elsa", cap='53034', address="Via di Scarna 20, Z.I. Belvedere ingr. 5, 53034 Colle di Val d'Elsa (SI)", piva='00954060521',
  wordmark=('TECON',' lame'), tagline='Le originali lame italiane',

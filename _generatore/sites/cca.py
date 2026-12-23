@@ -1,6 +1,6 @@
 V='../shared/video/'; S='../shared/stock/'; I='img/'
 SITE=dict(
- slug='cca-aiazzi', schema='LocalBusiness', area='Italia ed Europa', name='Aiazzi · C.C.A. Cristalleria Ceramica Artigiana', legal_name='C.C.A. di Aiazzi M. & F. S.n.c.', title="Aiazzi · Cristalleria Ceramica Artigiana a Colle di Val d'Elsa",
+ slug='cca-aiazzi', schema_type='LocalBusiness', area='Italia ed Europa', name='Aiazzi · C.C.A. Cristalleria Ceramica Artigiana', legal_name='C.C.A. di Aiazzi M. & F. S.n.c.', title="Aiazzi · Cristalleria Ceramica Artigiana a Colle di Val d'Elsa",
  description="C.C.A. Cristalleria Ceramica Artigiana di Marta e Francesco Aiazzi, Colle di Val d'Elsa: vetro soffiato, ceramica e terracotta fatti a mano dal 1991, anche su misura.",
  phone='0577 574949', email='info@aiazzifrancesco.it', street='Loc. Belvedere, ingr. 5 n. 48/1', city="Colle di Val d'Elsa", cap='53034', address="Loc. Belvedere, ingr. 5 n. 48/1, 53034 Colle di Val d'Elsa (SI)", piva='00788470524',
  wordmark=('Aiazzi',''), tagline='Cristalleria Ceramica Artigiana',
