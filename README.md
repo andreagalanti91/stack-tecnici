@@ -113,12 +113,13 @@ Siti istituzionali completi, con una cartella per pagina: `2b-ortofrutta/` (9 pa
 - Foto e dati vengono dai siti attuali (www.2bsrl.org, 2bsrl.com, www.cavtrasporti.it), con i testi riscritti. Le foto dei prodotti 2B sono immagini d'archivio già presenti sul loro sito: prima della consegna l'azienda deve confermare di averne la licenza.
 - Video da Pexels, licenza gratuita anche a uso commerciale. Non mostrano le due aziende. 2B: 10179855, 8675102, 8633311, 36730014, 28511337, 7655575, 4252301. C.A.V.: 12785235, 6685042, 35881634, 7614403, 7205517, 7183495.
 - Mappa d'Italia: forme delle regioni da @svg-maps/italy, licenza CC BY 4.0, citata nella pagina privacy.
-- I moduli preparano un'email nel programma di posta del visitatore: non inviano e non salvano niente.
+- I moduli preparano un'email nel programma di posta del visitatore e offrono il testo da copiare: non inviano niente. Nella richiesta di 2B prodotti e quantità restano nel browser di chi scrive.
+- `BASE_WEB` in `pezzi_2b_cav.py` è l'indirizzo dell'immagine che appare quando si condivide un link: va cambiato quando il sito passa sul dominio del cliente.
 - Da confermare con 2B: alcuni mesi del catalogo (verza a maggio, carducci a giugno e luglio), gli orari, le certificazioni (il sito attuale dice "prodotti certificati" senza indicarne nessuna).
 - Da confermare con C.A.V.: 60 mezzi e 50 associati sono i numeri del loro sito, La Nazione nel 2022 parlava di 40 mezzi pesanti e 55 persone. La foto del bilico è piccola e va rifatta. I nomi e i cellulari degli autotrasportatori di zona, pubblici sul sito attuale, qui non sono riportati.
 
 ## Interglass e CoMETA
-Siti istituzionali completi, con una cartella per pagina: `interglass/` (61 pagine) e `cometa/` (92 pagine). I generatori sono `interglass.py` e `cometa.py` in `_generatore/istituzionali/`, con i dati in `interglass_dati.py` e `cometa_dati.py` e i pezzi comuni in `base.py`. Per rigenerare: `python3 _generatore/istituzionali/interglass.py` e `python3 _generatore/istituzionali/cometa.py`. Menu, video e moduli stanno in `shared/js/istituzionale.js`, le funzioni proprie in `<cartella>/sito.js`.
+Siti istituzionali completi, con una cartella per pagina: `interglass/` (61 pagine) e `cometa/` (92 pagine). I generatori sono `interglass.py` e `cometa.py` in `_generatore/istituzionali/`, con i dati in `interglass_dati.py` e `cometa_dati.py` e i pezzi comuni in `pezzi_interglass_cometa.py`. Per rigenerare: `python3 _generatore/istituzionali/interglass.py` e `python3 _generatore/istituzionali/cometa.py`. Menu, video e moduli stanno in `shared/js/istituzionale.js`, le funzioni proprie in `<cartella>/sito.js`.
 
 - Interglass: catalogo con filtri e confronto in scala, 35 schede modello, configuratore del fiasco impagliato, lista campioni, calcolo del peso del vetro. Foto, misure e pesi vengono da itglass.it. Le foto del catalogo sono piccole: servono gli originali.
 - CoMETA: 35 schede prodotto con pianta in scala disegnata sulle misure pubblicate, colori con foto reali, confronto tra modelli, scelta guidata, ricerca interna (`cometa/indice.json`, rigenerato con il sito), guida alle classi di sicurezza, 7 realizzazioni. Foto e dati vengono da cometaspa.com. Le foto di Riad non sono state usate perché mostrano la sede di un ministero.
@@ -126,3 +127,6 @@ Siti istituzionali completi, con una cartella per pagina: `interglass/` (61 pagi
 - I moduli preparano un'email nel programma di posta del visitatore: non inviano e non salvano niente.
 - Da confermare con Interglass: il secondo numero 0577 979497 (non usato), l'altezza della Marasca da 75 cl (sul sito attuale c'è "2768mm"), l'altezza della birra Vicky, le altezze dei 50 cl Futura e Iris, colori della paglia e tipi di corda del configuratore.
 - Da confermare con CoMETA: il numero dell'assistenza (il sito attuale riporta sia 055 8070332 sia 895 898 9550, qui c'è il primo), la portata del CoS112 (due valori diversi, non riportata), le posizioni aperte, le informative privacy e 231 ufficiali. La decisione può dipendere dal gruppo FAAC.
+
+## Orsi Cornici e F.L.M Tech
+Siti istituzionali completi in italiano e inglese: `orsi-cornici/` (11 pagine per lingua) e `flm-tech/` (20 pagine per lingua). I generatori sono `orsi.py` e `flm.py` in `_generatore/istituzionali/`. Comandi, fonti, codici di foto e video e dati da confermare con le aziende sono in `_generatore/istituzionali/orsi-flm.md`.

@@ -76,7 +76,7 @@ h3{font-size:clamp(21px,1.7vw,26px);font-weight:600}
 .tre .vid{aspect-ratio:4/3;border-radius:6px}
 .date{display:grid}
 .date li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:12px clamp(24px,5vw,96px);padding-block:clamp(26px,3vw,46px);border-top:1px solid var(--bordo)}
-.date h3{font-size:clamp(28px,3.2vw,48px);color:var(--rosso)}.date p{max-width:62ch}
+.voce{font-size:clamp(21px,1.7vw,26px)}.date h3{font-size:clamp(28px,3.2vw,48px);color:var(--rosso)}.date p{max-width:62ch}
 .fasi{counter-reset:f;display:grid}
 .fasi li{counter-increment:f;display:grid;grid-template-columns:64px minmax(0,4fr) minmax(0,7fr);gap:8px 28px;padding-block:26px;border-top:1px solid var(--bordo);align-items:baseline}
 .fasi li::before{content:counter(f);font:600 30px/1 var(--titoli);color:var(--rosso)}.fasi p{max-width:60ch}
@@ -98,7 +98,9 @@ fieldset{border:0;padding:0}legend{font-weight:600;margin-bottom:8px}.spunte{dis
 footer{background:var(--ink);color:#fff;padding-block:clamp(48px,6vw,88px) 32px}
 footer .w{display:grid;grid-template-columns:2fr 1fr 1.3fr;gap:40px}footer img{width:84px;height:84px}footer a{text-decoration:none}footer a:hover{text-decoration:underline}
 footer .colonna{align-content:start}footer nav a{display:block;padding:7px 0}footer .fine{grid-column:1/-1;border-top:1px solid #3c5742;padding-top:22px;font-size:16px;color:#c6d5c4;display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+@media (max-width:400px){.nav .logo span span{display:none}}
 @media (max-width:900px){.apre .w{padding-bottom:84px}body{font-size:17px}.due,.tre,footer .w{grid-template-columns:minmax(0,1fr)}.due.gira>:first-child{order:0}.banco{grid-template-columns:repeat(2,minmax(0,1fr))}
+footer .w{grid-template-columns:1fr 1fr}footer .colonna{grid-column:1/-1}
 .quote{flex-direction:column}.quote li{min-height:0;gap:8px;border-radius:0!important}.quote li:nth-child(1){padding-block:46px}.quote li:nth-child(2){padding-block:30px}.quote li:nth-child(3){padding-block:18px}
 .date li{grid-template-columns:minmax(0,1fr)}.fasi li{grid-template-columns:44px minmax(0,1fr)}.fasi p{grid-column:2}.conf{grid-template-columns:minmax(0,1fr)}.conf li{border-radius:0!important;grid-template-columns:76px 1fr;gap:4px 18px}.conf svg{grid-row:1/3;align-self:center}.conf h3{align-self:end}.conf p{grid-column:2}
 .largo{height:62vh}.filtri{top:79px}.apre{min-height:82svh}.prod h3{font-size:18px}.barra{flex-wrap:wrap}}
@@ -125,7 +127,7 @@ def anno(mesi):
 def scheda(p, agg=False, nascosta=False):
     nome, foto, tipo, mesi = p
     tasto = f'<button class="agg" type="button" data-agg="{h(nome)}" aria-pressed="false" hidden>Aggiungi</button>' if agg else ''
-    return f'<li class="prod" data-mesi="{" ".join(map(str, mesi))}" data-tipo="{tipo}"{" hidden" if nascosta else ""}>{S.foto(f"p/{foto}.jpg", nome, sizes="(max-width:900px) 50vw, 25vw")}<h3>{nome}</h3>{anno(mesi)}{tasto}</li>'
+    return f'<li class="prod" data-mesi="{" ".join(map(str, mesi))}" data-tipo="{tipo}"{" hidden" if nascosta else ""}>{S.foto(f"p/{foto}.jpg", "", sizes="(max-width:900px) 50vw, 25vw")}<h3>{nome}</h3>{anno(mesi)}{tasto}</li>'
 
 
 def mesi(scelto, tutti=False):
@@ -140,7 +142,7 @@ def chiusura(titolo, testo):
 di_stagione = [p for p in PRODOTTI if IN_HOME in p[3]]
 S.pagina('', '2B Srl, ingrosso di frutta e verdura a Poggibonsi', 'Ortofrutta all’ingrosso per grande distribuzione, catering e operatori professionali: selezione, controlli, confezionamento e consegna in tutta Italia.', f"""
 <section class="apre">{S.video('b-serra', subito=True)}<div class="w"><h1>Frutta e verdura all’ingrosso, dal campo al banco</h1><p class="grande">Selezioniamo i produttori, controlliamo ogni fornitura e confezioniamo a Poggibonsi per grande distribuzione, catering e operatori professionali.</p><div class="tasti"><a class="btn" href="@/contatti/#richiesta">Richiesta di fornitura</a><a class="btn lieve" href="@/prodotti/">Tutti i prodotti</a></div></div></section>
-<section class="sez verde" data-stagione><div class="w"><div class="capo"><h2>Di stagione a <span data-nome-mese>{MESI[IN_HOME - 1].lower()}</span></h2><p><span data-conta>{len(di_stagione)}</span> prodotti disponibili su {len(PRODOTTI)}. <a href="@/prodotti/#anno">Calendario dell’anno</a></p></div>
+<section class="sez verde" data-stagione><div class="w"><div class="capo"><h2>Di stagione a <span data-nome-mese>{MESI[IN_HOME - 1].lower()}</span></h2><p><span data-conta>{len(di_stagione)}</span> prodotti disponibili su {len(PRODOTTI)}. <a data-vai href="@/prodotti/">Vedeteli tutti</a></p></div>
 {mesi(IN_HOME)}<ul class="banco" style="margin-top:24px">{''.join(scheda(p, nascosta=p not in di_stagione[:8]) for p in PRODOTTI)}</ul></div></section>
 <section class="sez"><div class="w"><div class="capo"><h2>Da dove arriva la nostra ortofrutta</h2></div><ul class="quote"><li><b>50%</b><span>associazioni di produttori</span></li><li><b>30%</b><span>aziende agricole dirette</span></li><li><b>20%</b><span>società commerciali</span></li></ul>
 <div class="due"><p class="grande">Tecnici e agronomi interni scelgono i produttori, visitano le aziende agricole e ne valutano la capacità. Ogni prodotto resta tracciabile, dal campo alla consegna.</p><div><a class="btn bordo" href="@/filiera/">Filiera e controlli</a></div></div></div></section>
@@ -153,7 +155,7 @@ S.pagina('', '2B Srl, ingrosso di frutta e verdura a Poggibonsi', 'Ortofrutta al
 S.pagina('azienda', 'Azienda e storia, 2B Srl Poggibonsi', 'Dalla F.lli Bandini Snc degli anni Cinquanta a 2B Srl: la storia di una famiglia di Poggibonsi nell’ingrosso di frutta e verdura.', f"""
 <div class="w testa"><h1>Dalla famiglia Bandini a 2B</h1><p class="grande">Lavoriamo nell’ingrosso di frutta e verdura a Poggibonsi dagli anni Cinquanta: prima come F.lli Bandini, oggi come 2B.</p></div>
 {S.foto('stabilimento.jpg', 'La sede di Poggibonsi con i camion dell’azienda', subito=True)}
-<section class="sez"><div class="w"><ol class="date">
+<section class="sez"><div class="w"><h2 class="sr">La storia</h2><ol class="date">
 <li><h3>Anni Cinquanta</h3><div class="colonna"><p>Sergio, Elio e Romano Bandini fondano a Poggibonsi la F.lli Bandini Snc e iniziano a rifornire i negozi di ortofrutta della zona.</p><p>Vogliono governare la filiera in prima persona, così affiancano alla vendita la produzione, con un’azienda agricola a Castagneto Carducci.</p></div></li>
 <li><h3>Anni Settanta e Ottanta</h3><div class="colonna"><p>Cresce la grande distribuzione. I fratelli investono nei sistemi di confezionamento e passano dal commercio a un servizio completo per l’ortofrutta.</p></div></li>
 <li><h3>1983</h3><div class="colonna"><p>La società diventa una S.p.A. Negli anni partecipa ai mercati generali di Firenze e Siena e collabora con altre aziende del settore.</p></div></li>
@@ -166,7 +168,7 @@ S.pagina('azienda', 'Azienda e storia, 2B Srl Poggibonsi', 'Dalla F.lli Bandini 
 righe = ''.join(f'<tr><th scope="row">{n}</th>' + ''.join(f'<td{" class=si" if m in ms else ""}><span class="sr">{"sì" if m in ms else "no"}</span></td>' for m in range(1, 13)) + '</tr>' for n, _, _, ms in PRODOTTI)
 S.pagina('prodotti', 'Prodotti e calendario di stagione, 2B Srl', f'{len(PRODOTTI)} prodotti ortofrutticoli con i mesi di disponibilità. Scegliete quelli che vi servono e preparate la richiesta di fornitura.', f"""
 <div class="w testa"><h1>Frutta e verdura, mese per mese</h1><p class="grande">Scegliete un mese per vedere che cosa c’è, poi aggiungete i prodotti alla richiesta.</p></div>
-<div data-catalogo><div class="filtri nostampa"><div class="w">{mesi(0, True)}<div class="riga"><div class="tipi" role="group" aria-label="Tipo"><button type="button" data-tipo="" aria-pressed="true">Tutto</button><button type="button" data-tipo="f" aria-pressed="false">Frutta</button><button type="button" data-tipo="v" aria-pressed="false">Verdura</button></div><p role="status"><span data-conta>{len(PRODOTTI)}</span> prodotti</p></div></div></div>
+<h2 class="sr">Il catalogo</h2><div data-catalogo><div class="filtri nostampa"><div class="w">{mesi(0, True)}<div class="riga"><div class="tipi" role="group" aria-label="Tipo"><button type="button" data-tipo="" aria-pressed="true">Tutto</button><button type="button" data-tipo="f" aria-pressed="false">Frutta</button><button type="button" data-tipo="v" aria-pressed="false">Verdura</button></div><p role="status"><span data-conta>{len(PRODOTTI)}</span> prodotti</p></div></div></div>
 <div class="w"><ul class="banco">{''.join(scheda(p, True) for p in PRODOTTI)}</ul></div></div>
 <section class="sez verde stampa" id="anno" style="margin-top:clamp(64px,8vw,120px)"><div class="w"><div class="capo"><h2>Il calendario dell’anno</h2><button class="btn bordo nostampa" type="button" data-stampa hidden>Stampa il calendario</button></div>
 <div class="tab" tabindex="0" role="region" aria-label="Calendario dei prodotti"><table><thead><tr><th scope="col">Prodotto</th>{''.join(f'<th scope="col"><abbr title="{m}" style="text-decoration:none">{m[:3]}</abbr></th>' for m in MESI)}</tr></thead><tbody>{righe}</tbody></table></div>
@@ -233,10 +235,10 @@ S.pagina('contatti', 'Contatti e richiesta di fornitura, 2B Srl', '2B Srl, via S
 S.pagina('privacy', 'Privacy, 2B Srl', 'Come 2B Srl tratta i dati di chi scrive dal sito.', """
 <div class="w testa"><h1>Privacy</h1></div><section class="w colonna" style="padding-bottom:clamp(64px,8vw,120px)">
 <p>Il titolare dei dati è 2B Srl, via Sangallo 140, 53036 Poggibonsi (SI), <a href="mailto:info@2bsrl.com">info@2bsrl.com</a>.</p>
-<h3>Il modulo</h3><p>Il modulo di richiesta non invia e non conserva dati nel sito: prepara un’email nel vostro programma di posta. I dati arrivano a 2B solo quando la inviate.</p>
-<h3>Che cosa resta nel vostro browser</h3><p>I prodotti aggiunti alla richiesta e la scelta di fermare le animazioni restano salvati sul vostro dispositivo. Potete cancellarli dalle impostazioni del browser.</p>
-<h3>Servizi esterni</h3><p>I caratteri delle pagine arrivano da Google Fonts. Il collegamento alla mappa apre Google Maps in una nuova scheda.</p>
-<h3>Informativa completa</h3><p>L’informativa in vigore è pubblicata sul <a href="https://www.2bsrl.org/privacy-policy-2/" target="_blank" rel="noopener">sito attuale di 2B</a>.</p></section>
+<h2 class="voce">Il modulo</h2><p>Il modulo di richiesta non invia e non conserva dati nel sito: prepara un’email nel vostro programma di posta. I dati arrivano a 2B solo quando la inviate.</p>
+<h2 class="voce">Che cosa resta nel vostro browser</h2><p>I prodotti aggiunti alla richiesta, le quantità che scrivete e la scelta di fermare le animazioni restano salvati sul vostro dispositivo. Potete cancellarli dalle impostazioni del browser.</p>
+<h2 class="voce">Servizi esterni</h2><p>I caratteri delle pagine arrivano da Google Fonts. Il collegamento alla mappa apre Google Maps in una nuova scheda.</p>
+<h2 class="voce">Informativa completa</h2><p>L’informativa in vigore è pubblicata sul <a href="https://www.2bsrl.org/privacy-policy-2/" target="_blank" rel="noopener">sito attuale di 2B</a>.</p></section>
 """)
 
 S.scrivi('stile.css', CSS + "\n.quadro{aspect-ratio:4/3;border-radius:6px}.due>.vid{display:block}.alta{height:min(70vh,720px)}.due .alta{height:auto;aspect-ratio:4/3}\n@media (max-width:900px){.alta{height:56vh}}\n")
@@ -258,6 +260,7 @@ S.scrivi('sito.js', JS + r"""
       var m = b.dataset.mese, n = 0; premi(bm, b); centra(b);
       tutti('.prod', st).forEach(function (p) { var si = p.dataset.mesi.split(' ').indexOf(m) > -1; if (si) n++; p.hidden = !si || n > 8; });
       st.querySelector('[data-nome-mese]').textContent = MESI[m - 1].toLowerCase(); st.querySelector('[data-conta]').textContent = n;
+      st.querySelector('[data-vai]').href = 'prodotti/?mese=' + m;
     };
     bm.forEach(function (b) { b.addEventListener('click', function () { mostra(b); }); }); mostra(bm[new Date().getMonth()]);
   }
@@ -273,6 +276,8 @@ S.scrivi('sito.js', JS + r"""
     var sali = function () { var y = cat.getBoundingClientRect().top + scrollY - 78; if (scrollY > y) scrollTo(0, y); };
     mb.forEach(function (b) { b.addEventListener('click', function () { mese = b.dataset.mese; premi(mb, b); centra(b); filtra(); sali(); }); });
     tb.forEach(function (b) { b.addEventListener('click', function () { tipo = b.dataset.tipo; premi(tb, b); filtra(); sali(); }); });
+    var chiesto = new URLSearchParams(location.search).get('mese'), giusto = mb.filter(function (b) { return b.dataset.mese === chiesto; })[0];
+    if (giusto) giusto.click();
     var segna = function () {
       var l = leggi(); barra.hidden = !l.length; barra.querySelector('p').textContent = l.length === 1 ? '1 prodotto nella richiesta' : l.length + ' prodotti nella richiesta';
       tutti('.agg', cat).forEach(function (b) { var si = l.indexOf(b.dataset.agg) > -1; b.hidden = false; b.setAttribute('aria-pressed', si); b.textContent = si ? 'Aggiunto' : 'Aggiungi'; b.setAttribute('aria-label', b.textContent + ': ' + b.dataset.agg); });
@@ -285,13 +290,25 @@ S.scrivi('sito.js', JS + r"""
   /* Contatti: i prodotti scelti entrano nel modulo */
   var sc = d.querySelector('[data-scelti]');
   if (sc) {
-    var area = d.getElementById('prodotti'), scritto = '';
-    var disegna = function (primo) {
-      var l = leggi(), ul = sc.querySelector('ul'); sc.hidden = !l.length; ul.textContent = '';
-      l.forEach(function (n) { var li = d.createElement('li'), b = d.createElement('button'); li.textContent = n; b.type = 'button'; b.textContent = '×'; b.setAttribute('aria-label', 'Togli ' + n); b.onclick = function () { salva(leggi().filter(function (x) { return x !== n; })); disegna(); }; li.appendChild(b); ul.appendChild(li); });
-      if (primo || area.value === scritto) { scritto = l.map(function (n) { return n + ': '; }).join('\n'); area.value = scritto; area.rows = Math.min(12, Math.max(4, l.length + 1)); }
+    /* Il testo resta anche se si torna al catalogo ad aggiungere un prodotto: si aggiungono e si tolgono solo le righe dei prodotti scelti */
+    var area = d.getElementById('prodotti'), BOZZA = '2b:bozza', messi = [];
+    try { var bozza = JSON.parse(sessionStorage.getItem(BOZZA)); if (bozza) { area.value = bozza.testo; messi = bozza.messi; } } catch (e) {}
+    var ricorda = function () { try { sessionStorage.setItem(BOZZA, JSON.stringify({ testo: area.value, messi: messi })); } catch (e) {} };
+    var disegna = function () {
+      var l = leggi(), ul = sc.querySelector('ul'), righe = area.value ? area.value.split('\n') : [];
+      var ha = function (n) { return function (r) { return r.indexOf(n + ':') === 0; }; };
+      sc.hidden = !l.length; ul.textContent = '';
+      messi.forEach(function (n) { if (l.indexOf(n) < 0) righe = righe.filter(function (r) { return !ha(n)(r); }); });
+      l.forEach(function (n) {
+        if (!righe.some(ha(n))) righe.push(n + ': ');
+        var li = d.createElement('li'), b = d.createElement('button'); li.textContent = n; b.type = 'button'; b.textContent = '×'; b.setAttribute('aria-label', 'Togli ' + n);
+        b.onclick = function () { salva(leggi().filter(function (x) { return x !== n; })); disegna(); (ul.querySelector('button') || area).focus(); };
+        li.appendChild(b); ul.appendChild(li);
+      });
+      messi = l; area.value = righe.join('\n'); area.rows = Math.min(12, Math.max(4, righe.length + 1)); ricorda();
     };
-    disegna(true);
+    area.addEventListener('input', ricorda); addEventListener('pageshow', function (e) { if (e.persisted) disegna(); });
+    disegna();
   }
 })();
 """ % json.dumps(MESI))

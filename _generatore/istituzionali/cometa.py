@@ -1,6 +1,6 @@
 """Sito Cometa. Uso: python3 _generatore/istituzionali/cometa.py"""
 import json, os, re
-from base import *
+from pezzi_interglass_cometa import *
 from cometa_dati import *
 
 MAIL, TEL, TELH = 'info.cometa@faactechnologies.com', '+39 055 8070303', '+390558070303'

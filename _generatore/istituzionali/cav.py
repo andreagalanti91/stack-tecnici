@@ -63,9 +63,9 @@ h3{font-size:clamp(20px,1.6vw,25px);letter-spacing:-.01em;line-height:1.2}
 .pannello ul{display:flex;flex-wrap:wrap;gap:8px}.pannello li{background:var(--scuro);padding:9px 15px;font-weight:600}
 .pannello .campo{width:100%;max-width:420px}.pannello select{color:var(--ink)}
 .regioni{columns:3;column-gap:60px}.regioni li{break-inside:avoid;padding-block:14px;border-top:1px solid var(--bordo)}.regioni b{display:block}.regioni span{color:var(--tenue)}
-.anni{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,56px)}.anni li{display:grid;gap:14px;align-content:start;border-top:6px solid var(--giallo);padding-top:22px}.anni h3{font-size:clamp(40px,5vw,80px);line-height:1;font-weight:750;color:var(--blu);letter-spacing:-.035em}
-.uffici{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,2.5vw,40px)}.uffici li{display:grid;gap:6px;align-content:start;border-top:2px solid var(--blu);padding-top:18px}.uffici a{overflow-wrap:anywhere}
-details{border-top:1px solid var(--bordo)}details:last-of-type{border-bottom:1px solid var(--bordo)}summary{cursor:pointer;padding:22px 44px 22px 0;font-weight:700;font-size:20px;list-style:none;position:relative}summary::-webkit-details-marker{display:none}
+.anni{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,56px)}.anni li{display:grid;gap:14px;align-content:start;border-top:6px solid var(--giallo);padding-top:22px}.voce{font-size:clamp(20px,1.6vw,25px)}.anni h3{font-size:clamp(40px,5vw,80px);line-height:1;font-weight:750;color:var(--blu);letter-spacing:-.035em}
+.uffici{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,2.5vw,40px)}.uffici li{display:grid;gap:6px;align-content:start;border-top:2px solid var(--blu);padding-top:18px}.uffici a{overflow-wrap:anywhere;display:inline-flex;align-items:center;min-height:44px}
+details{width:100%;border-top:1px solid var(--bordo)}details:last-of-type{border-bottom:1px solid var(--bordo)}summary{cursor:pointer;padding:22px 44px 22px 0;font-weight:700;font-size:20px;list-style:none;position:relative}summary::-webkit-details-marker{display:none}
 summary::after{content:"";position:absolute;right:8px;top:30px;width:11px;height:11px;border:solid var(--blu);border-width:0 3px 3px 0;transform:rotate(45deg)}details[open] summary::after{transform:translateY(5px) rotate(225deg)}details p{padding-bottom:26px;max-width:64ch}
 .volume{background:var(--grigio);padding:clamp(20px,2.5vw,34px);display:grid;gap:16px;border:0}.volume legend{float:left;font-weight:700;font-size:21px;width:100%}
 .riga{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) 48px;gap:10px;align-items:end}.riga label{display:grid;gap:4px;font-size:16px;font-weight:600}.riga input{padding-inline:10px!important}.riga button{height:52px;font-size:26px;line-height:1}
@@ -75,13 +75,15 @@ footer{background:var(--scuro);color:#fff;padding-block:clamp(48px,6vw,84px) 32p
 footer .colonna{align-content:start}.testa .vid video[poster$='c-autostrada.jpg']{object-position:22% 50%}.mezzo img[src$='tre-assi.jpg']{object-position:left}
 footer .scritta{font:italic 750 clamp(22px,2vw,30px)/1.12 var(--titoli);font-variation-settings:'wdth' 118}
 footer .fine{grid-column:1/-1;border-top:1px solid #4c5ab0;padding-top:22px;font-size:16px;color:#ccd3f2;display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+@media (max-width:480px){.nav .logo b{display:none}}
+@media (max-width:360px){.riga label{font-size:13px!important}}
 @media (max-width:1000px){body{font-size:17px}.testa,.due,.zone,.mezzo{grid-template-columns:minmax(0,1fr)}.testa .telo,.testa.bassa .telo{min-height:0;padding-right:var(--lato);padding-top:52px}.testa>div:last-child{height:58vw;min-height:260px}.due.gira>:first-child{order:0}
 .elenco,.anni{grid-template-columns:minmax(0,1fr)}.viaggio{grid-template-columns:minmax(0,1fr);gap:28px}.viaggio li{grid-template-columns:46px 1fr;gap:4px 20px;padding:0}.viaggio li>*{grid-column:2}.viaggio li::before{grid-row:1/3}.viaggio::before{left:21px;right:auto;top:0;bottom:30px;border-top:0;border-left:4px dashed currentColor}
 .uffici{grid-template-columns:repeat(2,minmax(0,1fr))}.regioni{columns:2}.pannello{position:static}.zone .italia{max-height:none;max-width:520px}.pieno{height:58vh}footer .w{grid-template-columns:1fr 1fr}footer .colonna,footer address{grid-column:1/-1}}
 @media (max-width:640px){.regioni{columns:1}.uffici{grid-template-columns:minmax(0,1fr)}.riga{grid-template-columns:repeat(4,minmax(0,1fr)) 36px;gap:6px}.riga label{font-size:15px}.riga input{padding-inline:6px!important}}
 """
 
-VOCI = [('', 'Home'), ('cooperativa', 'La cooperativa'), ('mobili', 'Trasporto mobili'), ('servizi', 'Servizi'), ('mezzi', 'Mezzi'), ('zone', 'Zone di consegna'), ('spedizione', 'Stato spedizione'), ('contatti', 'Contatti')]
+VOCI = [('', 'Home'), ('cooperativa', 'La cooperativa'), ('mobili', 'Mobili'), ('servizi', 'Servizi'), ('mezzi', 'Mezzi'), ('zone', 'Zone'), ('spedizione', 'Stato spedizione'), ('contatti', 'Contatti')]
 IND = 'Via G. Leopardi 26, 53036 Poggibonsi (SI)'
 PIEDE = f"""<footer><div class="w"><div class="colonna"><p class="scritta">CAV<br>Autotrasporti<br>Logistica</p><p>Cooperativa Autotrasportatori Valdelsa, dal 1967.</p></div>
 <nav aria-label="Pagine">{''.join(f'<a href="@/{c}/">{n}</a>' for c, n in VOCI if c)}<a href="@/preventivo/">Preventivo</a></nav>
@@ -123,7 +125,7 @@ testa('Portiamo i mobili in tutta Italia, dal 1967', 'Siamo la cooperativa degli
 
 S.pagina('cooperativa', 'La cooperativa, C.A.V. dal 1967', 'Dal 1967 gli autotrasportatori della Valdelsa lavorano insieme. La storia di C.A.V. e come funziona la cooperativa.',
 testa('Autotrasportatori, soci, vicini di casa', 'Nel 1967 un gruppo di autotrasportatori della Valdelsa decide di lavorare insieme. Lo facciamo ancora.', S.foto('cabina.jpg', 'Cabina e telone di un camion C.A.V. nel piazzale di Poggibonsi', subito=True, sizes='(max-width:1000px) 100vw, 55vw')) + f"""
-<section class="sez"><div class="w"><ol class="anni"><li><h3>1967</h3><p>Ad agosto nasce il primo gruppo di trasportatori associati, per servire le più importanti aziende della Valdelsa.</p></li><li><h3>1970</h3><p>Il gruppo prende il nome che porta oggi: Cooperativa Autotrasportatori Valdelsa, C.A.V.</p></li><li><h3>Anni ’90</h3><p>Dal mobile locale al mercato nazionale. Nuove collaborazioni commerciali e un servizio completo: ritiro, gestione logistica, distribuzione.</p></li></ol></div></section>
+<section class="sez"><div class="w"><h2 class="sr">La storia</h2><ol class="anni"><li><h3>1967</h3><p>Ad agosto nasce il primo gruppo di trasportatori associati, per servire le più importanti aziende della Valdelsa.</p></li><li><h3>1970</h3><p>Il gruppo prende il nome che porta oggi: Cooperativa Autotrasportatori Valdelsa, C.A.V.</p></li><li><h3>Anni ’90</h3><p>Dal mobile locale al mercato nazionale. Nuove collaborazioni commerciali e un servizio completo: ritiro, gestione logistica, distribuzione.</p></li></ol></div></section>
 {S.foto('mezzi.jpg', 'I camion della cooperativa nel piazzale')}
 <section class="sez grigio"><div class="w due"><h2>Che cosa cambia per chi spedisce</h2><ul class="elenco" style="grid-template-columns:minmax(0,1fr)"><li><h3>Un solo interlocutore</h3><p>Chiamate la sede di Poggibonsi, che organizza ritiro, viaggio e consegna.</p></li><li><h3>Persone che restano</h3><p>Cinquanta autotrasportatori associati, specializzati nel mobile e nel complemento d’arredo.</p></li><li><h3>Una zona, una persona</h3><p>Chi consegna in una zona la conosce, perché ci torna.</p></li></ul></div></section>
 <section class="sez"><div class="w due gira">{S.video('c-autista', 'quadro')}<div class="chiaro"><h2>Guidate un camion e cercate una squadra?</h2><p class="grande">Una cooperativa vive di chi ci entra.</p><p>Raccontateci chi siete, che mezzo avete e in quale zona lavorate.</p><a class="btn blu" href="mailto:info@cavtrasporti.it?subject=Vorrei%20lavorare%20con%20C.A.V.">Scrivete alla cooperativa</a></div></div></section>
@@ -166,7 +168,7 @@ S.pagina('zone', 'Zone di consegna in Italia, C.A.V.', f'C.A.V. consegna in tutt
 <div class="campo"><label for="regione">Regione</label><select id="regione">{''.join(f'<option value="{k}"{" selected" if k == "tuscany" else ""}>{n}</option>' for k, (n, _) in REGIONI.items())}</select></div>
 <div role="status"><p class="nome">Toscana</p><p class="conta" style="margin-top:8px">6 zone</p></div><ul class="lista">{''.join(f'<li>{z}</li>' for z in REGIONI['tuscany'][1])}</ul><a class="btn" data-prev href="@/preventivo/">Preventivo per questa regione</a></div>{italia()}</div></section>
 <section class="sez"><div class="w"><div class="capo"><h2>Tutte le regioni</h2><p>Per sapere chi consegna nella vostra zona chiamate la sede: <a href="tel:+390577937407">0577 937407</a>.</p></div><ul class="regioni">{''.join(f'<li><b>{n}</b><span>{", ".join(z) if len(z) > 1 else "Una zona"}</span></li>' for n, z in REGIONI.values())}</ul></div></section>
-{S.video('c-strada', 'pieno')}
+{S.video('c-autostrada', 'pieno')}
 <section class="sez grigio"><div class="w due"><h2>E fuori dall’Italia?</h2><div><p class="grande">Con i carichi completi raggiungiamo tutti i Paesi europei.</p><a class="btn blu" href="@/preventivo/">Preventivo</a></div></div></section>
 <script type="application/json" id="zone">{json.dumps({k: [n, z] for k, (n, z) in REGIONI.items()}, ensure_ascii=False)}</script>
 """)
@@ -179,7 +181,7 @@ S.pagina('spedizione', 'Stato della spedizione, C.A.V.', 'Chiedete all’ufficio
 <div class="campi">{campo('nome', 'Nome e cognome', serve=True, extra='autocomplete="name"')}{campo('email', 'Email', 'email', True, extra='autocomplete="email"')}</div>
 {campo('telefono', 'Telefono', 'tel', extra='autocomplete="tel"')}
 <button class="btn">Prepara l’email</button><p class="esito" role="status"></p><p class="bric">Questo modulo non salva i dati nel sito. <a href="@/privacy/">Privacy</a></p></form></div></section>
-{S.video('c-strada', 'pieno')}
+{S.video('c-autista', 'pieno')}
 """)
 
 regioni = sorted(n for n, _ in REGIONI.values())
@@ -206,10 +208,10 @@ testa('Contatti', f'{IND}<br>Telefono <a href="tel:+390577937407">0577 937407</a
 
 S.pagina('privacy', 'Privacy, C.A.V.', 'Come C.A.V. tratta i dati di chi scrive dal sito.', f"""
 <section class="sez"><div class="w colonna"><h1>Privacy</h1><p>Il titolare dei dati è C.A.V. Cooperativa Autotrasportatori Valdelsa, {IND}, <a href="mailto:info@cavtrasporti.it">info@cavtrasporti.it</a>.</p>
-<h3>I moduli</h3><p>I moduli non inviano e non conservano dati nel sito: preparano un’email nel vostro programma di posta. I dati arrivano a C.A.V. solo quando la inviate.</p>
-<h3>Che cosa resta nel vostro browser</h3><p>Solo la scelta di fermare le animazioni, se la fate. Potete cancellarla dalle impostazioni del browser.</p>
-<h3>Servizi esterni</h3><p>I caratteri delle pagine arrivano da Google Fonts. Il collegamento alla mappa apre Google Maps in una nuova scheda.</p>
-<h3>Informativa completa</h3><p>L’informativa in vigore è pubblicata sul <a href="https://www.cavtrasporti.it/_files/cav_privacy.pdf" target="_blank" rel="noopener">sito attuale della cooperativa (PDF)</a>.</p><h3>Crediti</h3><p>Le forme delle regioni nella mappa sono di <a href="https://github.com/VictorCazanave/svg-maps" target="_blank" rel="noopener">svg-maps</a>, con licenza <a href="https://creativecommons.org/licenses/by/4.0/deed.it" target="_blank" rel="noopener">CC BY 4.0</a>, qui ricolorate.</p></div></section>
+<h2 class="voce">I moduli</h2><p>I moduli non inviano e non conservano dati nel sito: preparano un’email nel vostro programma di posta. I dati arrivano a C.A.V. solo quando la inviate.</p>
+<h2 class="voce">Che cosa resta nel vostro browser</h2><p>Solo la scelta di fermare le animazioni, se la fate. Potete cancellarla dalle impostazioni del browser.</p>
+<h2 class="voce">Servizi esterni</h2><p>I caratteri delle pagine arrivano da Google Fonts. Il collegamento alla mappa apre Google Maps in una nuova scheda.</p>
+<h2 class="voce">Informativa completa</h2><p>L’informativa in vigore è pubblicata sul <a href="https://www.cavtrasporti.it/_files/cav_privacy.pdf" target="_blank" rel="noopener">sito attuale della cooperativa (PDF)</a>.</p><h2 class="voce">Crediti</h2><p>Le forme delle regioni nella mappa sono di <a href="https://github.com/VictorCazanave/svg-maps" target="_blank" rel="noopener">svg-maps</a>, con licenza <a href="https://creativecommons.org/licenses/by/4.0/deed.it" target="_blank" rel="noopener">CC BY 4.0</a>, qui ricolorate.</p></div></section>
 """)
 
 S.scrivi('stile.css', CSS + "\n.quadro{aspect-ratio:4/3}.due>.vid{display:block}\n")

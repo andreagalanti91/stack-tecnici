@@ -1,6 +1,6 @@
 """Sito Interglass. Uso: python3 _generatore/istituzionali/interglass.py"""
 import json
-from base import *
+from pezzi_interglass_cometa import *
 from interglass_dati import COLORI, FORMATI, MODELLI, USI, cl
 
 MAIL, TEL, TELH = 'info@itglass.it', '+39 0577 979240', '+390577979240'

@@ -6,13 +6,14 @@
   /* Menu del telefono */
   var apri = d.querySelector('.apri'), menu = d.getElementById('menu');
   function mostra(si) {
+    [].forEach.call(d.querySelectorAll('main, footer, .barra'), function (x) { x.inert = si; });
     menu.hidden = !si; apri.setAttribute('aria-expanded', si); apri.setAttribute('aria-label', si ? 'Chiudi il menu' : 'Menu');
     apri.querySelector('path').setAttribute('d', si ? 'M5 5l14 14M19 5L5 19' : 'M3 7h18M3 12h18M3 17h18');
     d.body.style.overflow = si ? 'hidden' : '';
   }
   apri.addEventListener('click', function () { mostra(menu.hidden); });
   d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) { mostra(false); apri.focus(); } });
-  matchMedia('(min-width:1221px)').addEventListener('change', function (e) { if (e.matches) mostra(false); });
+  matchMedia('(min-width:1261px)').addEventListener('change', function (e) { if (e.matches) mostra(false); });
 
   /* Video: partono quando si vedono e si fermano quando escono, così non pesano */
   [].forEach.call(d.querySelectorAll('.vid'), function (box) {
@@ -37,12 +38,16 @@
       e.preventDefault();
       var campi = [].filter.call(f.elements, function (c) { return c.name && c.type !== 'checkbox'; }), male = campi.filter(function (c) { return !controlla(c); });
       if (male.length) { male[0].focus(); esito.textContent = ''; return; }
-      var righe = campi.filter(function (c) { return c.value.trim(); }).map(function (c) { return c.name + ': ' + c.value.trim(); });
+      var righe = campi.filter(function (c) { return c.value.trim(); }).map(function (c) { var v = c.value.trim(); return c.name + (v.indexOf('\n') > -1 ? ':\n' : ': ') + v; });
       [].forEach.call(f.querySelectorAll('fieldset[data-nome]'), function (g) {
         var s = [].map.call(g.querySelectorAll('input:checked'), function (c) { return c.value; }); if (s.length) righe.push(g.dataset.nome + ': ' + s.join(', '));
       });
-      location.href = 'mailto:' + f.dataset.mail + '?subject=' + encodeURIComponent(f.dataset.oggetto) + '&body=' + encodeURIComponent(righe.join('\n'));
-      esito.textContent = 'Abbiamo preparato l’email nel vostro programma di posta: controllatela e premete Invia. Se non si apre, scrivete a ' + f.dataset.mail + '.';
+      location.href = 'mailto:' + f.dataset.mail + '?subject=' + encodeURIComponent(f.dataset.oggetto) + '&body=' + encodeURIComponent(righe.join('\n').replace(/\r?\n/g, '\r\n'));
+      esito.textContent = 'Abbiamo preparato l’email nel vostro programma di posta: controllatela e premete Invia. Se non si apre, copiate il testo e mandatelo a ' + f.dataset.mail + '.';
+      if (navigator.clipboard) {
+        var k = d.createElement('button'); k.type = 'button'; k.className = 'copia'; k.textContent = 'Copia il testo'; esito.appendChild(k);
+        k.addEventListener('click', function () { navigator.clipboard.writeText(righe.join('\n')).then(function () { k.textContent = 'Testo copiato'; }, function () { k.textContent = 'Copia non riuscita'; }); });
+      }
     });
   });
 })();
