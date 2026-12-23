@@ -34,7 +34,7 @@ SITE=dict(
   dict(type='chips', eyebrow='Tutte le materie', h2='Di cosa ci occupiamo.',
        items=['Diritto civile','Contratti','Diritto del lavoro','Licenziamenti','Mobbing','Diritto immobiliare','Locazioni e sfratti','Condominio','Responsabilità medica','Risarcimento danni','Responsabilità civile','Separazione e divorzio','Mantenimento di figli e coniuge','Recupero crediti','Amministrazione di sostegno','Tutele e curatele']),
   dict(type='contact', h2='Parlaci del tuo caso.', p='Siamo in studio dal lunedì al venerdì, 9–13 e 15–19. Oppure scrivici per una consulenza online.',
-       video=V+'chianti-vineyards-8296.mp4', poster=S+'tuscany-hills-cypress.jpg',
+       video=V+'hills-sunrise-3128.mp4', poster=S+'hills-sunrise-3128.jpg',
        info=[('Studio','Via del Commercio 25/A, 53036 Poggibonsi (SI)'),('Telefono','<a href="tel:+390577935546">0577 935546</a>'),('Email','<a href="mailto:info@dantoniostudiolegale.it">info@dantoniostudiolegale.it</a>'),('Orari','Lunedì–venerdì, 9–13 e 15–19')],
        options=['Consulenza legale online','Lavoro','Casa e condominio','Famiglia','Risarcimento danni','Recupero crediti','Domiciliazione per avvocati','Altro'],
        placeholder='Descrivi in breve la tua situazione…', submit='Invia la richiesta'),

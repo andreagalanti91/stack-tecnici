@@ -31,7 +31,7 @@ SITE=dict(
   dict(type='certs', id='sedi', eyebrow='Le sedi', h2='Dove ci trovi.',
        items=[('Poggibonsi (SI), sede principale','Via XX Settembre 28. Mercoledì e giovedì, 9–13 e 15–20.'),('Monghidoro (BO)','Via G. Garibaldi 48. Lunedì, mercoledì e venerdì, 9–12:30 e 14:30–19. Sabato solo per urgenze, su appuntamento.'),('Colleghi e professionisti','Collaborazioni con avvocati dei fori di Firenze e Pisa e con commercialisti delle province di Siena e Bologna.'),('PEC','massimilianogiotti@pec.ordineavvocatisiena.it')]),
   dict(type='contact', h2='Parliamone di persona.', p='Chiama o scrivi per fissare un appuntamento a Poggibonsi o a Monghidoro.',
-       video=V+'sun-over-tuscan-vineyards.mp4', poster=S+'tuscan-hills-dusk.jpg',
+       video=V+'hills-sunrise-3128.mp4', poster=S+'hills-sunrise-3128.jpg',
        info=[('Studio','Via XX Settembre 28, 53036 Poggibonsi (SI)'),('Telefono','<a href="tel:+393476607189">347 6607189</a>'),('Email','<a href="mailto:maxgiotti@hotmail.com">maxgiotti@hotmail.com</a>')],
        options=['Casa, affitti o condominio','Recupero crediti','Risarcimento danni','Famiglia o successioni','Contratti e appalti','Altro'],
        placeholder='Inquilino moroso da sei mesi a Poggibonsi…', submit='Fissa un appuntamento'),
