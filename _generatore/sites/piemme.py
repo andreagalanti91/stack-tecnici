@@ -5,7 +5,7 @@ SITE=dict(
  phone='335 6285501', email='info@impresaedilepiemme.it', street='Piazza G. La Pira 17', city='Poggibonsi', cap='53036', address='Piazza G. La Pira 17, 53036 Poggibonsi (SI)', piva='01055490526', area='Valdelsa e provincia di Siena',
  wordmark=('PIEMME',' edile'), tagline='Costruzioni e restauri',
  nav=[('servizi','Servizi'),('cappotto','Cappotto in sughero'),('restauro','Restauri'),('lavori','Lavori'),('azienda',"L'azienda")], nav_cta='Preventivo gratuito',
- theme=dict(display='Archivo', fonts=[('Archivo','600;800'),('Inter','400;500;600')], radius='10px', extra_css='.statement figure img{aspect-ratio:965/280;object-fit:cover}',
+ theme=dict(display='Archivo', fonts=[('Archivo','600;800'),('Inter','400;500;600')], radius='10px', extra_css='@media (prefers-color-scheme:dark){.btn-main,.ctabar a{color:#17100b}}.statement figure img{aspect-ratio:965/280;object-fit:cover}',
    light=dict(c1='#2f3a45',c2='#a3241a',c3='#f0b67f',deep='#2a2320'), dark=dict(c1='#b9c6d3',c2='#ff7a68',c3='#f3c08f',deep='#1d1816')),
  sections=[
   dict(type='hero_split', eyebrow='Impresa edile a Poggibonsi', h1='Costruiamo e restauriamo <em>da tre generazioni</em>.',
@@ -30,7 +30,7 @@ SITE=dict(
   dict(type='cards', eyebrow='Pratiche e progetto', h2='Pensiamo anche alla carta.', items=[('Progettazione','Progetti, restituzione grafica 3D e soluzioni per trasformare gli appartamenti.'),('Pratiche','Documenti per detrazioni fiscali, ampliamenti, cambi d’uso e tabelle millesimali.'),('Cantiere','Direzione lavori, contabilità, POS, PiMUS e calcoli dei ponteggi.')]),
   dict(type='statement', id='azienda', eyebrow="L'azienda", h2='Il lavoro comincia dalle persone. <span>La qualità si costruisce, non si controlla soltanto.</span>', img=I+'fotoditta.jpg', alt='La squadra dell’Impresa Edile Piemme', caption='La squadra Piemme.',
        paras=['<strong>Piemme lavora nell’edilizia da oltre trent’anni ed è un punto di riferimento in Valdelsa.</strong>','I nostri dipendenti sono formati sia sulla tecnica sia sulla sicurezza, per cantieri ordinati e rispettosi delle norme.','Vieni a conoscerci: il modo migliore per valutare un’impresa è parlarci di persona.'], cta=('Fissa un incontro','#contatti')),
-  dict(type='contact', h2='Raccontaci il tuo progetto.', p='Ti ascoltiamo, veniamo a vedere e prepariamo un preventivo gratuito.', poster=S+'tuscan-farmhouse.jpg', video=V+'tuscany-vineyards-landscape.mp4',
+  dict(type='contact', h2='Raccontaci il tuo progetto.', p='Ti ascoltiamo, veniamo a vedere e prepariamo un preventivo gratuito.', video='video/cantiere.mp4', poster=I+'v-cantiere.jpg',
        info=[('Cellulare','<a href="tel:+393356285501">335 6285501</a>'),('Telefono','<a href="tel:+390577980271">0577 980271</a>'),('Email','<a href="mailto:info@impresaedilepiemme.it">info@impresaedilepiemme.it</a>'),('Sede','Piazza G. La Pira 17, Poggibonsi (SI)')],
        options=['Ristrutturazione','Nuova costruzione','Tetto o solaio','Cappotto e isolamento','Restauro','Altro'], placeholder='Vorrei rifare il tetto di una casa a Poggibonsi…', submit='Chiedi il preventivo'),
  ])

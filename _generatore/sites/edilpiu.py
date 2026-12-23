@@ -5,7 +5,7 @@ SITE=dict(
  phone='0577 921087', email='info@edilpiu-siena.it', street='Piazza Martiri di Montemaggio 21-22-23', city="Colle di Val d'Elsa", cap='53034', address="Piazza Martiri di Montemaggio 21-22-23, 53034 Colle di Val d'Elsa (SI)", piva='00813880523',
  wordmark=('EDIL','PIÙ'), tagline='Costruzioni e ristrutturazioni',
  nav=[('bioedilizia','Bioedilizia'),('servizi','Cosa facciamo'),('realizzazioni','Realizzazioni'),('clienti','Dicono di noi'),('chi','Chi siamo')], nav_cta='Parliamone',
- theme=dict(display='Bricolage Grotesque', fonts=[('Bricolage Grotesque','600;800'),('Inter','400;500;600')],
+ theme=dict(extra_css='@media (prefers-color-scheme:dark){.btn-main,.ctabar a{color:#17100b}}', display='Bricolage Grotesque', fonts=[('Bricolage Grotesque','600;800'),('Inter','400;500;600')],
    light=dict(c1='#3d5a34',c2='#b04f22',c3='#f2c879',deep='#2c3f27'), dark=dict(c1='#a9cc9b',c2='#f08a57',c3='#f4d08c',deep='#1c2919'),
    neutral_light=dict(bg='#f7f6f1',line='#e2e0d5'), neutral_dark=dict(bg='#11150f',surface='#191f16',line='#2c3527')),
  sections=[
@@ -27,7 +27,7 @@ SITE=dict(
   dict(type='cards', id='clienti', eyebrow='Dicono di noi', h2='Le parole di chi ci abita.', items=[('Judith W., Belforte','«Sono molto sensibili alle problematiche dei vecchi edifici, ci hanno dato eccellenti suggerimenti e ci hanno aiutato cordialmente a scegliere i materiali.»'),("Giovanni B., Colle di Val d'Elsa",'«Quando sono in casa mi sento in una reggia in miniatura.»'),('Gerti B., Podere Il Casino','«Hanno il tocco artistico e un’ampia conoscenza dei materiali.»')]),
   dict(type='split', id='chi', eyebrow='Chi siamo', h2='Vera Radi e Alessandro Taddei.', img=I+'san_lorenzo10.jpg', alt='Restauro di una decorazione murale', lead='La tradizione di famiglia inizia nel 1966 con l’impresa artigiana di Aldo Radi. Dal 1985 ci lavoriamo anche noi, e nel 1992 abbiamo fondato Edilpiù scegliendo l’edilizia biocompatibile.',
        checks=['Società artigiana di Colle di Val d’Elsa','Esperienza nel restauro di beni storici','Manutenzione programmata o occasionale','Un progetto pubblicato sulla rivista ValleyLife']),
-  dict(type='contact', h2='La casa che hai in mente.', p='Vieni a trovarci in piazza a Colle, oppure scrivici due righe: partiamo da lì.', poster=I+'lucignano12.jpg', video=V+'sun-over-tuscan-vineyards.mp4',
+  dict(type='contact', h2='La casa che hai in mente.', p='Vieni a trovarci in piazza a Colle, oppure scrivici due righe: partiamo da lì.', video='video/mattoni.mp4', poster=I+'v-mattoni.jpg',
        info=[('Telefono','<a href="tel:+390577921087">0577 921087</a>'),('Email','<a href="mailto:info@edilpiu-siena.it">info@edilpiu-siena.it</a>'),('Sede',"Piazza Martiri di Montemaggio 21-22-23, Colle di Val d'Elsa (SI)")],
        options=['Ristrutturazione casa','Podere o casale','Nuova costruzione','Restauro edificio storico','Manutenzione','Altro'], placeholder='Abbiamo un casale in pietra da ristrutturare…', submit='Invia la richiesta'),
  ])
