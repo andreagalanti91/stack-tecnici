@@ -15,6 +15,9 @@ Un sito per azienda, ognuno nella sua cartella. Pronto per GitHub Pages: carica 
 | menu-termoidraulica/ | ME.NU. Termoidraulica |
 | dueci/ | DUECI Termoidraulica |
 | puntillo/ | Puntillo Termoidraulica |
+| semprucci/ | Semprucci Nello & Figlio Srl |
+| 2c-macchine/ | 2C Macchine Srl |
+| silla/ (italiano), silla/en/ (inglese) | Silla Macchine Edili e Stradali Srl |
 
 `shared/` contiene video (Mixkit, solo clip con "Mixkit Stock Video Free License", valida per uso commerciale: la "Restricted License" è solo per uso personale, quindi va controllata la pagina di ogni clip) e foto stock (Unsplash) usati da più siti. Le foto in `<cartella>/img/` vengono dai siti attuali delle aziende.
 
@@ -30,3 +33,12 @@ I siti sono generati da `_generatore/gen.py` con i file in `_generatore/sites/`.
 
 ## Animazioni (solo ElioWatt per ora)
 ElioWatt usa uno strato di animazioni opzionale: `motion=True` nel file del sito. Attiva `_generatore/motion.css`, `shared/js/motion.min.js` (Motion 14.14, motion.dev, solo `animate`/`scroll`/`inView`, circa 8 KB gzip) e `shared/js/fx.js`, che porta in JavaScript semplice alcuni componenti di KokonutUI (testo che cambia, evidenziatore, pulsanti con testo che scorre e calamita, linee animate, galleria con profondità e lightbox, indice delle sezioni). Con "riduci movimento" attivo restano solo dissolvenze. Per attivarlo su un altro sito aggiungi `motion=True` al suo file.
+
+## Semprucci, 2C Macchine e Silla
+Tre siti con impaginazione propria, generati da `_generatore/medie/<sito>.py` (i pezzi comuni sono in `comune.py`). Per rigenerarne uno: `python3 _generatore/medie/silla.py`.
+
+- Movimento: GSAP 3.15.1 con ScrollTrigger e Lenis 1.3.32 in `shared/js/`, tutto il comportamento è in `shared/js/scena.js`. Senza JavaScript o con "riduci movimento" le pagine restano complete.
+- Foto delle aziende: macchine e dati tecnici di Silla (sito e schede PDF ufficiali), macchine usate e sede di 2C Macchine, specchi, colonne, dosatore e lavabo di Semprucci. Il dumper di Silla che alza il cassone è una loro foto divisa in strati.
+- Foto illustrative da Unsplash: la barra in apertura e i quattro metalli di Semprucci (la versione in ottone è una colorazione della stessa foto), il multistrato di 2C Macchine, il getto in cantiere di Silla. Video da Mixkit con licenza gratuita a uso commerciale: 2247, 771, 1457.
+- Icone Solar di 480 Design (CC BY 4.0).
+- Da confermare con le aziende prima della pubblicazione: i dati delle schede Silla (alcune sono del 2017) e la disponibilità delle macchine usate di 2C.
