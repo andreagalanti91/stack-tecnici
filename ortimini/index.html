@@ -9,13 +9,13 @@
 <meta property="og:description" content="Fonderia di alluminio a San Gimignano. Fusione in terra e pressofusione, getti grezzi, lavorati, verniciati o assemblati, su vostro disegno. ISO 9001 dal 2007.">
 <meta property="og:type" content="website">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#26282d">
+<meta name="theme-color" content="#0e1216">
 <meta name="format-detection" content="telephone=no">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%278%27%20fill%3D%27%2326282d%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Arial%2Csans-serif%27%20font-size%3D%2740%27%20font-weight%3D%27700%27%20fill%3D%27%23fff%27%20text-anchor%3D%27middle%27%3EO%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%278%27%20fill%3D%27%230e1216%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20font-family%3D%27Arial%2Csans-serif%27%20font-size%3D%2740%27%20font-weight%3D%27700%27%20fill%3D%27%23fff%27%20text-anchor%3D%27middle%27%3EO%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;500;600;700&display=swap">
-<link rel="preload" as="image" href="img/sabbia.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500&family=Funnel+Sans:wght@400;500;600&display=swap">
+<link rel="preload" as="image" href="img/pezzi.webp">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Ortimini Fonderia Srl", "foundingDate": "1991", "telephone": "+39 0577 945013", "email": "vendite@fonderiaortimini.com", "vatID": "01391220520", "address": {"@type": "PostalAddress", "streetAddress": "Via Fonte di Campaino 20/22", "postalCode": "53037", "addressLocality": "San Gimignano", "addressRegion": "SI", "addressCountry": "IT"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Partite dal nostro disegno?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Produciamo getti in lega di alluminio su specifica del cliente, per fusione in terra e per pressofusione."}}, {"@type": "Question", "name": "Fate anche pezzi grandi?", "acceptedAnswer": {"@type": "Answer", "text": "Sì, con la formatura in terra manuale, che usiamo proprio per i getti di grande dimensione."}}, {"@type": "Question", "name": "Ci consegnate il pezzo già lavorato?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Oltre al getto grezzo possiamo fornirlo lavorato, collaudato a tenuta, verniciato o assemblato."}}, {"@type": "Question", "name": "Come controllate la qualità?", "acceptedAnswer": {"@type": "Answer", "text": "Con prove distruttive e non distruttive, analisi spettrometriche e prove meccaniche. Abbiamo la certificazione ISO 9001 dal 2007."}}]}</script>
 <script src="../shared/js/gsap.min.js" defer></script>
@@ -87,82 +87,81 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-bet
 .vid{aspect-ratio:16/9}
 @media (max-width:960px){.nav nav,.nav .btn{display:none}.nav{gap:0}.two,.even{grid-template-columns:minmax(0,1fr)}}
 
-:root{--bg:#e9e9ea;--ink:#1c1d21;--soft:#54565d;--red:#d0121b;--dark:#26282d;--focus:#d0121b;--err:#a30d13;--gut:clamp(20px,4.5vw,76px);--max:1360px;--font:"Zilla Slab",Georgia,serif}
-body{font-size:20px;line-height:1.45}
-h1,h2,h3,.logo{font-weight:700;letter-spacing:-.02em}
-h2{font-size:clamp(38px,5vw,80px);line-height:1}
-.btn{background:var(--red);color:#fff;border-radius:3px}
-@media (hover:hover) and (pointer:fine){.btn:hover{background:#a50c14}}
-.nav{top:0;left:0;right:0;padding:10px var(--gut);background:var(--bg)}
-.logo{font-size:28px}
-#menu{background:var(--dark);color:#fff}
-.hero{min-height:100svh;background:linear-gradient(rgba(192,192,195,.36),rgba(192,192,195,.36)),#b3b3b5 url(img/sabbia.jpg) 50% 0/cover;padding:clamp(90px,13vh,130px) 0 clamp(34px,6vh,64px);display:flex;flex-direction:column;gap:clamp(20px,4vh,44px)}
-h1{display:block;margin-block:auto}h1 .a{display:block;font-size:clamp(40px,min(6vw,10vh),100px);line-height:1;padding-inline:var(--gut);max-width:none}
-.stampo{position:relative;width:calc(100% - 2*var(--gut) + 3.2vw);margin:clamp(6px,1.4vh,18px) auto 0;aspect-ratio:2000/354;display:block}
-.stampo img,.stampo .met{position:absolute;inset:0;width:100%;height:100%}
-.met{display:none;-webkit-mask:url(img/stampo.webp) 0 0/100% 100%;mask:url(img/stampo.webp) 0 0/100% 100%;background:#f08a1d;overflow:hidden}
-.met video{width:100%;height:100%;object-fit:cover;object-position:0 14%;transform:scale(1.75);transform-origin:0 0}
-.met::after{content:"";position:absolute;inset:0;background:linear-gradient(#ffc34d,#f0560c);mix-blend-mode:multiply;opacity:.8}
-.met::before{content:"";position:absolute;inset:0;z-index:1;background:#6d1a08;opacity:0}
-.pronto .met{display:block;clip-path:inset(100% 0 0)}
-.pronto .getto{opacity:0}
-.colato .met{clip-path:inset(0);transition:clip-path 2.9s cubic-bezier(.35,.1,.45,1)}
-.freddo .met{opacity:0;transition:clip-path 2.9s,opacity .6s 2.8s}
-.freddo .met::before{opacity:.92;transition:opacity 1.5s ease-in}
-.freddo .getto{opacity:1;transition:opacity 2.1s ease-in .9s}
-.hero .giu{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px 60px;align-items:end}
-.hero p{font-size:clamp(20px,1.7vw,26px);max-width:36ch;font-weight:500}
-.hero .az{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
-.hero .az button{min-height:52px;padding:0 22px;border-radius:3px;border:2px solid var(--ink);background:rgba(233,233,234,.6);font-weight:600;transition:transform .16s}.hero .az button:active{transform:scale(.97)}
-.pezzi .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px clamp(20px,4vw,70px);align-items:start;margin-top:clamp(30px,5vw,70px)}
-.pezzi .p{height:clamp(220px,25vw,360px);display:flex;align-items:center;justify-content:center}.pezzi .p img{max-height:100%;width:auto;filter:drop-shadow(0 26px 22px rgba(30,32,38,.32))}
-.pezzi h3{font-size:clamp(24px,2vw,30px);margin-bottom:6px}.pezzi li p{color:var(--soft);max-width:36ch}
-.pezzi .sett{margin-top:clamp(50px,6vw,90px);font-size:clamp(24px,2.9vw,44px);line-height:1.22;letter-spacing:-.015em;font-weight:500;max-width:27em}
-.proc{background:var(--dark);color:#fff}
-.proc ul{margin-top:clamp(30px,4vw,60px)}
-.proc li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:8px clamp(30px,6vw,110px);padding:clamp(24px,3vw,44px) 0;border-top:2px solid #4a4d55;align-items:baseline}
-.proc h3{font-size:clamp(34px,4.6vw,74px);line-height:1}.proc li p{color:#cfd1d6;max-width:46ch}
-.lega .two{align-items:start}.lega dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:4px 26px;padding:18px 0;border-bottom:2px solid #cbccd0;align-items:baseline}.lega dt{font-weight:700;font-size:26px}.lega dd{margin:0;color:var(--soft)}.lega .lead{margin-top:20px;max-width:34ch}
-.cons{background:linear-gradient(rgba(192,192,195,.5),rgba(192,192,195,.5)),#b3b3b5 url(img/sabbia.jpg) 50% 50%/cover}
-.cons .sc{display:flex;flex-wrap:wrap;gap:10px;margin:clamp(26px,3vw,44px) 0;border:0;padding:0}
-.cons label{position:relative;cursor:pointer}
-.cons input{position:absolute;opacity:0;inset:0;width:100%;height:100%;min-height:0;margin:0;cursor:pointer}
-.cons label span{display:block;padding:14px 22px;font-size:clamp(22px,2.2vw,32px);font-weight:600;border:2px solid var(--ink);background:rgba(233,233,234,.6);border-radius:3px;transition:background-color .16s,color .16s,transform .16s}
-.cons label:active span{transform:scale(.98)}.cons input:checked+span{background:var(--ink);color:#fff}.cons input:focus-visible+span{outline:3px solid var(--red);outline-offset:3px}
-.cons .fr{display:flex;flex-wrap:wrap;gap:18px 34px;align-items:center;font-size:24px;font-weight:500}
-.contr .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,100px);align-items:start}
-.contr ul{display:grid;gap:26px}.contr h3{font-size:28px;margin-bottom:4px}.contr li p{color:var(--soft);max-width:44ch}
-.storia{background:#d8d9dc}.storia ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px clamp(18px,3vw,46px);margin-top:clamp(30px,4vw,60px)}
-.storia b{display:block;font-size:clamp(46px,5.6vw,92px);line-height:1;letter-spacing:-.04em;margin-bottom:10px}.storia li p{max-width:30ch}
-.storia .ft{display:grid;grid-template-columns:repeat(2,minmax(0,600px));gap:clamp(12px,1.6vw,24px);margin-top:clamp(40px,5vw,70px)}
-.faq details{border-bottom:2px solid #cbccd0}.faq summary{padding:20px 0}.faq h3{font-size:23px;line-height:1.3;letter-spacing:-.01em}.faq details p{padding:0 40px 24px 0;color:var(--soft);max-width:58ch}
-.end{background:var(--dark);color:#fff}.end .lead{margin:20px 0 34px;max-width:38ch;color:#d9dade}.end form{--err:#ffb9b0;--focus:#fff}.end input,.end textarea{background:#fff;color:var(--ink);border:0;border-radius:3px}
-footer{background:#1a1b1f;color:#c3c5ca;padding:34px 0;font-size:16px}
-@media (max-width:960px){.stampo{aspect-ratio:1200/705;width:calc(100% - 2*var(--gut) + 6vw)}.met{-webkit-mask-image:url(img/stampo-t.webp);mask-image:url(img/stampo-t.webp)}.met video{object-position:0 20%}
-.hero .giu,.contr .g{grid-template-columns:minmax(0,1fr)}.hero .az{justify-content:flex-start}h1 .a{font-size:clamp(44px,13vw,90px)}
-.pezzi .g{grid-template-columns:minmax(0,1fr);gap:44px}.pezzi .p{height:220px;justify-content:flex-start;margin-bottom:20px}.proc li{grid-template-columns:minmax(0,1fr)}.storia ol{grid-template-columns:repeat(2,minmax(0,1fr))}.lega dl div{grid-template-columns:minmax(0,1fr)}.storia .ft{grid-template-columns:minmax(0,1fr)}}
+:root{--bg:#eef0f2;--ink:#0e1216;--soft:#565e67;--red:#d0121b;--focus:#d0121b;--err:#a30d13;--gut:clamp(20px,3.4vw,60px);--max:1560px;--font:"Funnel Sans",system-ui,sans-serif}
+body{font-size:18px}
+h1,h2,h3,.logo,.big{font-family:"Funnel Display",var(--font);font-weight:500;letter-spacing:-.045em}
+h2{font-size:clamp(38px,5.4vw,96px);line-height:.98}
+.btn{background:var(--red);color:#fff;border-radius:100px;padding:0 30px;min-height:56px}
+@media (hover:hover) and (pointer:fine){.btn:hover{background:var(--ink)}}
+.nav{top:0;left:0;right:0;padding:16px var(--gut);transition:background-color .25s}
+.nav.giu{background:var(--bg)}
+.logo{font-size:27px}
+#menu{background:var(--ink);color:#fff}
+.hero{position:relative;height:max(100svh,620px);overflow:hidden;background:linear-gradient(160deg,#f7f8f9 10%,#dfe3e7 58%,#c9cfd5)}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;display:none}
+.viva canvas{display:block}.viva [data-pezzo] img{visibility:hidden}
+[data-pezzo]{position:absolute;right:clamp(-10px,3vw,70px);top:50%;translate:0 -52%;width:min(56vw,88svh);aspect-ratio:1}
+[data-pezzo] img{width:100%;height:100%}
+.hero .t{position:relative;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(28px,5vh,56px);pointer-events:none}
+.hero .t>*{pointer-events:auto}
+h1{font-size:clamp(50px,min(8.3vw,15.6svh),164px);line-height:.9;letter-spacing:-.06em;margin-bottom:clamp(22px,4vh,44px)}h1 span{display:block}
+.hero .g{display:flex;flex-wrap:wrap;gap:22px 34px;align-items:center;justify-content:space-between}
+.hero .c{display:flex;gap:16px 30px;align-items:center;flex-wrap:wrap}.hero .c p{max-width:36ch;font-size:19px;line-height:1.4}
+.scelta{display:flex;gap:4px}.scelta button{min-height:44px;padding:0 18px;border-radius:100px;font-weight:500;color:var(--soft);transition:background-color .2s,color .2s,transform .16s}
+.scelta button[aria-pressed=true]{background:rgba(255,255,255,.82);color:var(--ink)}.scelta button:active{transform:scale(.97)}
+.per .big{font-size:clamp(31px,4.35vw,78px);line-height:1.04;max-width:19em}
+.per .due{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px clamp(30px,6vw,110px);margin-top:clamp(40px,6vw,100px);padding-left:33%}.per .due p{color:var(--soft);font-size:20px;max-width:34ch}
+.proc{position:relative;color:#fff;background:#160b06;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(80px,9vw,130px) 0 clamp(30px,4vw,60px);overflow:hidden}
+.proc .vid{position:absolute;inset:0;aspect-ratio:auto}.proc .vid::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(14,7,3,.8),rgba(14,7,3,.3) 34%,rgba(14,7,3,.1) 48%,rgba(14,7,3,.88) 86%);pointer-events:none}.proc .vid>button{bottom:auto;top:clamp(84px,9vw,130px);right:var(--gut)}
+.proc .wrap{position:relative;pointer-events:none}.proc h2{max-width:min(9em,100% - 70px)}
+.proc ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px clamp(24px,4vw,80px)}
+.proc h3{font-size:clamp(27px,2.7vw,46px);line-height:1.02;margin-bottom:14px}.proc li p{max-width:34ch;color:#f3e9e3}
+.lega .capo{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 60px}.lega .capo p{max-width:38ch;color:var(--soft);font-size:20px}
+.lega dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(40px,6vw,100px)}
+.lega dl div{padding:0 clamp(14px,1.8vw,32px) 0;border-left:1px solid #c3c9cf}.lega dl div:first-child{padding-left:0;border:0}
+.lega dt b{display:block;font:500 clamp(96px,11.6vw,220px)/1 "Funnel Display",sans-serif;letter-spacing:-.07em;margin-bottom:clamp(6px,1vw,16px);background:linear-gradient(174deg,#cfd5da 18%,#8d97a1 40%,#3d4650 56%,#c2c9cf 62%,#7c8791 86%);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .08em .14em 0;margin-right:-.1em}
+.lega dt{font-weight:600;font-size:21px}.lega dd{margin:6px 0 0;color:var(--soft);max-width:26ch}
+.cons{background:var(--ink);color:#fff}
+.cons .capo{color:#aeb7c0;font-size:20px}
+.cons h2{font-size:clamp(26px,2.4vw,40px);letter-spacing:-.03em}
+.cons .big{min-height:2.05em;font-size:clamp(38px,6.3vw,116px);line-height:1;max-width:14em;margin:clamp(22px,3vw,46px) 0 clamp(34px,4vw,64px)}
+.cons fieldset{border:0;padding:0;margin:0 0 34px;display:flex;flex-wrap:wrap;gap:10px}
+.cons label{position:relative;cursor:pointer}.cons input{position:absolute;inset:0;width:100%;height:100%;min-height:0;margin:0;opacity:0;cursor:pointer}
+.cons label span{display:block;padding:15px 24px;border-radius:100px;background:#252c33;font-weight:500;transition:background-color .18s,color .18s,transform .16s}
+.cons label:active span{transform:scale(.97)}.cons input:checked+span{background:#fff;color:var(--ink)}.cons input:focus-visible+span{outline:3px solid #fff;outline-offset:3px}
+@media (hover:hover) and (pointer:fine){.cons input:not(:checked):hover+span{background:#38414a}.cons .btn:hover{background:#fff;color:var(--ink)}}
+.contr ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(34px,4vw,64px) clamp(24px,4vw,70px)}.contr h3{font-size:clamp(25px,2.1vw,34px);margin-bottom:8px}.contr li p{color:var(--soft);max-width:34ch}
+.storia{padding-top:0}.storia .g{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(30px,5vw,90px);align-items:end}
+.storia .g>img{width:100%;height:100%;min-height:clamp(280px,38vw,640px);object-fit:cover;border-radius:clamp(14px,1.6vw,28px)}
+.storia ol{margin-top:clamp(30px,4vw,64px)}.storia li{display:grid;grid-template-columns:4.4em minmax(0,1fr);gap:20px;padding:16px 0;border-top:1px solid #c3c9cf}.storia b{font-weight:600}.storia li p{color:var(--soft)}
+.faq{background:#fff}.faq details{border-bottom:1px solid #d5dade}.faq summary{padding:24px 0}.faq h3{font-size:clamp(21px,1.6vw,26px);line-height:1.25;letter-spacing:-.025em}.faq details p{padding:0 40px 26px 0;color:var(--soft);max-width:58ch}
+.end{background:linear-gradient(200deg,#f7f8f9,#d3d8dd)}.end h2{font-size:clamp(44px,6.6vw,120px)}.end .lead{margin:24px 0 34px;max-width:36ch;font-size:20px}
+.end input,.end textarea{background:#fff;border:1px solid #fff;border-radius:12px}
+footer{padding:30px 0;font-size:15px;color:var(--soft);background:#d3d8dd}
+@media (max-width:960px){h1{font-size:clamp(50px,min(15.2vw,10.5svh),120px);margin-bottom:18px}
+[data-pezzo]{top:66px;translate:0;right:50%;transform:translateX(50%);width:min(104vw,48svh)}
+.hero .c p{font-size:17px}.scelta{order:-1;margin-left:-14px}.scelta button{padding:0 14px}
+.per .due{padding:0;grid-template-columns:minmax(0,1fr)}.proc ul{grid-template-columns:minmax(0,1fr);gap:22px;margin-top:46svh}
+.lega dl{grid-template-columns:repeat(2,minmax(0,1fr));gap:50px 0}.lega dl div:nth-child(odd){padding-left:0;border:0}.lega dt b{font-size:clamp(88px,26vw,190px)}
+.cons .big{min-height:5.2em}.storia .g{grid-template-columns:minmax(0,1fr)}.storia .g>img{min-height:0;height:auto}}
+@media (max-width:480px){.contr ul{grid-template-columns:minmax(0,1fr)}.hero .c .btn{width:100%}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Vai al contenuto</a>
-<header class="nav"><a class="logo" href="#main">Ortimini</a><nav aria-label="Principale"><a href="#pezzi">I getti</a><a href="#processi">Come fondiamo</a><a href="#consegna">Consegna</a><a href="#storia">La fonderia</a></nav><a class="btn" href="#contatti">Mandateci un disegno</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#pezzi">I getti</a><a href="#processi">Come fondiamo</a><a href="#consegna">Consegna</a><a href="#storia">La fonderia</a><a href="#contatti">Mandateci un disegno</a><a class="tel" href="tel:+390577945013">0577 945013</a></div>
+<header class="nav"><a class="logo" href="#main">Ortimini</a><nav aria-label="Principale"><a href="#processi">Come fondiamo</a><a href="#leghe">Le leghe</a><a href="#consegna">Consegna</a><a href="#storia">La fonderia</a></nav><a class="btn" href="#contatti">Mandateci un disegno</a><button class="burger" data-menu aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 7L4 7M20 12L4 12M20 17L4 17"/></svg></button></header><div id="menu"><a href="#processi">Come fondiamo</a><a href="#leghe">Le leghe</a><a href="#consegna">Consegna</a><a href="#storia">La fonderia</a><a href="#contatti">Mandateci un disegno</a><a class="tel" href="tel:+390577945013">0577 945013</a></div>
 <main id="main">
-<section class="hero"><h1><span class="a">Qui si fonde</span><span class="sr">alluminio</span><span class="stampo" data-stampo aria-hidden="true"><picture><source media="(max-width:960px)" srcset="img/cavita-t.webp" width="1200" height="705"><img class="cav" src="img/cavita.webp" width="2000" height="354" alt="" fetchpriority="high"></picture><span class="met"><video muted playsinline preload="auto" src="video/2861.mp4"></video></span><picture><source media="(max-width:960px)" srcset="img/getto-t.webp" width="1200" height="705"><img class="getto" src="img/getto.webp" width="2000" height="354" alt="" fetchpriority="high"></picture></span></h1>
-<div class="wrap giu"><p>Getti in lega di alluminio su vostro disegno, dal pezzo unico di grandi dimensioni alla serie. A San Gimignano.</p><div class="az"><a class="btn" href="#contatti">Mandateci un disegno</a><button type="button" data-cola hidden>Colate di nuovo</button></div></div></section>
-<section class="pezzi pad" id="pezzi"><div class="wrap"><h2 data-split>Usciti da qui</h2><ul class="g">
-<li><div class="p"><img src="img/collettore.webp" width="350" height="232" alt="Collettore in alluminio con tre bocche" loading=lazy></div><h3>Collettori</h3><p>Forme cave e curve che dal pieno non si possono ricavare.</p></li>
-<li><div class="p"><img src="img/baty.webp" width="350" height="295" alt="Scatola in alluminio pressofuso con due aperture ovali" loading=lazy></div><h3>Scatole e carter</h3><p>Pareti, nervature e fori già nella fusione.</p></li>
-<li><div class="p"><img src="img/supporto.webp" width="600" height="263" alt="Supporto in alluminio con sedi per viti" loading=lazy></div><h3>Supporti</h3><p>Con le sedi pronte per il montaggio.</p></li></ul>
-<p class="sett" data-bright>Fondiamo supporti motore, scatole di trasmissione, pompe, distributori oleodinamici e compressori. Per auto, nautica e trattori, ma anche per arredamento, edilizia, stampi e macchine tessili.</p></div></section>
-<section class="proc pad" id="processi"><div class="wrap"><h2 data-split>Tre modi di riempire uno stampo</h2><ul>
+<section class="hero" data-colata><div data-pezzo><img src="img/pezzo-collettore.webp" width="768" height="768" alt="Collettore in alluminio con tre bocche" fetchpriority=high></div><canvas aria-hidden="true"></canvas>
+<div class="wrap t"><h1><span>Dal metallo</span> <span>liquido al</span> <span>vostro pezzo</span></h1><div class="g"><div class="c"><a class="btn" href="#contatti">Mandateci un disegno</a><p>Fonderia di alluminio a San Gimignano. Dal getto unico di grandi dimensioni alla serie.</p></div><div class="scelta" role="group" aria-label="Alcuni getti usciti da qui"><button type="button" data-getto="0" data-foto="img/pezzo-collettore.webp" aria-pressed="true">Collettore</button><button type="button" data-getto="1" data-foto="img/pezzo-baty.webp" aria-pressed="false">Scatola</button><button type="button" data-getto="2" data-foto="img/pezzo-supporto.webp" aria-pressed="false">Supporto</button></div></div></div></section>
+<section class="per pad"><div class="wrap"><p class="big">Fondiamo supporti motore, scatole di trasmissione, pompe, distributori oleodinamici e compressori.</p><div class="due"><p>Lavorano su auto, barche e trattori. Ma anche in edilizia, nell’arredamento, negli stampi e nelle macchine tessili.</p><p>Partiamo dal vostro disegno. La fusione dà forme cave, curve e nervature che dal pieno non si possono ricavare.</p></div></div></section>
+<section class="proc" id="processi"><div class="vid" data-video><video muted loop playsinline preload="none" poster="img/v-2861.jpg" width="1280" height="720"><source src="video/2861.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div><div class="wrap"><h2>Tre modi di riempire uno stampo</h2></div><div class="wrap"><ul>
 <li><h3>Terra verde automatica</h3><p>Lo stampo in sabbia si forma a macchina. È il processo per le serie, con getti uguali uno all’altro.</p></li>
 <li><h3>Terra a mano</h3><p>La formatura la fanno le persone. Serve per i getti di grandi dimensioni.</p></li>
 <li><h3>Pressofusione</h3><p>Il metallo entra in pressione in uno stampo d’acciaio. Superfici più lisce e dettagli più fini.</p></li></ul></div></section>
-<div class="vid" data-video><video muted loop playsinline preload="none" poster="img/v-2861.jpg" width="1280" height="720"><source src="video/2861.mp4" type="video/mp4"></video><button type="button" hidden><svg class="i pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M8 5V19M16 5V19" stroke-width="3"/></svg><svg class="i play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 5.0329L3 18.9671C3 21.2763 5.53435 22.736 7.59662 21.6145L20.4086 14.6474C22.5305 13.4935 22.5305 10.5065 20.4086 9.35258L7.59661 2.38548C5.53435 1.26402 3 2.72368 3 5.0329Z"/></svg></button></div>
-<section class="lega pad"><div class="wrap two"><div><h2 data-split>La lega giusta per il lavoro che farà</h2><p class="lead">Ci dite dove lavorerà il pezzo e scegliamo insieme la lega. Le principali che fondiamo:</p></div><dl><div><dt>Alluminio-silicio</dt><dd>Riempie bene lo stampo, anche dove le pareti sono sottili.</dd></div><div><dt>Alluminio-magnesio</dt><dd>Resiste alla corrosione, anche in ambiente marino.</dd></div><div><dt>Alluminio-rame</dt><dd>Per i pezzi che devono sopportare carichi importanti.</dd></div><div><dt>Alluminio-nichel</dt><dd>Per chi lavora ad alte temperature.</dd></div></dl></div></section>
-<section class="cons pad" id="consegna"><div class="wrap" data-consegna><h2 data-split>Come lo volete ricevere?</h2><fieldset class="sc"><legend class="sr">Stato di consegna dei getti</legend><label><input type="checkbox" value="sbavati e sabbiati"><span>Sbavato e sabbiato</span></label><label><input type="checkbox" value="lavorati a macchina"><span>Lavorato a macchina</span></label><label><input type="checkbox" value="collaudati a tenuta"><span>Collaudato a tenuta</span></label><label><input type="checkbox" value="verniciati"><span>Verniciato</span></label><label><input type="checkbox" value="assemblati"><span>Assemblato</span></label></fieldset><div class="fr"><span data-frase role="status">Grezzo, lavorato, collaudato, verniciato o assemblato: scegliete voi.</span><a class="btn" href="#contatti">Mandateci un disegno</a></div></div></section>
-<section class="contr pad"><div class="wrap g"><h2 data-split>Prima di partire, si controlla</h2><ul><li><h3>Composizione</h3><p>L’analisi spettrometrica dice esattamente cosa c’è nella lega.</p></li><li><h3>Resistenza</h3><p>Prove meccaniche e prove distruttive sui campioni.</p></li><li><h3>Integrità</h3><p>Controlli non distruttivi: il pezzo si verifica senza rovinarlo.</p></li><li><h3>ISO 9001</h3><p>Siamo certificati dal 2007 per la fusione e la pressofusione su specifica del cliente.</p></li></ul></div></section>
-<section class="storia pad" id="storia"><div class="wrap"><h2 data-split>Una fonderia di famiglia</h2><ol><li><b>1958</b><p>L’inizio dell’attività.</p></li><li><b>1972</b><p>Diventa un’impresa familiare, con gli attuali soci.</p></li><li><b>1991</b><p>Nasce la Ortimini Fonderia Srl. La formatura passa da manuale ad automatica.</p></li><li><b>2007</b><p>Arriva la certificazione ISO 9001.</p></li></ol><div class="ft"><img src="img/sede.jpg" width="600" height="399" alt="La sede della fonderia a San Gimignano" loading=lazy><img src="img/camion.jpg" width="600" height="399" alt="L’esterno della fonderia" loading=lazy></div></div></section>
+<section class="lega pad" id="leghe"><div class="wrap"><div class="capo"><h2>Quattro leghe,<br>quattro lavori</h2><p>Diteci dove lavorerà il pezzo e scegliamo insieme cosa mettere nell’alluminio.</p></div><dl><div><dt><b aria-hidden="true">Si</b>Silicio</dt><dd>Riempie bene lo stampo, anche dove le pareti sono sottili.</dd></div><div><dt><b aria-hidden="true">Mg</b>Magnesio</dt><dd>Resiste alla corrosione, anche in ambiente marino.</dd></div><div><dt><b aria-hidden="true">Cu</b>Rame</dt><dd>Per i pezzi che devono sopportare carichi importanti.</dd></div><div><dt><b aria-hidden="true">Ni</b>Nichel</dt><dd>Per chi lavora ad alte temperature.</dd></div></dl></div></section>
+<section class="cons pad" id="consegna"><div class="wrap" data-consegna><h2>Come lo volete ricevere?</h2><p class="big" data-frase role="status">Grezzo, lavorato, collaudato, verniciato o assemblato.</p><fieldset><legend class="sr">Stato di consegna dei getti</legend><label><input type="checkbox" value="sbavati e sabbiati"><span>Sbavato e sabbiato</span></label><label><input type="checkbox" value="lavorati a macchina"><span>Lavorato a macchina</span></label><label><input type="checkbox" value="collaudati a tenuta"><span>Collaudato a tenuta</span></label><label><input type="checkbox" value="verniciati"><span>Verniciato</span></label><label><input type="checkbox" value="assemblati"><span>Assemblato</span></label></fieldset><a class="btn" href="#contatti">Mandateci un disegno</a></div></section>
+<section class="contr pad"><div class="wrap two"><h2>Prima di partire, si controlla</h2><ul><li><h3>Composizione</h3><p>L’analisi spettrometrica dice esattamente cosa c’è nella lega.</p></li><li><h3>Resistenza</h3><p>Prove meccaniche e prove distruttive sui campioni.</p></li><li><h3>Integrità</h3><p>Controlli non distruttivi: il pezzo si verifica senza rovinarlo.</p></li><li><h3>ISO 9001</h3><p>Certificati dal 2007 per fusione e pressofusione su specifica del cliente.</p></li></ul></div></section>
+<section class="storia pad" id="storia"><div class="wrap g"><img src="img/sede.jpg" width="600" height="399" alt="La sede della fonderia a San Gimignano" loading=lazy><div><h2>In famiglia dal 1972</h2><ol><li><b>1958</b><p>L’inizio dell’attività.</p></li><li><b>1972</b><p>Diventa un’impresa familiare, con gli attuali soci.</p></li><li><b>1991</b><p>Nasce la Ortimini Fonderia Srl e la formatura passa da manuale ad automatica.</p></li><li><b>2007</b><p>Arriva la certificazione ISO 9001.</p></li></ol></div></div></section>
 <section class="faq pad"><div class="wrap two"><h2>Domande frequenti</h2><div><details><summary><h3>Partite dal nostro disegno?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Sì. Produciamo getti in lega di alluminio su specifica del cliente, per fusione in terra e per pressofusione.</p></details><details><summary><h3>Fate anche pezzi grandi?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Sì, con la formatura in terra manuale, che usiamo proprio per i getti di grande dimensione.</p></details><details><summary><h3>Ci consegnate il pezzo già lavorato?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Sì. Oltre al getto grezzo possiamo fornirlo lavorato, collaudato a tenuta, verniciato o assemblato.</p></details><details><summary><h3>Come controllate la qualità?</h3><svg class="i " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path stroke-linejoin="round" d="M19 9L12 15L5 9"/></svg></summary><p>Con prove distruttive e non distruttive, analisi spettrometriche e prove meccaniche. Abbiamo la certificazione ISO 9001 dal 2007.</p></details></div></div></section>
 <section class="end pad" id="contatti"><div class="wrap two even"><div><h2>Mandateci un disegno</h2><p class="lead">Descrivete il pezzo in due righe. Il disegno si allega all’email che si apre alla fine.</p><address>Ortimini Fonderia Srl<br>Via Fonte di Campaino 20/22, 53037 San Gimignano (Siena)<br><a href="tel:+390577945013">0577 945013</a><br><a href="mailto:vendite@fonderiaortimini.com">vendite@fonderiaortimini.com</a><br>Lunedì-venerdì, 9-13 e 15-18<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Ortimini+Fonderia+San+Gimignano" target="_blank" rel="noopener">Apri la mappa</a></address></div><form data-mail="vendite@fonderiaortimini.com" data-subject="Richiesta di offerta dal sito"><div class="field"><label for="nome">Nome e azienda</label><input id="nome" name="nome" type="text" required aria-describedby="nome-e" autocomplete='name'><span class="err" id="nome-e"></span></div><div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required aria-describedby="email-e" autocomplete='email'><span class="err" id="email-e"></span></div><div class="field"><label for="telefono">Telefono (facoltativo)</label><input id="telefono" name="telefono" type="tel" aria-describedby="telefono-e" autocomplete='tel'><span class="err" id="telefono-e"></span></div><div class="field"><label for="messaggio">Che pezzo vi serve? Misure, quantità, impiego</label><textarea id="messaggio" name="messaggio" rows="5" required aria-describedby="messaggio-e" ></textarea><span class="err" id="messaggio-e"></span></div><button class="btn">Mandateci un disegno</button><p role="status"></p></form></div></section>
 </main>
