@@ -1,0 +1,28 @@
+V='../shared/video/'; S='../shared/stock/'; I='img/'
+SITE=dict(
+ slug='spazio-arredo', schema='FurnitureStore', name='Spazio Arredo', legal_name='Spazio Arredo', title='Spazio Arredo · Mobili e consulenza d’interni a Poggibonsi',
+ description='Spazio Arredo a Poggibonsi: cucine, camere, soggiorni, divani e arredi su misura con la consulenza dell’interior designer Andrea Cellesi. Preventivi gratuiti.',
+ phone='0577 980714', email='info@spazioarredo.biz', street='Via Pisana 40', city='Poggibonsi', cap='53036', address='Via Pisana 40, 53036 Poggibonsi (SI)', piva='01323290526',
+ wordmark=('SPAZIO','ARREDO'), tagline='Interni a Poggibonsi',
+ nav=[('ambienti','Ambienti'),('consulenza','Consulenza'),('prezzi','Il prezzo giusto'),('idee','Idee'),('chi','Chi sono')], nav_cta='Preventivo gratuito',
+ theme=dict(display='Outfit', fonts=[('Outfit','600;800'),('Inter','400;500;600')], radius='26px',
+   light=dict(c1='#17505c',c2='#b3541e',c3='#f4c95d',deep='#123e48'), dark=dict(c1='#86c9d6',c2='#f39058',c3='#f6d47e',deep='#0c2a31')),
+ sections=[
+  dict(type='hero', eyebrow='Arredamento a Poggibonsi', h1='La tua casa, <em>vista prima</em>.', sub='Progetto, rendering e consulenza d’arredo: scegli cucine, camere e divani sapendo già come staranno da te.',
+       ctas=[('Sopralluogo e preventivo gratuiti','#contatti'),('Guarda gli ambienti','#ambienti')], poster=I+'soggiorno.jpg', facts=[('Dal 2011','a Poggibonsi'),('Rendering','personalizzati'),('Gratis','sopralluogo e preventivo')]),
+  dict(type='tiles', id='ambienti', h2='Un negozio, tutta la casa.', lead='E anche ufficio, contract e giardino.',
+       items=[dict(tag='Cucina',h3='Cucine',p='Moderne o classiche, progettate sulla tua stanza.',img=I+'cucina.jpg',href='#idee'),
+              dict(tag='Giorno',h3='Soggiorni e divani',p='Librerie, tavoli, sedie e divani da provare nei tessuti.',img=I+'divano.jpg',href='#idee'),
+              dict(tag='Notte',h3='Camere e camerette',p='Letti, armadi, materassi e reti.',img=I+'camera.jpg',href='#idee'),
+              dict(tag='Su misura',h3='Arredi su misura',p='Quando lo spazio è difficile, il mobile si adatta.',img=I+'armadio.jpg',href='#consulenza')]),
+  dict(type='split', id='consulenza', eyebrow='Consulenza d’arredo', h2='Prima il progetto, poi i mobili.', img=I+'boiserie.jpg', alt='Soggiorno con pareti in legno e divano chiaro', lead='Vengo a vedere la casa, preparo un progetto con immagini realistiche e scegliamo insieme colori e materiali. Il montaggio è affidato a personale qualificato.',
+       checks=['Sopralluogo gratuito','Progetti e rendering personalizzati','Ante, colori e tessuti da toccare con mano','Montaggio qualificato']),
+  dict(type='cards', id='prezzi', eyebrow='Il prezzo giusto', h2='Niente grande mostra, niente costi in più.', items=[('Meno spese fisse','Non devo mantenere migliaia di metri quadrati di esposizione, e il prezzo ne tiene conto.'),('Campioni veri','In negozio trovi ante, campioni colore, tessuti e materiali.'),('Un solo referente','Parli sempre con chi ha disegnato il tuo progetto.')]),
+  dict(type='gallery', id='idee', eyebrow='Idee per la tua casa', h2='Trova il tuo stile.', items=[(I+'cucina-verde.jpg','Cucina bicolore'),(I+'cucina-bianca.jpg','Cucina bianca con isola'),(I+'cucina-legno.jpg','Cucina in tonalità naturali'),(I+'salotto.jpg','Salotto in tonalità calde'),(I+'salotto-chiaro.jpg','Divano e poltrona'),(I+'pranzo.jpg','Zona pranzo')]),
+  dict(type='chips', eyebrow='Cosa trovi', h2='Dalla cucina al giardino.', items=['Cucine','Camere','Camerette','Soggiorni','Divani','Tavoli e sedie','Materassi e reti','Arredo bagno','Complementi','Ufficio','Contract','Giardino']),
+  dict(type='split', rev=True, id='chi', eyebrow='Chi sono', h2='Andrea Cellesi, interior designer.', img=I+'pranzo.jpg', alt='Zona pranzo moderna con cucina scura', lead='Ho aperto Spazio Arredo nel 2011, dopo circa vent’anni di esperienza nelle mostre di arredamento della zona. Seguo ogni cliente di persona, dall’idea al montaggio.',
+       checks=['In Via Pisana 40 a Poggibonsi','Consulenza per casa, ufficio e contract']),
+  dict(type='contact', h2='Mostrami la tua stanza.', p='Una pianta, qualche foto o anche solo un’idea: il preventivo è gratuito.', poster=I+'salotto.jpg', video=V+'tuscany-vineyards-landscape.mp4',
+       info=[('Telefono','<a href="tel:+390577980714">0577 980714</a>'),('Cellulare','<a href="tel:+393939523702">393 9523702</a>'),('Email','<a href="mailto:info@spazioarredo.biz">info@spazioarredo.biz</a>'),('Negozio','Via Pisana 40, Poggibonsi (SI)')],
+       options=['Cucina','Soggiorno o divano','Camera o cameretta','Arredo completo','Ufficio o contract','Altro'], placeholder='Devo arredare un soggiorno di 25 m²…', submit='Richiedi il preventivo'),
+ ])
