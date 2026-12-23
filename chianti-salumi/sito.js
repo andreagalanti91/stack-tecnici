@@ -7,7 +7,7 @@
   var nav = $('.nav'), burger = $('.burger'), menu = $('#menu');
   function apri(si) {
     nav.classList.toggle('aperta', si); menu.classList.toggle('open', si); menu.inert = !si; burger.setAttribute('aria-expanded', si);
-    d.documentElement.style.overflow = si ? 'hidden' : '';
+    d.documentElement.style.overflow = si ? 'hidden' : ''; $$('main,footer').forEach(function (x) { x.inert = si; });
   }
   if (burger) {
     menu.inert = true;
@@ -22,7 +22,7 @@
     if (menu && menu.classList.contains('open')) { apri(false); burger.focus(); }
     tendine.forEach(function (t) { if (t.open) { t.open = false; $('summary', t).focus(); } });
   });
-  d.addEventListener('click', function (e) { tendine.forEach(function (t) { if (t.open && !t.contains(e.target)) t.open = false; }); });
+  d.addEventListener('click', function (e) { tendine.forEach(function (t) { if (t.open && (!t.contains(e.target) || e.target.closest('a'))) t.open = false; }); });
   tendine.forEach(function (t) { t.addEventListener('focusout', function (e) { if (e.relatedTarget && !t.contains(e.relatedTarget)) t.open = false; }); });
 
   /* Video: si caricano vicino allo schermo, vanno solo quando si vedono */
@@ -39,8 +39,8 @@
   });
 
   /* Moduli: controllo dei campi e preparazione dell'email */
-  var T = d.documentElement.lang === 'en' ? { vuoto: 'Fill in this field.', mail: 'Check the address: something like name@company.com.', ok: 'Your email app is opening with the message ready. If nothing happens, write to ' }
-    : { vuoto: 'Compila questo campo.', mail: 'Controlla l’indirizzo: serve qualcosa come nome@azienda.it.', ok: 'Si apre il tuo programma di posta con il messaggio pronto. Se non succede nulla, scrivi a ' };
+  var T = d.documentElement.lang === 'en' ? { vuoto: 'Fill in this field.', mail: 'Check the address: something like name@company.com.', ok: 'Your email app is opening with the message ready. If nothing happens, copy the message and send it to ', copia: 'Copy the message', fatto: 'Copied' }
+    : { vuoto: 'Compila questo campo.', mail: 'Controlla l’indirizzo: serve qualcosa come nome@azienda.it.', ok: 'Si apre il tuo programma di posta con il messaggio pronto. Se non succede nulla, copia il messaggio e mandalo a ', copia: 'Copia il messaggio', fatto: 'Copiato' };
   function errore(c) {
     var t = c.required && !c.value.trim() ? T.vuoto : c.type === 'email' && c.value && !/^\S+@\S+\.\S{2,}$/.test(c.value) ? T.mail : '', s = d.getElementById(c.id + '-e');
     if (s) s.textContent = t; if (t) c.setAttribute('aria-invalid', 'true'); else c.removeAttribute('aria-invalid'); return t;
@@ -56,6 +56,10 @@
       if (f.dataset.allegato && window[f.dataset.allegato]) righe.push('', window[f.dataset.allegato]());
       location.href = 'mailto:' + f.dataset.mail + '?subject=' + encodeURIComponent(f.dataset.oggetto) + '&body=' + encodeURIComponent(righe.join('\n'));
       $('.stato', f).textContent = T.ok + f.dataset.mail + '.';
+      /* Chi usa la posta dal browser non ha un programma che si apre: può copiare tutto */
+      var c = $('.copia', f); if (!c) { c = d.createElement('button'); c.type = 'button'; c.className = 'copia'; f.appendChild(c); }
+      c.textContent = T.copia; c.hidden = !navigator.clipboard;
+      c.onclick = function () { navigator.clipboard.writeText(righe.join('\n')).then(function () { c.textContent = T.fatto; }); };
     });
   });
 
