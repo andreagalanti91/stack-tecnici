@@ -38,6 +38,20 @@ Un sito per azienda, ognuno nella sua cartella. Pronto per GitHub Pages: carica 
 
 `shared/` contiene video (Mixkit, solo clip con "Mixkit Stock Video Free License", valida per uso commerciale: la "Restricted License" è solo per uso personale, quindi va controllata la pagina di ogni clip) e foto stock (Unsplash) usati da più siti. Le foto in `<cartella>/img/` vengono dai siti attuali delle aziende.
 
+## GVM, Lucas Moulding, Officine Italiana Compositi, Pettini e Simec
+Home page per aziende tra 1 e 10 milioni di fatturato: `gvm/`, `lucas-moulding/`, `italiana-compositi/`, `pettini/`, `simec/`. Un generatore per sito in `_generatore/grandi/`, il movimento di ogni pagina in `<cartella>/sito.js`. `shared/js/tre.js` contiene gli attrezzi WebGL comuni.
+
+- Foto, testi e dati vengono dai siti attuali. Per Lucas Moulding le sezioni dei nove profili sono ricalcate dai disegni del loro catalogo e le finiture dalle foto dei campioni.
+- Video Mixkit con licenza gratuita a uso commerciale: GVM 4069, 1280, 2186, 2716, 570; Lucas 5197, 772, 39690, 776, 39696; Compositi 39917, 65, 2230; Pettini 39690, 3463, 1960, 2252; Simec 43603, 2250, 4319.
+- Da confermare con le aziende: i listini PDF di GVM (sono del 2010-2014), il minimo d'ordine e le finiture di Lucas Moulding, i partner di Officine Italiana Compositi, gli abbinamenti lavorazione/filtro di Pettini, i dati delle opere di Simec. Il filmato della diga in apertura di Simec è illustrativo e lo dice in pagina.
+
+## LCM, Mugnaini Agricoltura, CMC, T.C.S. e Lombardini Ferruccio
+Solo la home: `lcm-lamiere/`, `mugnaini-agricoltura/`, `cmc-verniciature/`, `tcs-officina/`, `lombardini-ferruccio/`. Un generatore per sito in `_generatore/medie/` (`lcm.py`, `mugnaini.py`, `cmc.py`, `tcs.py`, `lombardini.py`) e la scena 3D in `<cartella>/sito.js`. `shared/js/three-siti.min.js` è three.js 0.188 (licenza MIT) ridotto ai pezzi usati, `shared/js/scene3d.js` prepara luci, misure e animazioni di pagina. `moto.py` aggiunge il pulsante "Attiva le animazioni" per chi ha "riduci movimento".
+
+- Foto, testi e dati vengono dai siti attuali delle aziende, con i testi riscritti.
+- Video da Mixkit con licenza gratuita a uso commerciale: CMC 51810, 51823, 51801; LCM 3463, 2244, 2247; T.C.S. 2236, 2252, 2238, 2241; Lombardini 2233, 3463; Mugnaini 827, 2851, 3006, 4070, 4881. Il filmato YouTube di CMC è il loro e si carica solo se richiesto.
+- Da confermare con le aziende: i prezzi di noleggio di Mugnaini (listino del 2019) e la garanzia di cinque anni sull'X7.618, i materiali e gli spessori di LCM, le misure delle macchine T.C.S.
+
 ## Prima di mandarli online davvero
 - Ogni pagina ha `noindex`: Google non la indicizza finché è una proposta. Toglilo quando il cliente firma e il sito va sul suo dominio.
 - Il modulo contatti apre l'email del visitatore (mailto). Se vuoi che invii davvero, collega Formspree o simili.
@@ -75,3 +89,10 @@ Stesso sistema: un generatore per sito in `_generatore/medie/` e l'apertura inte
 - Le foto vengono dai siti attuali delle aziende. Nel Colorificio la foto che il visitatore sceglie dal proprio dispositivo resta nel browser: non viene inviata.
 - Video da Mixkit con licenza gratuita a uso commerciale: Granital 1709, Arredomec 2251, Manganelli 4208, Galigani 3891, Palazzoni 2234, Maep 2248, Colorificio 2296, Medea 2448, Vetrotecnica 2007, Diemig 2241.
 - Da confermare con le aziende: misure e modelli delle macchine (Palazzoni, Diemig, Galigani), che vengono dai loro siti attuali.
+
+## Roofy, Unibloc, L.G.M., Casa della Cornice ed Ecos
+Solo la home, con lo stesso sistema: un generatore per sito in `_generatore/medie/` (`cornice.py` scrive `casa-della-cornice/`) e la scena 3D in `<cartella>/sito.js`. `_generatore/medie/fermo.py` contiene l'immagine che sostituisce la scena senza WebGL, senza JavaScript o con "riduci movimento". In quest'ultimo caso un pulsante permette di accendere le animazioni per quella visita.
+
+- Foto e dati di Roofy, Unibloc e L.G.M. vengono dai loro siti attuali, con i testi riscritti. Le foto di Casa della Cornice erano troppo piccole: quelle d'ambiente sono di Pexels (16641359, 11643074, 16746357, 5137775). Il sito di Ecos è "in costruzione": testi da fonti pubbliche, foto di Pexels (3806781, 6546299, 2967770).
+- Video da Mixkit con licenza gratuita a uso commerciale: Roofy 2716, L.G.M. 4149 e 2861, Casa della Cornice 39690, 772, 39689, 39694. Video da Pexels: Roofy 3196563, Unibloc 15920905 e 5526255, Ecos 3192259, 3195440, 5598972.
+- Da confermare con le aziende: la resistenza al vento di Roofy (275 km/h nelle domande frequenti, 280 nella scheda), la superficie coperta di L.G.M. (il loro sito dà due valori, la pagina usa solo i 20.000 m² totali), i dati di Ecos (superficie e capacità dell'impianto, autorizzazioni), presi da documenti pubblici.
