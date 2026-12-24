@@ -59,7 +59,7 @@ Solo la home: `lcm-lamiere/`, `mugnaini-agricoltura/`, `cmc-verniciature/`, `tcs
 ## Agriserv e Isvea (siti completi)
 Siti istituzionali con tutte le pagine: `agriserv/` (15 pagine) e `isvea/` (23 pagine), entrambi con una pagina in inglese. I generatori sono in `_generatore/completi/`: `telaio.py`, `base.css` e `base.js` sono comuni ai due siti, `agriserv.py` e `isvea.py` contengono le pagine, `isvea_dati.py` le analisi, le zone di ritiro e le notizie. Rigenerare: `python3 _generatore/completi/agriserv.py` e `python3 _generatore/completi/isvea.py`.
 
-- Movimento minimo: non usano `shared/js/moto.js`. I filmati partono da soli, anche con "riduci movimento", e ognuno ha il pulsante per fermarlo; la scelta vale per tutto il sito. Con il risparmio dati resta l'immagine.
+- Movimento minimo. I filmati partono da soli e ognuno ha il pulsante per fermarlo. Sui dispositivi troppo vecchi e con il risparmio dati resta l'immagine (`shared/js/moto.js`).
 - I moduli preparano un messaggio nel programma di posta di chi scrive: per l'invio diretto serve un servizio a parte.
 - Testi, dati e foto dei cantieri e del laboratorio vengono dai siti attuali. I dati dei cloni di vite vengono dalle schede Tos.Co.Vit dell'Università di Pisa.
 - Filmati Pexels, licenza gratuita anche per uso commerciale. Agriserv: 27110506, 32844402, 35647500, 9101576, 4706797, 5739716, 8150144. Isvea: 4061837, 13098884, 7283374, 4121894, 8940765, 8852698, 5537825, 7686963, 3119659.
@@ -67,12 +67,12 @@ Siti istituzionali con tutte le pagine: `agriserv/` (15 pagine) e `isvea/` (23 p
 - Da confermare con le aziende: per Agriserv il periodo a cui si riferiscono le 800.000 barbatelle; per Isvea il numero di accreditamento (0390 L sul certificato ACCREDIA, 00347 sul sito attuale), i calendari di ritiro e le informative privacy.
 
 ## Animazioni
-`shared/js/moto.js` decide per tutti i siti. Le animazioni partono da sole, anche con "riduci movimento" attivo sul dispositivo: in quel caso accanto al logo c'è il pulsante per fermarle. La pagina resta ferma, con il pulsante per accenderle, se:
+`shared/js/moto.js` decide per tutti i siti. Le animazioni partono da sole, anche con "riduci movimento" attivo sul dispositivo. Non c'è un pulsante per fermarle o riaccenderle. La pagina resta ferma se:
 - il browser è vecchio, è attivo il risparmio dati, o computer e telefono hanno poca memoria e pochi processori;
 - la pagina ha una scena 3D (`data-3d` sullo script) e manca WebGL2 o una vera scheda grafica;
 - la pagina 3D, appena caricata, va sotto i 20 fotogrammi al secondo.
 
-La scelta fatta con il pulsante è ricordata sito per sito. Nei CSS e negli script si continua a usare `prefers-reduced-motion`: `moto.js` cambia solo la risposta.
+Nei CSS e negli script si continua a usare `prefers-reduced-motion`: `moto.js` cambia solo la risposta.
 
 ## Prima di mandarli online davvero
 - Ogni pagina ha `noindex`: Google non la indicizza finché è una proposta. Toglilo quando il cliente firma e il sito va sul suo dominio.
@@ -113,7 +113,7 @@ Stesso sistema: un generatore per sito in `_generatore/medie/` e l'apertura inte
 - Da confermare con le aziende: misure e modelli delle macchine (Palazzoni, Diemig, Galigani), che vengono dai loro siti attuali.
 
 ## Roofy, Unibloc, L.G.M., Casa della Cornice ed Ecos
-Solo la home, con lo stesso sistema: un generatore per sito in `_generatore/medie/` (`cornice.py` scrive `casa-della-cornice/`) e la scena 3D in `<cartella>/sito.js`. `_generatore/medie/fermo.py` contiene l'immagine che sostituisce la scena senza WebGL, senza JavaScript o con "riduci movimento". In quest'ultimo caso un pulsante permette di accendere le animazioni per quella visita.
+Solo la home, con lo stesso sistema: un generatore per sito in `_generatore/medie/` (`cornice.py` scrive `casa-della-cornice/`) e la scena 3D in `<cartella>/sito.js`. `_generatore/medie/fermo.py` contiene l'immagine che sostituisce la scena senza WebGL, senza JavaScript o su un dispositivo troppo vecchio.
 
 - Foto e dati di Roofy, Unibloc e L.G.M. vengono dai loro siti attuali, con i testi riscritti. Le foto di Casa della Cornice erano troppo piccole: quelle d'ambiente sono di Pexels (16641359, 11643074, 16746357, 5137775). Il sito di Ecos è "in costruzione": testi da fonti pubbliche, foto di Pexels (3806781, 6546299, 2967770).
 - Video da Mixkit con licenza gratuita a uso commerciale: Roofy 2716, L.G.M. 4149 e 2861, Casa della Cornice 39690, 772, 39689, 39694. Video da Pexels: Roofy 3196563, Unibloc 15920905 e 5526255, Ecos 3192259, 3195440, 5598972.

@@ -84,10 +84,6 @@ class Sito:
         menu = ''.join(voce(c, n) for c, n in self.voci)
         num = ''.join(c for c in self.tel if c.isdigit())
         icona = f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='10' fill='{self.tema}'/><text x='32' y='43' font-family='Arial,sans-serif' font-size='{30 if len(self.sigla) < 3 else 23}' font-weight='700' fill='#fff' text-anchor='middle'>{self.sigla}</text></svg>"
-        chiave = f'moto:{self.cartella}'
-        # La scelta "ferma le animazioni" di moto.js è per pagina: qui la si porta su tutte le pagine del sito.
-        porta = ("(function(){try{var s=localStorage,p='moto:'+location.pathname.replace(/index\\.html$/,''),k='" + chiave + "',v=s.getItem(k);if(v!==null)s.setItem(p,v);"
-                 "addEventListener('pagehide',function(){var n=s.getItem(p);if(n!==null)s.setItem(k,n)})}catch(e){}})()")
         # La prima immagine della pagina, se è il fermo di un video, si chiede subito al server.
         fermo = re.search(r'preload="metadata" poster="@([^"]+)"', corpo)
         prima = f'\n<link rel="preload" as="image" href="{su}{fermo[1][1:]}" fetchpriority="high">' if fermo else ''
@@ -115,7 +111,6 @@ class Sito:
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?{self.caratteri}&display=swap">
 <link rel="stylesheet" href="{su}stile.css">{prima}
 <script type="application/ld+json">{json.dumps(dict({'@context': 'https://schema.org'}, **self.ld), ensure_ascii=False)}</script>
-<script>{porta}</script>
 <script src="{su}../shared/js/moto.js"></script>
 <script src="{su}sito.js" defer></script>
 </head>

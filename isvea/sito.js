@@ -1,9 +1,7 @@
 (function () {
   'use strict';
   var d = document, b = d.body, $ = function (s, r) { return (r || d).querySelector(s); }, $$ = function (s, r) { return [].slice.call((r || d).querySelectorAll(s)); };
-  var sito = b.dataset.sito, en = d.documentElement.lang === 'en';
-  function leggi(k) { try { return localStorage.getItem(sito + ':' + k); } catch (e) { return null; } }
-  function scrivi(k, v) { try { localStorage.setItem(sito + ':' + k, v); } catch (e) { /* memoria del browser spenta: la scelta vale per questa pagina */ } }
+  var en = d.documentElement.lang === 'en';
 
   /* Menu: tendine su computer, pannello su telefono */
   var menu = $('#menu'), burger = $('.burger'), tend = $$('.tendina>button');
@@ -20,9 +18,9 @@
   });
   matchMedia('(min-width:1121px)').addEventListener('change', function () { pannello(false); chiudi(); });
 
-  /* Filmati: partono da soli quando si vedono. Chi li ferma li ritrova fermi in tutto il sito.
-     Con il risparmio dati attivo resta l'immagine e il filmato si carica solo su richiesta. */
-  var fermi = leggi('video') === 'fermi' || !!(navigator.connection && navigator.connection.saveData), video = [];
+  /* Filmati: partono da soli quando si vedono. Il pulsante su ciascuno li ferma nella pagina aperta.
+     Con dispositivi vecchi o risparmio dati (classe "calmo", vedi moto.js) resta l'immagine e il filmato si carica solo su richiesta. */
+  var fermi = d.documentElement.classList.contains('calmo'), video = [];
   function stato(o, va) { o.btn.classList.toggle('fermo', !va); o.btn.setAttribute('aria-label', va ? (en ? 'Pause video' : 'Ferma il filmato') : (en ? 'Play video' : 'Avvia il filmato')); }
   function avvia(o) {
     if (!o.v.src) o.v.src = o.src + (innerWidth * Math.min(devicePixelRatio, 2) > 1400 ? '' : '-m') + '.mp4';
@@ -37,7 +35,7 @@
     o.v.addEventListener('playing', function () { stato(o, true); });
     o.v.addEventListener('pause', function () { stato(o, false); });
     o.btn.addEventListener('click', function () {
-      fermi = !o.v.paused; scrivi('video', fermi ? 'fermi' : 'attivi');
+      fermi = !o.v.paused;
       if (fermi) video.forEach(function (k) { k.v.pause(); }); else avvia(o);
     });
     if (oss) oss.observe(x);

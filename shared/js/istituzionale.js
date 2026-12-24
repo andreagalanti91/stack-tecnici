@@ -5,11 +5,6 @@
   var d = document, h = d.documentElement, calmo = h.classList.contains('calmo');
   var $ = function (s, r) { return (r || d).querySelector(s); }, $$ = function (s, r) { return [].slice.call((r || d).querySelectorAll(s)); };
 
-  /* La scelta "ferma/attiva le animazioni" vale per tutte le pagine del sito */
-  d.addEventListener('click', function (ev) {
-    if (ev.target.closest && ev.target.closest('.moto')) try { localStorage.setItem('moto:' + d.body.dataset.sito, calmo ? '1' : '0'); } catch (x) {}
-  }, true);
-
   /* Menu */
   var nav = $('.nav'), apri = $('.nav-apri'), menu = $('#menu');
   function chiudiVoci(tranne) { $$('.voce-b[aria-expanded="true"]').forEach(function (b) { if (b !== tranne) b.setAttribute('aria-expanded', 'false'); }); }
