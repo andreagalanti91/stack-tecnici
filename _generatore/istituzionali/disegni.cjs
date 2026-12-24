@@ -1,4 +1,5 @@
-/* Esporta le immagini delle cornici disegnate da cornice.js. Uso: node disegni.cjs (dopo orsi.py, che scrive orsi-cornici/cornice.js) */
+/* Esporta le immagini delle cornici disegnate da cornice.js. Uso: node disegni.cjs (dopo orsi.py, che scrive orsi-cornici/cornice.js).
+   Con dei nomi ridisegna solo quelle finiture: node disegni.cjs ulivo mogano */
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
 const D = path.join(__dirname, '../../orsi-cornici'), out = (n, u) => fs.writeFileSync(path.join(D, 'img', n), Buffer.from(u.split(',')[1], 'base64'));
 (async () => {
@@ -18,9 +19,13 @@ const D = path.join(__dirname, '../../orsi-cornici'), out = (n, u) => fs.writeFi
     g.save(); g.beginPath(); g.rect(m + T, 0, W, H - m - T); g.clip(); g.shadowColor = 'rgba(0,0,0,.45)'; g.shadowBlur = 26; g.shadowOffsetX = 12; g.fillRect(m, -100, T, H + 200); g.restore();
     g.drawImage(c, m, H - m - 1500); return o.toDataURL('image/webp', .86);
   }, [prof, fin, W, H]);
+  const gole = ['ulivo', 'mogano', 'pioppo'], fin = f => angolo(f === 'verdeoro' ? 'cassetta' : gole.includes(f) ? 'gola' : 'classica', f, 1400, 1000);
+  const piccola = u => p.evaluate(async u => { const i = new Image(); i.src = u; await i.decode(); const o = document.createElement('canvas'); o.width = 640; o.height = Math.round(640 * i.height / i.width); const g = o.getContext('2d'); g.imageSmoothingQuality = 'high'; g.drawImage(i, 0, 0, o.width, o.height); return o.toDataURL('image/webp', .8); }, u);
+  const soli = process.argv.slice(2);
+  if (soli.length) { for (const f of soli) { const u = await fin(f); out(`f-${f}.webp`, u); out(`f-${f}-m.webp`, await piccola(u)); } return b.close(); }
   const usi = { piatto: 'nero', bisello: 'rovere', gola: 'oro', toro: 'noce', rovescio: 'argento', gradini: 'gesso', cassetta: 'verdeoro', classica: 'oro' };
   for (const k in usi) out(`p-${k}.webp`, await angolo(k, usi[k], 1200, 900));
-  for (const f of ['rovere', 'noce', 'nero', 'gesso', 'verde', 'bolo', 'oro', 'argento', 'verdeoro']) out(`f-${f}.webp`, await angolo(f === 'verdeoro' ? 'cassetta' : 'classica', f, 1400, 1000));
+  for (const f of ['rovere', 'noce', 'nero', 'gesso', 'verde', 'bolo', 'oro', 'argento', 'verdeoro', ...gole]) out(`f-${f}.webp`, await fin(f));
   /* tre cornici per la home */
   out('esempi.webp', await p.evaluate(async (F) => {
     const o = document.createElement('canvas'), g = o.getContext('2d'); o.width = 1800; o.height = 1500;

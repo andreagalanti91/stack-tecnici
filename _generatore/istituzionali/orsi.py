@@ -50,7 +50,7 @@ def pagina(titolo, descrizione, corpo, og='angolo.webp', script='', dati=None):
 <div><h2>{t('Catalogo', 'Range')}</h2><ul>{lista(['prodotti', 'profili', 'finiture', 'componi'])}</ul></div>
 <div><h2>{t('Informazioni', 'Information')}</h2><ul>{lista(['azienda', 'professionisti', 'guida', 'export'])}</ul></div>
 <div><h2>{t('Sede', 'Address')}</h2><ul><li><a href="{MAPPA}" rel="noopener">Via Torino 2<br>50052 Certaldo (FI){t('', ', Italy')}</a></li><li><a href="tel:{TEL_L}">{t(TEL, '+39 ' + TEL)}</a></li>{lista(['contatti'])}</ul></div></div>
-<div class="fondo"><p>Orsi Cornici S.r.l. {t('P.IVA', 'VAT no.')} 04898760485. {t('Foto e video di ambientazione sono immagini illustrative.', 'Setting photos and videos are illustrative.')}</p><p><a href="{s.link('privacy')}">Privacy</a></p></div>
+<div class="fondo"><p>Orsi Cornici S.r.l. {t('P.IVA', 'VAT no.')} 04898760485. {t('Capitale sociale 46.800 €.', 'Share capital €46,800.')} {t('Foto e video di ambientazione sono immagini illustrative.', 'Setting photos and videos are illustrative.')}</p><p><a href="{s.link('privacy')}">Privacy</a></p></div>
 </div></footer>
 {script}
 </body>
@@ -131,6 +131,8 @@ def azienda():
 <tr><th scope="row">{t('Attività', 'Business')}</th><td>{t('Produzione e distribuzione di aste e cornici in legno', 'Manufacture and distribution of wooden mouldings and frames')}</td></tr>
 <tr><th scope="row">{t('Sede', 'Address')}</th><td>Via Torino 2, 50052 Certaldo (FI){t('', ', Italy')}</td></tr>
 <tr><th scope="row">{t('Partita IVA', 'VAT number')}</th><td>IT 04898760485</td></tr>
+<tr><th scope="row">{t('Capitale sociale', 'Share capital')}</th><td>{t('46.800 €', '€46,800')}</td></tr>
+<tr><th scope="row">{t('Mercati', 'Markets')}</th><td>{t('Italia, Stati Uniti, Canada', 'Italy, United States, Canada')}</td></tr>
 <tr><th scope="row">{t('Telefono', 'Phone')}</th><td><a href="tel:{TEL_L}">+39 {TEL}</a></td></tr></tbody></table></div></section>
 <section><div class="w due"><div class="a5 sp"><h2>{t('In Valdelsa, tra Firenze e Siena', 'In the Valdelsa, between Florence and Siena')}</h2><p>{t('Certaldo è il paese di Boccaccio e una terra di falegnami e di mobilifici. Qui il legno è un mestiere di zona: le competenze si trovano a pochi chilometri.', 'Certaldo is Boccaccio’s town, in a land of joiners and furniture makers. Woodworking is a local trade here, and the skills are a few kilometres away.')}</p><a class="lk" href="{MAPPA}" rel="noopener">{t('Apri la mappa', 'Open the map')}{FRECCIA}</a></div>
 <figure class="da7">{s.img('antiche', t('Cornici antiche appoggiate una sull’altra', 'Old frames leaning on one another'), '(max-width:1000px) 100vw, 48vw', 'r43')}</figure></div></section>
@@ -182,11 +184,15 @@ def profili():
 ''' + chiusura(t('Cerchi una sezione che qui non c’è?', 'Looking for a section you don’t see here?'), t('Chiedi il catalogo aggiornato o descrivici il profilo che hai in mente.', 'Ask for the current catalogue or describe the profile you have in mind.')), 'p-classica.webp')
 
 
+PIALLACCI = ('ulivo', 'mogano', 'pioppo')
 TESTI_FIN = {
     'verdeoro': ('Bordi in foglia e fregio dipinto. Il contrasto più ricco, nato per la sezione a cassetta.', 'Leaf on the edges, paint on the frieze. The richest contrast, made for the cassetta section.'),
     'oro': ('Calda, piena di riflessi. Con la luce radente si vedono le giunte tra una foglia e l’altra.', 'Warm and full of reflections. In raking light you can see the joints between leaves.'),
     'rovere': ('Vena in vista e tono chiaro. Sta bene con passe-partout bianchi e arredi nordici.', 'Visible grain in a light tone. It suits white mats and Nordic interiors.'),
     'noce': ('Bruno caldo, con la vena ancora leggibile. Per interni classici e studi.', 'Warm brown with the grain still showing. For classic interiors and studies.'),
+    'ulivo': ('Vene scure e irregolari su fondo dorato. Ogni tratto è diverso, quindi la sezione può restare semplice.', 'Dark, irregular grain on a golden ground. Every stretch is different, so the section can stay simple.'),
+    'mogano': ('Rosso bruno e vena sottile. Con libri, ottone e quadri dai toni scuri.', 'Red brown with a fine grain. With books, brass and dark-toned pictures.'),
+    'pioppo': ('Chiarissimo e quasi senza disegno. Lascia tutto lo spazio a stampe e fotografie.', 'Very pale with almost no figure. It leaves all the room to prints and photographs.'),
     'argento': ('Più fredda dell’oro, più discreta. Con fotografie in bianco e nero e specchi.', 'Cooler and quieter than gold. For black and white photography and mirrors.'),
     'nero': ('Il bordo netto delle gallerie. Fa sembrare i bianchi più bianchi.', 'The crisp edge of galleries. It makes whites look whiter.'),
     'gesso': ('Quasi il colore della parete. La sezione si legge solo dalle ombre.', 'Almost the colour of the wall. You read the section through its shadows alone.'),
@@ -199,11 +205,12 @@ def finiture():
     i = 0 if s.lang == 'it' else 1
     voci = ''
     for k in TESTI_FIN:
-        prof = 'cassetta' if k == 'verdeoro' else 'classica'
+        prof = 'cassetta' if k == 'verdeoro' else 'gola' if k in PIALLACCI else 'classica'
         voci += f'<li id="{k}">{s.img("f-" + k, t("Angolo di cornice", "Frame corner") + ": " + nome_finitura(k), '(max-width:760px) 50vw, 32vw')}<h3>{nome_finitura(k)}</h3><p>{TESTI_FIN[k][i]}</p>{s.freccia("componi", t("Provala", "Try it"), f"?profilo={prof}&amp;finitura={k}")}</li>'
-    return pagina(t('Finiture: legno, laccati, foglia', 'Finishes: wood, lacquer, leaf'), t('Legno naturale, tinte, laccati e foglia: nove famiglie di finitura per le cornici, con gli abbinamenti che funzionano.', 'Natural wood, stains, lacquers and leaf: nine finish families for frames, with the pairings that work.'),
-        apre(t('La finitura decide la stanza', 'The finish decides the room'), t('Nove famiglie per orientarsi. Le immagini sono disegnate al computer: per il colore esatto chiedi un campione.', 'Nine families to find your way. The images are computer drawn: ask for a sample to see the exact colour.')) + f'''
-<section class="stretta"><div class="w"><h2 class="sr">{t('Le nove finiture', 'The nine finishes')}</h2><ul class="finiture">{voci}</ul></div></section>
+    return pagina(t('Finiture: legno, piallacci, laccati, foglia', 'Finishes: wood, veneer, lacquer, leaf'), t('Legno naturale, piallacci, tinte, laccati e foglia: dodici famiglie di finitura per le cornici, con gli abbinamenti che funzionano.', 'Natural wood, veneers, stains, lacquers and leaf: twelve finish families for frames, with the pairings that work.'),
+        apre(t('La finitura decide la stanza', 'The finish decides the room'), t('Dodici famiglie per orientarsi. Le immagini sono disegnate al computer: per il colore esatto chiedi un campione.', 'Twelve families to find your way. The images are computer drawn: ask for a sample to see the exact colour.')) + f'''
+<section class="stretta"><div class="w"><h2 class="sr">{t('Le dodici finiture', 'The twelve finishes')}</h2><ul class="finiture">{voci}</ul></div></section>
+<section class="salvia"><div class="w due"><div class="a5 sp"><h2>{t('Che cos’è il piallaccio', 'What veneer is')}</h2></div><div class="da7 sp"><p class="guida">{t('Un foglio sottile di legno vero, incollato sull’asta. Si vede e si tocca il legno pregiato, mentre sotto lavora un legno più stabile.', 'A thin sheet of real wood glued to the moulding. You see and touch the fine wood, while a more stable wood does the work underneath.')}</p><p>{t('Rende meglio sulle sezioni con superfici ampie e curve dolci: piatto, bisello, gola. Sugli spigoli stretti il foglio fatica a piegarsi, e conviene una tinta.', 'It works best on sections with broad surfaces and gentle curves: flat, bevel, scoop. On tight edges the sheet struggles to bend, and a stain is the better choice.')}</p>{s.freccia('componi', t('Prova l’ulivo su una gola', 'Try olive on a scoop'), '?profilo=gola&amp;finitura=ulivo')}</div></div></section>
 <section class="piena">{s.video('venatura', t('Venatura del legno in primo piano', 'Wood grain in close-up'))}</section>
 <section><div class="w due"><div class="a5 sp"><h2>{t('Tre regole che non tradiscono', 'Three rules that hold')}</h2></div>
 <ol class="passi da7"><li><div><h3>{t('Guarda i toni del quadro, non quelli del divano', 'Match the picture, not the sofa')}</h3><p>{t('La cornice resta con l’opera. Riprendi un colore secondario dell’immagine, mai il più acceso.', 'The frame stays with the artwork. Pick up a secondary colour in the image, never the brightest.')}</p></div></li>
@@ -306,7 +313,7 @@ def export():
         conv = conv.replace('.', ',')
     doc = [(t('Imballo in legno', 'Wood packaging'), t('Pallet e casse devono essere trattati e marchiati secondo lo standard ISPM 15. Vale per Stati Uniti, Canada e molti altri Paesi.', 'Pallets and crates must be treated and stamped to the ISPM 15 standard. This applies to the United States, Canada and many other countries.')),
            (t('Dichiarazione Lacey Act', 'Lacey Act declaration'), t('Per gli Stati Uniti chi importa dichiara specie e origine del legno. Le voci 4409 e 4414 sono tra quelle comprese. Chiedi questi dati insieme all’offerta.', 'For the United States the importer declares the species and origin of the wood. Headings 4409 and 4414 are among those covered. Ask for these details with your quote.')),
-           (t('Resa e trasporto', 'Incoterm and transport'), t('Indica porto o indirizzo di arrivo, resa preferita e se hai già uno spedizioniere.', 'State the port or delivery address, your preferred Incoterm and whether you already have a forwarder.')),
+           (t('Resa e trasporto', 'Incoterm and transport'), t('Via mare la merce parte da Livorno, La Spezia o Genova. Indica porto o indirizzo di arrivo, resa preferita e se hai già uno spedizioniere.', 'Sea freight leaves from Livorno, La Spezia or Genoa. State the port or delivery address, your preferred Incoterm and whether you already have a forwarder.')),
            (t('Pacchi ed etichette', 'Bundles and labels'), t('Lunghezza massima gestibile in magazzino, pezzi per pacco, lingua e codice sulle etichette.', 'Maximum length your warehouse can handle, pieces per bundle, language and item code on labels.'))]
     return pagina('Export', t('Aste e cornici in legno italiane per importatori e distributori: codici doganali, imballo ISPM 15, Lacey Act e conversioni.', 'Italian wooden mouldings and frames for importers and distributors: customs codes, ISPM 15 packing, Lacey Act and conversions.'),
         apre(t('Dalla Toscana al Nord America', 'From Tuscany to North America'), t('Le nostre aste e cornici viaggiano verso gli Stati Uniti e il Canada. Ecco cosa preparare prima di una spedizione.', 'Our mouldings and frames travel to the United States and Canada. Here is what to prepare before a shipment.')) + f'''
@@ -339,7 +346,6 @@ def privacy():
         apre('Privacy', t('Questo sito raccoglie il minimo indispensabile.', 'This site collects as little as possible.')) + f'''<section class="stretta"><div class="w"><div class="prosa">
 <p>{t('Il sito non usa cookie di profilazione né strumenti di statistica. Il modulo dei contatti prepara un testo dentro il tuo browser e non lo invia a nessun server.', 'The site uses no profiling cookies and no analytics tools. The contact form prepares a text inside your browser and does not send it to any server.')}</p>
 <h2>{t('Immagini caricate', 'Uploaded images')}</h2><p>{t('La foto che scegli nel compositore resta sul tuo dispositivo e sparisce quando chiudi la pagina.', 'The photo you choose in the composer stays on your device and is gone when you close the page.')}</p>
-<h2>{t('Memoria del browser', 'Browser storage')}</h2><p>{t('Se fermi le animazioni, la scelta viene ricordata nel tuo browser e in nessun altro posto.', 'If you stop the animations, your choice is remembered in your browser and nowhere else.')}</p>
 <h2>{t('Servizi esterni', 'External services')}</h2><p>{t('I caratteri tipografici arrivano da Google Fonts, che riceve l’indirizzo IP di chi visita la pagina. La mappa si apre su Google Maps solo se premi il collegamento.', 'Typefaces are loaded from Google Fonts, which receives the visitor’s IP address. The map opens on Google Maps only if you follow the link.')}</p>
 <h2>{t('Titolare', 'Data controller')}</h2><p>Orsi Cornici S.r.l., Via Torino 2, 50052 Certaldo (FI){t('', ', Italy')}. {t('Telefono', 'Phone')} +39 {TEL}.</p>
 <p>{t('Il testo completo dell’informativa sarà pubblicato dalla società prima della messa in linea definitiva.', 'The company will publish the full privacy notice before the final launch.')}</p></div></div></section>''')
