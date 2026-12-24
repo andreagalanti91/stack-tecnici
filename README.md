@@ -39,6 +39,8 @@ Un sito per azienda, ognuno nella sua cartella. Pronto per GitHub Pages: carica 
 | cometa/ | CoMETA S.p.A., gruppo FAAC (92 pagine) |
 | agriserv/ (italiano), agriserv/en/ (inglese) | Agriserv Srl |
 | isvea/ (italiano), isvea/en/ (inglese) | Isvea Srl |
+| atis/ (italiano), atis/en/, atis/de/ | ATIS Srl (27 pagine) |
+| crocetti/ (italiano), crocetti/en/ | Crocetti Edilcostruzioni (36 pagine) |
 
 `shared/` contiene video (Mixkit, solo clip con "Mixkit Stock Video Free License", valida per uso commerciale: la "Restricted License" è solo per uso personale, quindi va controllata la pagina di ogni clip) e foto stock (Unsplash) usati da più siti. Le foto in `<cartella>/img/` vengono dai siti attuali delle aziende.
 
@@ -142,3 +144,6 @@ Siti istituzionali completi, con una cartella per pagina: `interglass/` (61 pagi
 
 ## Orsi Cornici e F.L.M Tech
 Siti istituzionali completi in italiano e inglese: `orsi-cornici/` (11 pagine per lingua) e `flm-tech/` (20 pagine per lingua). I generatori sono `orsi.py` e `flm.py` in `_generatore/istituzionali/`. Comandi, fonti, codici di foto e video e dati da confermare con le aziende sono in `_generatore/istituzionali/orsi-flm.md`.
+
+## ATIS e Crocetti
+Siti istituzionali completi: `atis/` (27 pagine) e `crocetti/` (36 pagine). I generatori sono `atis.py` e `crocetti.py` in `_generatore/completi/`, sopra gli stessi `telaio.py`, `base.css` e `base.js` di Agriserv e Isvea. Il registro dei lavori Crocetti sta in `crocetti_dati.py`. Fonti, codici dei filmati e dati da confermare con le aziende: `_generatore/completi/atis-crocetti.md`.
