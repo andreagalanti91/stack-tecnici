@@ -176,8 +176,8 @@ p{max-width:62ch;text-wrap:pretty}
 .lav .vid{position:absolute;inset:0}
 .lav .vid::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 38%,rgba(23,36,79,.86))}
 .lav .fisso{position:absolute;inset:0;background:var(--palco)}
-.lav .fisso::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 46%,rgba(23,36,79,.92) 90%)}
-.fisso .palco{width:100%;height:78%;padding:5% 8%;border-radius:0}
+.l-pulizia .lav-t{background:var(--notte)}
+.fisso .palco{width:100%;height:70%;padding:5% 8%;border-radius:0}
 .lav-t{position:absolute;left:0;right:0;bottom:0;padding:24px 76px 22px 26px;z-index:2}
 .lav h3{font-size:clamp(1.5rem,2.1vw,2.1rem);line-height:1.05}
 .lav p{margin-top:6px}
