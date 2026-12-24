@@ -2,7 +2,7 @@
    Niente librerie. Con le animazioni spente (classe "calmo", vedi moto.js) i video partono solo con il pulsante. */
 (function () {
   'use strict';
-  var d = document, h = d.documentElement, calmo = h.classList.contains('calmo');
+  var d = document, h = d.documentElement, calmo = h.classList.contains('calmo'), t = function (it, en) { return h.lang === 'en' ? en : it; };
   var $ = function (s, r) { return (r || d).querySelector(s); }, $$ = function (s, r) { return [].slice.call((r || d).querySelectorAll(s)); };
 
   /* Menu */
@@ -11,7 +11,7 @@
   function chiudi() { nav.classList.remove('aperta'); h.classList.remove('bloccato'); if (apri) apri.setAttribute('aria-expanded', 'false'); chiudiVoci(); }
   if (apri) apri.addEventListener('click', function () {
     var a = !nav.classList.contains('aperta');
-    nav.classList.toggle('aperta', a); h.classList.toggle('bloccato', a); apri.setAttribute('aria-expanded', a); apri.setAttribute('aria-label', a ? 'Chiudi il menu' : 'Apri il menu');
+    nav.classList.toggle('aperta', a); h.classList.toggle('bloccato', a); apri.setAttribute('aria-expanded', a); apri.setAttribute('aria-label', a ? t('Chiudi il menu', 'Close the menu') : t('Apri il menu', 'Open the menu'));
   });
   $$('.voce-b').forEach(function (b) {
     b.addEventListener('click', function () { var a = b.getAttribute('aria-expanded') !== 'true'; chiudiVoci(b); b.setAttribute('aria-expanded', a); });
@@ -30,7 +30,7 @@
   var piccolo = innerWidth * Math.min(devicePixelRatio || 1, 2) < 1100;
   $$('.vid').forEach(function (box) {
     var v = $('video', box), b = $('.vid-b', box), fermo = calmo, dentro = false;
-    function segna() { var g = !v.paused; $('path', b).setAttribute('d', g ? IC.pausa : IC.via); b.setAttribute('aria-label', g ? 'Metti in pausa il video' : 'Fai partire il video'); }
+    function segna() { var g = !v.paused; $('path', b).setAttribute('d', g ? IC.pausa : IC.via); b.setAttribute('aria-label', g ? t('Metti in pausa il video', 'Pause the video') : t('Fai partire il video', 'Play the video')); }
     function via() { if (!v.src) v.src = piccolo ? v.dataset.piccolo : v.dataset.src; v.muted = true; var p = v.play(); if (p) p.catch(function () { segna(); }); }
     v.addEventListener('play', segna); v.addEventListener('pause', segna); segna();
     b.addEventListener('click', function (ev) { ev.preventDefault(); if (v.paused) { fermo = false; via(); } else { fermo = true; v.pause(); } });
@@ -50,9 +50,9 @@
       });
       var extra = f.testoExtra ? f.testoExtra() : '';
       location.href = 'mailto:' + f.dataset.mail + '?subject=' + encodeURIComponent(f.dataset.oggetto) + '&body=' + encodeURIComponent((extra ? extra + '\n\n' : '') + r.join('\n'));
-      $('.esito', f).textContent = 'Si apre il tuo programma di posta con il messaggio già scritto. Se non succede, scrivi a ' + f.dataset.mail + '.';
+      $('.esito', f).textContent = t('Si apre il tuo programma di posta con il messaggio già scritto. Se non succede, scrivi a ', 'Your email program opens with the message already written. If it does not, write to ') + f.dataset.mail + '.';
     });
   });
 
-  window.SITO = { $: $, $$: $$, calmo: calmo, radice: d.body.dataset.radice };
+  window.SITO = { $: $, $$: $$, calmo: calmo, t: t, radice: d.body.dataset.radice };
 })();
