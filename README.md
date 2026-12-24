@@ -41,6 +41,8 @@ Un sito per azienda, ognuno nella sua cartella. Pronto per GitHub Pages: carica 
 | isvea/ (italiano), isvea/en/ (inglese) | Isvea Srl |
 | atis/ (italiano), atis/en/, atis/de/ | ATIS Srl (27 pagine) |
 | crocetti/ (italiano), crocetti/en/ | Crocetti Edilcostruzioni (36 pagine) |
+| pellenc-italia/ | Pellenc Italia Srl (48 pagine) |
+| new-service/ | New Service Srl (19 pagine) |
 
 `shared/` contiene video (Mixkit, solo clip con "Mixkit Stock Video Free License", valida per uso commerciale: la "Restricted License" è solo per uso personale, quindi va controllata la pagina di ogni clip) e foto stock (Unsplash) usati da più siti. Le foto in `<cartella>/img/` vengono dai siti attuali delle aziende.
 
@@ -147,3 +149,6 @@ Siti istituzionali completi in italiano e inglese: `orsi-cornici/` (11 pagine pe
 
 ## ATIS e Crocetti
 Siti istituzionali completi: `atis/` (27 pagine) e `crocetti/` (36 pagine). I generatori sono `atis.py` e `crocetti.py` in `_generatore/completi/`, sopra gli stessi `telaio.py`, `base.css` e `base.js` di Agriserv e Isvea. Il registro dei lavori Crocetti sta in `crocetti_dati.py`. Fonti, codici dei filmati e dati da confermare con le aziende: `_generatore/completi/atis-crocetti.md`.
+
+## Pellenc Italia e New Service
+Siti istituzionali completi: `pellenc-italia/` (48 pagine) e `new-service/` (19 pagine). I generatori sono `pellenc.py` e `newservice.py` in `_generatore/completi/`, sopra gli stessi `telaio.py`, `base.css` e `base.js`. Fonti, codici dei filmati e dati da confermare con le aziende: `_generatore/completi/pellenc-newservice.md`.
