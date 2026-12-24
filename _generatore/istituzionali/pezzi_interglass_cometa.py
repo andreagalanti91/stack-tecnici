@@ -53,7 +53,7 @@ class Sito:
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?{self.font}&display=swap">
 <link rel="stylesheet" href="@/stile.css">
-{lds}<script>try{{var m=localStorage.getItem('moto:{self.cartella}');if(m!==null)localStorage.setItem('moto:'+location.pathname.replace(/index\\.html$/,''),m)}}catch(x){{}}</script>
+{lds}
 <script src="@/../shared/js/moto.js"></script>
 <script src="@/../shared/js/istituzionale.js" defer></script>
 <script src="@/sito.js" defer></script>

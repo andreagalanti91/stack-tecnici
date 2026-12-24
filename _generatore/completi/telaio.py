@@ -92,7 +92,8 @@ class Sito:
 <link rel="icon" href="data:image/svg+xml,{quote(icona)}">
 <link rel="preload" href="{s.up}font/{s.font}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{s.up}stile.css">
-{lds}<script src="{s.up}sito.js" defer></script>
+{lds}<script src="{s.up}../shared/js/moto.js"></script>
+<script src="{s.up}sito.js" defer></script>
 </head>
 <body class="{c}" data-radice="{s.up or './'}" data-sito="{s.slug}">
 <a class="salta" href="#main">{salta}</a>

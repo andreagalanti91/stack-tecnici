@@ -83,9 +83,6 @@ class Sito:
         url = PAGES + s.dir + '/'
         alt = ''.join(f'<link rel="alternate" hreflang="{l}" href="{url}{s.percorso(s.pagina, l)}">' for l in ('it', 'en'))
         ld = f'<script type="application/ld+json">{json.dumps(dati, ensure_ascii=False)}</script>' if dati else ''
-        # La scelta fatta con il pulsante di moto.js vale per la singola pagina: qui la si estende a tutto il sito
-        ponte = ("<script>(function(){try{var L=localStorage,k='moto-sito:%s',p='moto:'+location.pathname.replace(/index\\.html$/,''),v=L.getItem(k);"
-                 "if(v!==null)L.setItem(p,v);addEventListener('pagehide',function(){var n=L.getItem(p);if(n!==null)L.setItem(k,n)})}catch(e){}})()</script>") % s.chiave
         return f'''<!DOCTYPE html>
 <html lang="{s.lang}">
 <head>
@@ -104,7 +101,6 @@ class Sito:
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{s.font}">
 <link rel="stylesheet" href="{s.versione('stile.css')}">
-{ponte}
 <script src="{s.su}../shared/js/moto.js"></script>
 <script src="{s.versione('sito.js')}" defer></script>
 {ld}

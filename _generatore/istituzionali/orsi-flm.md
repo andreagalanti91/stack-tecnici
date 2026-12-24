@@ -11,7 +11,7 @@ python3 flm.py
 - `base.py`: indirizzi, immagini, video, testa della pagina. `comune.css` e `comune.js`: menu, video, moduli. Servono solo a questi due siti.
 - I testi sono coppie `t(italiano, inglese)` dentro `orsi.py` e `flm.py`; i dati delle macchine sono in `macchine.py`, le sezioni delle aste in `profili.py`.
 - `stile.css` e `sito.js` nelle cartelle dei siti sono generati: si modificano qui.
-- Il pulsante per fermare i video è quello di `shared/js/moto.js`; una riga in testa alla pagina estende la scelta a tutto il sito.
+- I video partono da soli; restano fermi solo dove `shared/js/moto.js` trova un browser o un dispositivo troppo vecchio.
 - Le immagini `p-*`, `f-*` e `esempi` hanno anche la versione `-m` da 640 px (900 per `esempi`): dopo `disegni.cjs` vanno rifatte.
 
 ## Da confermare con le aziende
