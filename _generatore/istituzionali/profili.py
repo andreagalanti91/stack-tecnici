@@ -70,10 +70,13 @@ PROFILI = {
     'classica': (classica, 68, ('Classica', 'Ogee')),
 }
 
-# finitura: colore, lucentezza 0-1, vena del legno 0-1, metallo, colore del fregio (solo parti piane)
+# finitura: colore, lucentezza 0-1, vena del legno 0-1, ondulazione della vena (o, di base 5), metallo, colore del fregio (solo parti piane)
 FINITURE = {
     'rovere': dict(nome=('Rovere naturale', 'Natural oak'), c='#c69c6d', l=.12, v=1),
     'noce': dict(nome=('Tinto noce', 'Walnut stain'), c='#6d452c', l=.2, v=.9),
+    'ulivo': dict(nome=('Piallaccio di ulivo', 'Olive veneer'), c='#ae8850', l=.22, v=1.9, o=26),
+    'mogano': dict(nome=('Piallaccio di mogano', 'Mahogany veneer'), c='#70392a', l=.3, v=.8),
+    'pioppo': dict(nome=('Piallaccio di pioppo', 'Poplar veneer'), c='#dcc9a6', l=.12, v=.55),
     'nero': dict(nome=('Laccato nero', 'Black lacquer'), c='#1d1e1f', l=.75, v=0),
     'gesso': dict(nome=('Laccato gesso', 'Gesso white'), c='#efece4', l=.08, v=.05),
     'verde': dict(nome=('Laccato verde', 'Green lacquer'), c='#23483c', l=.3, v=0),

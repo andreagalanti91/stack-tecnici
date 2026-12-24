@@ -12,13 +12,16 @@ python3 flm.py
 - I testi sono coppie `t(italiano, inglese)` dentro `orsi.py` e `flm.py`; i dati delle macchine sono in `macchine.py`, le sezioni delle aste in `profili.py`.
 - `stile.css` e `sito.js` nelle cartelle dei siti sono generati: si modificano qui.
 - I video partono da soli; restano fermi solo dove `shared/js/moto.js` trova un browser o un dispositivo troppo vecchio.
-- Le immagini `p-*`, `f-*` e `esempi` hanno anche la versione `-m` da 640 px (900 per `esempi`): dopo `disegni.cjs` vanno rifatte.
+- Le immagini `p-*`, `f-*` e `esempi` hanno anche la versione `-m` da 640 px (900 per `esempi`): dopo `disegni.cjs` vanno rifatte. Con dei nomi (`node disegni.cjs ulivo`) ridisegna solo quelle finiture e ne scrive anche la versione `-m`.
 
 ## Da confermare con le aziende
 
 Orsi Cornici
 - Il sito attuale è vuoto: testi scritti da zero, dati da registri pubblici (fondazione 1998, sede, telefono, partita IVA).
-- Email, marchio, catalogo, codici e misure reali: mancano. Le otto sezioni e le nove finiture sono famiglie generiche.
+- Email, marchio, catalogo, codici e misure reali: mancano. Le otto sezioni e le dodici finiture sono famiglie generiche.
+- I piallacci di ulivo, mogano e pioppo vengono dalla recensione di un ex dipendente su Indeed: da confermare se si fanno ancora.
+- Porti di Livorno, La Spezia e Genova da dati doganali; capitale sociale di 46.800 € da ufficiocamerale.it.
+- Frameco S.r.l. (cartella `frameco/`) è un'altra società. Finché il legame non è confermato, qui non si usa materiale suo.
 - Stati Uniti e Canada vengono da dati doganali pubblici.
 - Senza email il modulo prepara un testo da copiare o leggere al telefono.
 

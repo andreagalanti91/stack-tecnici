@@ -61,7 +61,7 @@ var Cornice = (function () {
         if (t >= T) continue;
         var u = (l % 2 ? y : x) * mm, tt = t * mm, s = 1, r = R.r[l], o = (y * W + x) * 4, met = f.m && !R.piatto[t];
         if (f.v) {
-          var on = rumore(u / 70, tt / 9, l + 1) * 5, ve = rumore(u / 38, tt * 1.5 + on, l + 9), po = rumore(u / 5, tt * 5, l + 21);
+          var on = rumore(u / 70, tt / 9, l + 1) * (f.o || 5), ve = rumore(u / 38, tt * 1.5 + on, l + 9), po = rumore(u / 5, tt * 5, l + 21);
           s += f.v * ((ve - .5) * .34 + (po > .74 ? -.13 : .02) + (rumore(u / 160, tt / 26, l + 33) - .5) * .2);
         }
         if (met) {
