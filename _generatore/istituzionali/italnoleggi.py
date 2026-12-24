@@ -110,7 +110,7 @@ def home():
              '<input id="q" name="q" type="search" placeholder="Per esempio: mini escavatore" autocomplete="off" aria-describedby="sugg-t"><button class="btn" type="submit">Cerca</button>'
              '<div class="sugg" hidden></div><p class="nas" id="sugg-t" role="status"></p></form>'
              '<p class="scena-l">Oppure scegli il lavoro: ' + ', '.join(f'<a href="@/lavori/{l[0]}/">{l[1].split(" e ")[0].split(" di ")[0].lower() if l[0] != "quota" else "lavori in quota"}</a>' for l in LAVORI) + '.</p>')
-    b = scena('terra', 'Cantiere visto dall\'alto: una macchina spiana il terreno', 'La macchina giusta, consegnata in cantiere', 'Noleggio, vendita e assistenza di macchine per edilizia, industria, logistica e agricoltura. Due filiali in Campania, consegna in tutta Italia.', cerca, 'alta')
+    b = scena('terra', 'Cantiere visto dall\'alto: una macchina spiana il terreno', '<span>Dietro ogni macchina,</span> <span>la nostra officina</span>', 'Noleggio e vendita di macchine per edilizia, industria, logistica e agricoltura. I&nbsp;nostri tecnici rispondono al telefono e, quando serve, arrivano in cantiere con il furgone attrezzato.', cerca, 'alta')
     # fila in scala di peso
     pezzi = ''
     for i in reversed(FILA):
