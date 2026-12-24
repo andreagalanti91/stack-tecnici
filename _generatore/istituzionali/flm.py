@@ -1,4 +1,4 @@
-"""F.L.M Tech: genera flm-tech/ (italiano) e flm-tech/en/ (inglese). Vedi orsi-flm.md per le fonti e i dati da confermare."""
+"""F.L.M Tech: genera flm-tech/ (italiano) e flm-tech/en/ (inglese). Vedi orsi-frameco-flm.md per le fonti e i dati da confermare."""
 import json
 import random
 import re

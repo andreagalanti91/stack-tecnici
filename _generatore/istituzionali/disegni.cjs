@@ -1,7 +1,7 @@
-/* Esporta le immagini delle cornici disegnate da cornice.js. Uso: node disegni.cjs (dopo orsi.py, che scrive orsi-cornici/cornice.js).
-   Con dei nomi ridisegna solo quelle finiture: node disegni.cjs ulivo mogano */
+/* Esporta le immagini delle cornici disegnate da cornice.js. Uso: node disegni.cjs (dopo orsi_frameco.py, che scrive orsi-frameco/cornice.js).
+   Con dei nomi ridisegna solo quelle finiture: node disegni.cjs ulivo mogano. Con "aste" solo gli effetti e l'asta della linea. */
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
-const D = path.join(__dirname, '../../orsi-cornici'), out = (n, u) => fs.writeFileSync(path.join(D, 'img', n), Buffer.from(u.split(',')[1], 'base64'));
+const D = path.join(__dirname, '../../orsi-frameco'), out = (n, u) => fs.writeFileSync(path.join(D, 'img', n), Buffer.from(u.split(',')[1], 'base64'));
 (async () => {
   const b = await chromium.launch(), p = await b.newPage();
   await p.setContent('<body></body>'); await p.addScriptTag({ path: path.join(D, 'cornice.js') });
@@ -21,11 +21,27 @@ const D = path.join(__dirname, '../../orsi-cornici'), out = (n, u) => fs.writeFi
   }, [prof, fin, W, H]);
   const gole = ['ulivo', 'mogano', 'pioppo'], fin = f => angolo(f === 'verdeoro' ? 'cassetta' : gole.includes(f) ? 'gola' : 'classica', f, 1400, 1000);
   const piccola = u => p.evaluate(async u => { const i = new Image(); i.src = u; await i.decode(); const o = document.createElement('canvas'); o.width = 640; o.height = Math.round(640 * i.height / i.width); const g = o.getContext('2d'); g.imageSmoothingQuality = 'high'; g.drawImage(i, 0, 0, o.width, o.height); return o.toDataURL('image/webp', .8); }, u);
+  /* Effetti (e-*.webp) e asta della linea: sei fasi una sotto l'altra, metà specchiata così il disegno si ripete senza stacchi */
+  async function aste() {
+    for (const [e, f, l] of [['liscia', 'bolo', 'no'], ['spazzolata', 'gesso', 'oro'], ['lucida', 'nero', 'argento'], ['vena', 'rovere', 'no']]) {
+      const u = await p.evaluate(([e, f, l]) => { const c = document.createElement('canvas'); Cornice.striscia(c, 1200, 420, 'classica', f, e, l); return c.toDataURL('image/webp', .8); }, [e, f, l]);
+      out(`e-${e}.webp`, u); out(`e-${e}-m.webp`, await piccola(u));
+    }
+    out('linea.webp', await p.evaluate(() => {
+      const fasi = [[{ c: '#dcb988', l: .05, v: 1.4 }], [{ c: '#e3c496', l: .1, v: .7 }], [{ c: '#8d6a48', l: .08, v: .3 }], [{ c: '#e7e4dd', l: .1, v: .05 }],
+        [{ c: '#e7e4dd', s: '#94774c', l: .1, v: .05 }, 'spazzolata'], [{ c: '#e7e4dd', s: '#94774c', l: .2, v: .05 }, 'spazzolata', 'oro']], W = 900, T = 300;
+      const o = document.createElement('canvas'), g = o.getContext('2d'); o.width = 2 * W; o.height = T * fasi.length;
+      fasi.forEach(([f, e, l], i) => { const c = document.createElement('canvas'); Cornice.striscia(c, W, T, 'cassetta', f, e, l); g.drawImage(c, 0, i * T); g.save(); g.translate(2 * W, 0); g.scale(-1, 1); g.drawImage(c, 0, i * T); g.restore(); });
+      return o.toDataURL('image/webp', .74);
+    }));
+  }
   const soli = process.argv.slice(2);
+  if (soli[0] === 'aste') { await aste(); return b.close(); }
   if (soli.length) { for (const f of soli) { const u = await fin(f); out(`f-${f}.webp`, u); out(`f-${f}-m.webp`, await piccola(u)); } return b.close(); }
   const usi = { piatto: 'nero', bisello: 'rovere', gola: 'oro', toro: 'noce', rovescio: 'argento', gradini: 'gesso', cassetta: 'verdeoro', classica: 'oro' };
   for (const k in usi) out(`p-${k}.webp`, await angolo(k, usi[k], 1200, 900));
-  for (const f of ['rovere', 'noce', 'nero', 'gesso', 'verde', 'bolo', 'oro', 'argento', 'verdeoro', ...gole]) out(`f-${f}.webp`, await fin(f));
+  for (const f of ['rovere', 'noce', 'nero', 'gesso', 'verde', 'salvia', 'blu', 'cenere', 'bolo', 'oro', 'argento', 'verdeoro', ...gole]) out(`f-${f}.webp`, await fin(f));
+  await aste();
   /* tre cornici per la home */
   out('esempi.webp', await p.evaluate(async (F) => {
     const o = document.createElement('canvas'), g = o.getContext('2d'); o.width = 1800; o.height = 1500;

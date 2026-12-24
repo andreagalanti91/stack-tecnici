@@ -1,4 +1,4 @@
-"""Parti comuni ai siti istituzionali a più pagine (Orsi Cornici, F.L.M Tech).
+"""Parti comuni ai siti istituzionali a più pagine (Orsi Cornici e Frameco, F.L.M Tech).
 
 Ogni sito è un oggetto Sito con le sue pagine; ogni testo è una coppia (italiano, inglese) letta con s.t(it, en).
 I file generati finiscono in <cartella>/ e <cartella>/en/. Stile e script sono file propri di ogni sito.
