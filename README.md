@@ -41,6 +41,8 @@ Un sito per azienda, ognuno nella sua cartella. Pronto per GitHub Pages: carica 
 | isvea/ (italiano), isvea/en/ (inglese) | Isvea Srl |
 | atis/ (italiano), atis/en/, atis/de/ | ATIS Srl (27 pagine) |
 | crocetti/ (italiano), crocetti/en/ | Crocetti Edilcostruzioni (36 pagine) |
+| italnoleggi/ | Italnoleggi Srl (494 pagine) |
+| frameco/ (italiano), frameco/en/ | Frameco Srl (24 pagine) |
 
 `shared/` contiene video (Mixkit, solo clip con "Mixkit Stock Video Free License", valida per uso commerciale: la "Restricted License" è solo per uso personale, quindi va controllata la pagina di ogni clip) e foto stock (Unsplash) usati da più siti. Le foto in `<cartella>/img/` vengono dai siti attuali delle aziende.
 
@@ -147,3 +149,13 @@ Siti istituzionali completi in italiano e inglese: `orsi-cornici/` (11 pagine pe
 
 ## ATIS e Crocetti
 Siti istituzionali completi: `atis/` (27 pagine) e `crocetti/` (36 pagine). I generatori sono `atis.py` e `crocetti.py` in `_generatore/completi/`, sopra gli stessi `telaio.py`, `base.css` e `base.js` di Agriserv e Isvea. Il registro dei lavori Crocetti sta in `crocetti_dati.py`. Fonti, codici dei filmati e dati da confermare con le aziende: `_generatore/completi/atis-crocetti.md`.
+
+## Italnoleggi e Frameco
+Siti istituzionali completi, con una cartella per pagina. I generatori sono in `_generatore/istituzionali/`: `italnoleggi.py` (pagine di servizio in `italnoleggi_pagine.py`, testi e regole in `italnoleggi_dati.py`, 442 macchine in `italnoleggi_macchine.json`) e `frameco.py` (italiano e inglese). I pezzi comuni sono in `pezzi_italnoleggi_frameco.py`, sopra a quelli di Interglass e CoMETA. Per rigenerare: `python3 _generatore/istituzionali/italnoleggi.py` e `python3 _generatore/istituzionali/frameco.py`.
+
+- Italnoleggi: ricerca e filtri sul catalogo, percorsi per tipo di lavoro, scheda con la posizione della macchina nella sua gamma, confronto, lista cantiere (una richiesta per più macchine), guida al patentino. `italnoleggi/indice.json` alimenta suggerimenti e confronto e viene rigenerato con il sito. Dati, testi e foto delle macchine vengono da italnoleggi.com.
+- Frameco: linea di lavorazione animata, scheda finitura (l'asta è disegnata nel browser), calcolo dei metri con il taglio sulle barre, richiesta campioni. Foto dello stabilimento e quattro filmati vengono da frameco.it.
+- `shared/js/istituzionale.js` ora ha anche i testi in inglese, usati quando la pagina ha `lang="en"`.
+- Video Pexels, licenza gratuita anche a uso commerciale. Italnoleggi: 5407524, 12007917, 6565442, 4334561, 18393428, 4291727, 7564883, 5637834, 8078745. Frameco: 4067800, 7493832, 13691891. Scartati per marchi concorrenti visibili: 6079421, 13438918, 12935502.
+- Da confermare con Italnoleggi: ruoli per marchio (concessionario o distributore), macchine a noleggio oltre alle 29 indicate, peso di 37 modelli, durata dei corsi (Accordo Stato-Regioni del 17 aprile 2025), dealer.
+- Da confermare con Frameco: la partita IVA (sul sito attuale c'è 06470100483, che non supera il controllo; nei registri risulta 06470200483, usata qui), il periodo a cui si riferiscono i 100.000 metri, le finiture di esempio, l'ordine delle fasi. Le foto originali sono piccole (800 px): servono quelle grandi.
