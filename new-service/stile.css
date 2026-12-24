@@ -125,7 +125,7 @@ h3{font-size:clamp(20px,1.55vw,25px);line-height:1.25;letter-spacing:-.015em}
 .fp,.foto,figure img{border-radius:0 var(--fp) 0 var(--fp)}
 .apre{padding-top:clamp(34px,4.6vw,80px)}
 .apre .t{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:26px clamp(32px,6vw,110px);align-items:end;margin-bottom:clamp(34px,3.8vw,64px)}
-.apre .fila{margin-top:24px}
+.apre h1{max-width:7.6em}.apre .fila{margin-top:24px}
 .apre .vid{height:clamp(340px,50vw,800px)}
 .capo{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:18px clamp(32px,6vw,100px);align-items:end;margin-bottom:clamp(34px,4vw,64px)}.capo>:only-child{grid-column:1/-1}
 /* servizi */
