@@ -42,7 +42,7 @@ Un sito per azienda, ognuno nella sua cartella. Pronto per GitHub Pages: carica 
 | atis/ (italiano), atis/en/, atis/de/ | ATIS Srl (27 pagine) |
 | crocetti/ (italiano), crocetti/en/ | Crocetti Edilcostruzioni (36 pagine) |
 | italnoleggi/ | Italnoleggi Srl (494 pagine) |
-| frameco/ (italiano), frameco/en/ | Frameco Srl (24 pagine) |
+| orsi-frameco/ (italiano), orsi-frameco/en/ | Orsi Cornici Srl e Frameco Srl, sito unico (30 pagine) |
 | pellenc-italia/ | Pellenc Italia Srl (48 pagine) |
 | new-service/ | New Service Srl (19 pagine) |
 
@@ -146,21 +146,19 @@ Siti istituzionali completi, con una cartella per pagina: `interglass/` (61 pagi
 - Da confermare con Interglass: il secondo numero 0577 979497 (non usato), l'altezza della Marasca da 75 cl (sul sito attuale c'è "2768mm"), l'altezza della birra Vicky, le altezze dei 50 cl Futura e Iris, colori della paglia e tipi di corda del configuratore.
 - Da confermare con CoMETA: il numero dell'assistenza (il sito attuale riporta sia 055 8070332 sia 895 898 9550, qui c'è il primo), la portata del CoS112 (due valori diversi, non riportata), le posizioni aperte, le informative privacy e 231 ufficiali. La decisione può dipendere dal gruppo FAAC.
 
-## Orsi Cornici e F.L.M Tech
-Siti istituzionali completi in italiano e inglese: `orsi-cornici/` (11 pagine per lingua) e `flm-tech/` (20 pagine per lingua). I generatori sono `orsi.py` e `flm.py` in `_generatore/istituzionali/`. Comandi, fonti, codici di foto e video e dati da confermare con le aziende sono in `_generatore/istituzionali/orsi-flm.md`.
+## Orsi Cornici e Frameco, F.L.M Tech
+Siti istituzionali completi in italiano e inglese: `orsi-frameco/` (sito unico delle due aziende, 15 pagine per lingua) e `flm-tech/` (20 pagine per lingua). `orsi-cornici/` e `frameco/` contengono solo i rimandi al sito unico. I generatori sono `orsi_frameco.py` e `flm.py` in `_generatore/istituzionali/`. Comandi, fonti, codici di foto e video e dati da confermare con le aziende sono in `_generatore/istituzionali/orsi-frameco-flm.md`.
 
 ## ATIS e Crocetti
 Siti istituzionali completi: `atis/` (27 pagine) e `crocetti/` (36 pagine). I generatori sono `atis.py` e `crocetti.py` in `_generatore/completi/`, sopra gli stessi `telaio.py`, `base.css` e `base.js` di Agriserv e Isvea. Il registro dei lavori Crocetti sta in `crocetti_dati.py`. Fonti, codici dei filmati e dati da confermare con le aziende: `_generatore/completi/atis-crocetti.md`.
 
-## Italnoleggi e Frameco
-Siti istituzionali completi, con una cartella per pagina. I generatori sono in `_generatore/istituzionali/`: `italnoleggi.py` (pagine di servizio in `italnoleggi_pagine.py`, testi e regole in `italnoleggi_dati.py`, 442 macchine in `italnoleggi_macchine.json`) e `frameco.py` (italiano e inglese). I pezzi comuni sono in `pezzi_italnoleggi_frameco.py`, sopra a quelli di Interglass e CoMETA. Per rigenerare: `python3 _generatore/istituzionali/italnoleggi.py` e `python3 _generatore/istituzionali/frameco.py`.
+## Italnoleggi
+Sito istituzionale completo, con una cartella per pagina. Il generatore è in `_generatore/istituzionali/`: `italnoleggi.py` (pagine di servizio in `italnoleggi_pagine.py`, testi e regole in `italnoleggi_dati.py`, 442 macchine in `italnoleggi_macchine.json`). I pezzi comuni sono in `pezzi_italnoleggi_frameco.py`, sopra a quelli di Interglass e CoMETA. Per rigenerare: `python3 _generatore/istituzionali/italnoleggi.py`.
 
 - Italnoleggi: ricerca e filtri sul catalogo, percorsi per tipo di lavoro, scheda con la posizione della macchina nella sua gamma, confronto, lista cantiere (una richiesta per più macchine), guida al patentino. `italnoleggi/indice.json` alimenta suggerimenti e confronto e viene rigenerato con il sito. Dati, testi e foto delle macchine vengono da italnoleggi.com.
-- Frameco: linea di lavorazione animata, scheda finitura (l'asta è disegnata nel browser), calcolo dei metri con il taglio sulle barre, richiesta campioni. Foto dello stabilimento e quattro filmati vengono da frameco.it.
 - `shared/js/istituzionale.js` ora ha anche i testi in inglese, usati quando la pagina ha `lang="en"`.
-- Video Pexels, licenza gratuita anche a uso commerciale. Italnoleggi: 5407524, 12007917, 6565442, 4334561, 18393428, 4291727, 7564883, 5637834, 8078745. Frameco: 4067800, 7493832, 13691891. Scartati per marchi concorrenti visibili: 6079421, 13438918, 12935502.
+- Video Pexels, licenza gratuita anche a uso commerciale. Italnoleggi: 5407524, 12007917, 6565442, 4334561, 18393428, 4291727, 7564883, 5637834, 8078745. Scartati per marchi concorrenti visibili: 6079421, 13438918, 12935502.
 - Da confermare con Italnoleggi: ruoli per marchio (concessionario o distributore), macchine a noleggio oltre alle 29 indicate, peso di 37 modelli, durata dei corsi (Accordo Stato-Regioni del 17 aprile 2025), dealer.
-- Da confermare con Frameco: la partita IVA (sul sito attuale c'è 06470100483, che non supera il controllo; nei registri risulta 06470200483, usata qui), il periodo a cui si riferiscono i 100.000 metri, le finiture di esempio, l'ordine delle fasi. Le foto originali sono piccole (800 px): servono quelle grandi.
 
 ## Pellenc Italia e New Service
 Siti istituzionali completi: `pellenc-italia/` (48 pagine) e `new-service/` (19 pagine). I generatori sono `pellenc.py` e `newservice.py` in `_generatore/completi/`, sopra gli stessi `telaio.py`, `base.css` e `base.js`. Fonti, codici dei filmati e dati da confermare con le aziende: `_generatore/completi/pellenc-newservice.md`.

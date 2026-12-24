@@ -51,7 +51,7 @@
       e.textContent = t; if (t) c.setAttribute('aria-invalid', 'true'); else c.removeAttribute('aria-invalid');
       return !t;
     }
-    f.addEventListener('change', function (e) { if (e.target.getAttribute('aria-invalid')) controlla(e.target); });
+    f.addEventListener('input', function (e) { if (e.target.getAttribute('aria-invalid')) controlla(e.target); });
     f.addEventListener('submit', function (ev) {
       ev.preventDefault();
       var sbagliati = [].filter.call(f.elements, function (c) { return c.id && !controlla(c); });
