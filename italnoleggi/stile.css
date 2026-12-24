@@ -106,7 +106,10 @@ p{max-width:62ch;text-wrap:pretty}
 .scena .vid::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,36,79,.38),rgba(23,36,79,.16) 34%,rgba(23,36,79,.82) 88%)}
 .scena-t{position:relative;z-index:2;align-self:end;padding-block:120px clamp(40px,5vw,72px)}
 .scena h1{max-width:13ch}
-.home .scena h1{max-width:12ch}
+.home .scena h1{max-width:none}
+.home .scena h1 span{display:block}
+.home .scena h1+p{margin-top:clamp(18px,2vw,30px);max-width:44ch}
+@media(min-width:900px){.home .scena.alta .vid video{transform:scale(1.36);transform-origin:0 50%}}
 .scena-t .in>p{font-size:clamp(1.2rem,1.7vw,1.6rem);line-height:1.4;margin-top:20px;max-width:46ch}
 .scena .azioni{margin-top:26px!important}
 .scena .briciole{color:#fff;margin-bottom:18px}
@@ -473,6 +476,9 @@ h2+.filtri{margin-top:22px}
 .scena.alta{min-height:calc(100svh - var(--alto))}
 .scena{min-height:78svh}
 .home .scena-t{padding-top:70px}
+.home .scena h1{font-size:clamp(2.35rem,11.4vw,3.4rem)}
+.home .scena.alta .vid video{object-position:40.5% 50%;transform:scale(1.24);transform-origin:50% 100%}
+.home .scena.alta .vid::after{background:linear-gradient(180deg,rgba(23,36,79,.4),rgba(23,36,79,.3) 24%,rgba(23,36,79,.62) 52%,rgba(23,36,79,.86) 88%)}
 .cerca-g input{padding:0 10px;font-size:1.1rem}
 .cerca-g .btn{padding-inline:18px}
 .vid-b{right:12px;bottom:12px}
