@@ -43,6 +43,8 @@ Un sito per azienda, ognuno nella sua cartella. Pronto per GitHub Pages: carica 
 | crocetti/ (italiano), crocetti/en/ | Crocetti Edilcostruzioni (36 pagine) |
 | italnoleggi/ | Italnoleggi Srl (494 pagine) |
 | frameco/ (italiano), frameco/en/ | Frameco Srl (24 pagine) |
+| pellenc-italia/ | Pellenc Italia Srl (48 pagine) |
+| new-service/ | New Service Srl (19 pagine) |
 
 `shared/` contiene video (Mixkit, solo clip con "Mixkit Stock Video Free License", valida per uso commerciale: la "Restricted License" è solo per uso personale, quindi va controllata la pagina di ogni clip) e foto stock (Unsplash) usati da più siti. Le foto in `<cartella>/img/` vengono dai siti attuali delle aziende.
 
@@ -159,3 +161,6 @@ Siti istituzionali completi, con una cartella per pagina. I generatori sono in `
 - Video Pexels, licenza gratuita anche a uso commerciale. Italnoleggi: 5407524, 12007917, 6565442, 4334561, 18393428, 4291727, 7564883, 5637834, 8078745. Frameco: 4067800, 7493832, 13691891. Scartati per marchi concorrenti visibili: 6079421, 13438918, 12935502.
 - Da confermare con Italnoleggi: ruoli per marchio (concessionario o distributore), macchine a noleggio oltre alle 29 indicate, peso di 37 modelli, durata dei corsi (Accordo Stato-Regioni del 17 aprile 2025), dealer.
 - Da confermare con Frameco: la partita IVA (sul sito attuale c'è 06470100483, che non supera il controllo; nei registri risulta 06470200483, usata qui), il periodo a cui si riferiscono i 100.000 metri, le finiture di esempio, l'ordine delle fasi. Le foto originali sono piccole (800 px): servono quelle grandi.
+
+## Pellenc Italia e New Service
+Siti istituzionali completi: `pellenc-italia/` (48 pagine) e `new-service/` (19 pagine). I generatori sono `pellenc.py` e `newservice.py` in `_generatore/completi/`, sopra gli stessi `telaio.py`, `base.css` e `base.js`. Fonti, codici dei filmati e dati da confermare con le aziende: `_generatore/completi/pellenc-newservice.md`.
